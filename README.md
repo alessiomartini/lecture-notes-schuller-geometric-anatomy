@@ -10,6 +10,7 @@ of the video where it is said.
 - Transcripts: `python -I -X utf8 tools/transcripts.py` turns YouTube captions or whisper output in
   `materials/transcripts/raw/` into `materials/transcripts/CXX-V01.txt`; `tools/whisper.py` transcribes
   lectures without captions. `materials/` is gitignored (third-party material, never committed).
+  Needs the private repo `alessiomartini/yt-transcripts` cloned next to this one (shared core).
 
 ## Backup sources (checking only, never copied)
 - Simon Rea, notes on this course: [PDF](https://tales.mbivert.com/Lectures_on_Geometric_Anatomy_of_Theoretical_Physics.pdf),
