@@ -41,6 +41,7 @@
 - Lezione 2 non ha sottotitoli YouTube: whisper locale. large-v3 su CPU va a ~0,25x tempo reale (~7 h a lezione), la GPU MX150 (2 GB) non regge large-v3: scelto distil-large-v3 su CPU (~velocità reale; la GPU non ha cuBLAS/memoria).
 
 ## Log
+- 2026-11-29: tools/whisper*.py imports decode/transcribe from yt-transcripts/whisper_core.py; checked on a 30 s clip (distil-large-v3): output identical to the old script.
 - 2026-11-29: raw captions/whisper output moved here from lecture-notes-schuller-courses/materials/raw (materials/transcripts/raw); transcripts.py reads only its own folder; outputs byte-identical.
 - 2026-11-29: tools/transcripts.py imports the shared core from the private repo yt-transcripts (clone it next to this repo); regenerated transcripts and videos.tex byte-identical.
 - 2026-11-23: capitoli 21-22 (cap. 22: sezione locale, campo di Yang-Mills sigma^*omega, trivializzazione locale, forma di Maurer-Cartan e calcolo per GL, frame bundle e coefficienti Gamma, mappa di gauge e legge di trasformazione (dimostrazione aggiunta, non fatta a lezione), caso GL e trasformazione dei simboli di Christoffel; lapsus segnalati: pull-back/push-forward, definizione di vettore, posizione degli indici; cap. 21: tre nozioni distinte (connessione, trasporto parallelo, derivata covariante), campi X^A e sottospazio verticale, connessione come scelta di sottospazi orizzontali, 1-forma di connessione, proprieta (a)(b)(c) con dimostrazione, lemma su Ad (aggiunto) e teorema inverso con dimostrazione, esercizi in appendice A)
