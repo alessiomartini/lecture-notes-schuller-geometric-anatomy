@@ -17,5 +17,5 @@ of the video where it is said.
   LaTeX [sreahw/schuller-geometric](https://github.com/sreahw/schuller-geometric). No licence stated: all rights
   reserved, used only to check symbols and statements.
 
-Full inventory of Schuller's material: `../lecture-notes-schuller-courses/SOURCES.md` (local).
+Full inventory of Schuller's material: `../archive-schuller-sources/SOURCES.md` (local archive).
 All rights on the lectures belong to their author; these are personal, non-commercial study notes.
