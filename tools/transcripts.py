@@ -17,8 +17,8 @@ sys.path.insert(0, str(ROOT.parent / 'yt-transcripts'))  # shared core (private 
 from transcripts_core import find_raw, write_transcript
 
 MAT = ROOT / 'materials'
-# own downloads first, then the shared download of the inventory repo (lecture-notes-schuller-courses)
-RAWS = [MAT / 'transcripts/raw', ROOT.parent / 'lecture-notes-schuller-courses/materials/raw/C1']
+# raw captions/whisper output (moved here from lecture-notes-schuller-courses/materials/raw/C1 on 2026-11-29)
+RAWS = [MAT / 'transcripts/raw']
 
 rows = list(csv.DictReader(open(MAT / 'videos.csv', encoding='utf-8')))
 with open(ROOT / 'lecture-notes/videos.tex', 'w', encoding='utf-8') as f:
