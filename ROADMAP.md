@@ -29,7 +29,7 @@
 - [x] L21 Connections and connection 1-forms
 - [x] L22 Local representations of a connection: Yang-Mills fields
 - [x] L23 Parallel transport
-- [ ] L24 Curvature and torsion on principal bundles
+- [x] L24 Curvature and torsion on principal bundles
 - [ ] L25 Covariant derivatives
 - [ ] L26 Application: quantum mechanics on curved spaces
 - [ ] L27 Application: spin structures
@@ -41,7 +41,7 @@
 - Lezione 2 non ha sottotitoli YouTube: whisper locale. large-v3 su CPU va a ~0,25x tempo reale (~7 h a lezione), la GPU MX150 (2 GB) non regge large-v3: scelto distil-large-v3 su CPU (~velocità reale; la GPU non ha cuBLAS/memoria).
 
 ## Log
-- 2026-12-12: capitolo 23 (sollevamento orizzontale, ODE per la curva nel gruppo con dimostrazione aggiunta, forma matriciale, campo di Yang-Mills, esponenziale ordinato lungo il cammino, mappa di trasporto parallelo biiettiva, gruppo di olonomia, fibrati associati, idea della derivata covariante; lapsus: intervallo aperto/chiuso, segno dell ODE; esercizi in appendice A)
+- 2026-12-12: capitoli 23-24 (cap. 24: derivata esterna covariante, curvatura e equazione di struttura con dimostrazione nei tre casi, intensita di campo di Yang-Mills e tensore di Riemann, identita di Bianchi (dimostrazione aggiunta), forma di saldatura canonica sul frame bundle, torsione e sua identita di Bianchi; lapsus: segno meno in F, terminologia verticale/orizzontale; cap. 23: sollevamento orizzontale, ODE per la curva nel gruppo con dimostrazione aggiunta, forma matriciale, campo di Yang-Mills, esponenziale ordinato lungo il cammino, mappa di trasporto parallelo biiettiva, gruppo di olonomia, fibrati associati, idea della derivata covariante; lapsus: intervallo aperto/chiuso, segno dell ODE; esercizi in appendice A)
 - 2026-11-29: tools/whisper*.py imports decode/transcribe from yt-transcripts/whisper_core.py; checked on a 30 s clip (distil-large-v3): output identical to the old script.
 - 2026-11-29: raw captions/whisper output moved here from lecture-notes-schuller-courses/materials/raw (materials/transcripts/raw); transcripts.py reads only its own folder; outputs byte-identical.
 - 2026-11-29: tools/transcripts.py imports the shared core from the private repo yt-transcripts (clone it next to this repo); regenerated transcripts and videos.tex byte-identical.
