@@ -214,11 +214,54 @@
 % Longer repeated passages go verbatim to a "Set aside" section at the end of the chapter.
 \NewDocumentEnvironment{recall}{O{} +b}{\side@put{\side@need\begin{tcolorbox}[sidecontent=recallcol,
   title={\boxtitle{Recall}{#1}}]#2\end{tcolorbox}}}{}
-\NewDocumentEnvironment{coursenote}{O{} +b}{\side@put{\side@need\begin{tcolorbox}[sidecontent=cnotecol,
-  title={\boxtitle{Course note}{#1}}]#2\end{tcolorbox}}}{}
-% History: a fact from the history of physics/mathematics (brown note box)
-\NewDocumentEnvironment{history}{O{} +b}{\side@put{\side@need\begin{tcolorbox}[sidecontent=histcol,
-  title={\boxtitle{History}{#1}}]#2\end{tcolorbox}}}{}
+% Course notes and history: real PDF comments (Alessio 2026-12-22), like "add note" in a PDF editor:
+% an icon in the right margin, level with the end of the paragraph they belong to; the text opens on
+% click and is listed in the viewer's comments pane. A comment holds plain text only: maths stays as
+% LaTeX source, \ts tags become [L4 @ 3:10] (not clickable), \cref{x} becomes [x]; comments do not print.
+\ExplSyntaxOn
+\str_new:N \l__pn_str
+\str_new:N \l__pn_title_str
+\cs_new_protected:Npn \__pn_clean:n #1
+  {
+    \str_set:Nn \l__pn_str {#1}
+    \regex_replace_all:nnN { \\ts\x20*\{(\d+)\}\{\d+\}\{([^\}]*)\} } { [L\1\x20@\x20\2] } \l__pn_str
+    \regex_replace_all:nnN { \\label\x20*\{[^\}]*\} } { } \l__pn_str
+    \regex_replace_all:nnN { \\[cC]ref\x20*\{([^\}]*)\} } { [\1] } \l__pn_str
+    \prg_replicate:nn { 3 }
+      { \regex_replace_all:nnN { \\(?:textbf|emph|textit|textsc|texttt|text|mathrm|mathbf|enquote)\x20*\{([^\{\}]*)\} } { \1 } \l__pn_str }
+    \regex_replace_all:nnN { \\(?:,|;|quad|qquad|\x20) } { \x20 } \l__pn_str
+    \regex_replace_all:nnN { \\(?:small|med|big)skip|\\(?:no)?indent } { } \l__pn_str
+    \regex_replace_all:nnN { \~ } { \x20 } \l__pn_str
+    \regex_replace_all:nnN { ``|'' } { \" } \l__pn_str
+    \regex_replace_all:nnN { \s+ } { \x20 } \l__pn_str
+    \regex_replace_all:nnN { \x20*\\par\x20* } { \x0A\x0A } \l__pn_str
+    \str_set:Nx \l__pn_str { \tl_to_str:N \l__pn_str }
+  }
+\cs_generate_variant:Nn \str_set_convert:Nnnn { NV }
+\cs_new_protected:Npn \pdfnote #1#2#3#4 % colour, kind, topic (may be empty), text
+  {
+    \tl_if_blank:nTF {#3} { \__pn_clean:n {#2} } { \__pn_clean:n {#2:~#3} }
+    \str_set_convert:NVnn \l__pn_title_str \l__pn_str { utf8 } { utf16/hex }
+    \__pn_clean:n {#4}
+    \str_set_convert:NVnn \l__pn_str \l__pn_str { utf8 } { utf16/hex }
+    \par\nointerlineskip
+    \vbox_to_zero:n
+      {
+        \vss
+        \hbox_to_zero:n
+          {
+            \skip_horizontal:n { \textwidth + 6pt }
+            \pdfannot~width~14pt~height~14pt~depth~0pt
+              { /Subtype/Text /Name/Comment /C~[#1] /T~<\l__pn_title_str> /Contents~<\l__pn_str> /Open~false }
+            \hss
+          }
+      }
+    \nointerlineskip
+  }
+\ExplSyntaxOff
+\NewDocumentEnvironment{coursenote}{O{} +b}{\side@put{\pdfnote{0.46 0.46 0.46}{Course note}{#1}{#2}}}{}
+% History: a fact from the history of physics/mathematics (brown PDF comment)
+\NewDocumentEnvironment{history}{O{} +b}{\side@put{\pdfnote{0.47 0.33 0.28}{History}{#1}{#2}}}{}
 % Examples and proofs: in the text, boxed like the theorems (green / light red)
 \tcolorboxenvironment{example}{thmbox=intcol}
 \NewDocumentEnvironment{sideexample}{o +b}{\IfValueTF{#1}{\begin{example}[#1]}{\begin{example}}#2\end{example}}{}
