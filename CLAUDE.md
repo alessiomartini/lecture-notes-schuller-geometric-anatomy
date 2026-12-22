@@ -1,7 +1,7 @@
 # Instructions for Claude: Schuller, Geometric Anatomy notes
 
 @~/.claude/templates/lecture-notes/RULES.md
-Setup copied from `../lecture-notes-dynamical-systems-data` (Brunton), which copies Mehrling: same preamble
+Setup copied from `../lecture-notes-brunton-dynamical-systems-data` (Brunton), which copies Mehrling: same preamble
 machinery, `build.py`. When in doubt, do as those repos do.
 Layout (since 2026-12-22): A4, one column, everything in the text; `coursenote` and `history` become PDF comments (plain text in a popup: keep them short, no essential formulas).
 
