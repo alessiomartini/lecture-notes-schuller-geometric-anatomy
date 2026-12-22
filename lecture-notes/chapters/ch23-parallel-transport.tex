@@ -165,7 +165,10 @@ Integrating $\dot g=-a\,g$ from $0$ to $t$ gives
 \]
 The first two terms are now computable (no recursion), only the third still contains the unknown $g$, now integrated from $0$ to $\lambda_1$. Insert again and again \ts{23}{1}{51:16} \ts{23}{1}{51:36} \ts{23}{1}{51:57} \ts{23}{1}{52:18} \ts{23}{1}{52:40} \ts{23}{1}{53:01} \ts{23}{1}{53:22} \ts{23}{1}{53:44}:
 \[
-  g(t)=\Bigl[\mathbb 1-\!\int_0^t\!\mathrm d\lambda_1\,a(\lambda_1)+\!\int_0^t\!\mathrm d\lambda_1\!\int_0^{\lambda_1}\!\mathrm d\lambda_2\,a(\lambda_1)a(\lambda_2)-\!\int_0^t\!\mathrm d\lambda_1\!\int_0^{\lambda_1}\!\mathrm d\lambda_2\!\int_0^{\lambda_2}\!\mathrm d\lambda_3\,a(\lambda_1)a(\lambda_2)a(\lambda_3)+\dots\Bigr]g_0 ,
+  \begin{split}
+  g(t)=\Bigl[\mathbb 1&-\!\int_0^t\!\mathrm d\lambda_1\,a(\lambda_1)+\!\int_0^t\!\mathrm d\lambda_1\!\int_0^{\lambda_1}\!\mathrm d\lambda_2\,a(\lambda_1)a(\lambda_2)\\
+  &-\!\int_0^t\!\mathrm d\lambda_1\!\int_0^{\lambda_1}\!\mathrm d\lambda_2\!\int_0^{\lambda_2}\!\mathrm d\lambda_3\,a(\lambda_1)a(\lambda_2)a(\lambda_3)+\dots\Bigr]g_0 ,
+  \end{split}
 \]
 and $g_0$ is factored out at the end (``it is the identity acting on $g_0$'' \ts{23}{1}{54:04} \ts{23}{1}{54:25} \ts{23}{1}{54:46} \ts{23}{1}{55:08} \ts{23}{1}{55:29} \ts{23}{1}{55:52}). Signs alternate, because of the minus in the ODE (answer to a student \ts{23}{1}{1:01:01}). This is the solution: continuing the series one can compute it to arbitrary precision \ts{23}{1}{56:13} \ts{23}{1}{56:34}.
 
