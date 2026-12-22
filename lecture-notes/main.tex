@@ -19,13 +19,19 @@
   \vspace{2cm}
   {\large Personal study notes of Alessio Martini\par}
   \vfill
-  \begin{minipage}{0.85\textwidth}\small
+  \begin{minipage}{0.9\textwidth}\small\raggedright
     These notes are a personal, non-commercial study aid derived from the recorded lectures
     \emph{Lectures on the Geometric Anatomy of Theoretical Physics} by Frederic P.~Schuller
     (YouTube and \url{https://www.fau.tv/series/lectures-on-the-geometric-anatomy-of-theoretical-physics-w13}).
-    Lecture content is paraphrased from the (automatic) transcripts of the videos, not transcribed;
-    the blackboard notation is reconstructed from what is said, and doubtful points are marked~[?].
-    Any mistakes are mine. All rights on the original lectures belong to their author.
+    \emph{How they were made.} The source is the lectures themselves: their YouTube captions or, where
+    there were none, transcripts made locally with the Whisper speech-recognition model (faster-whisper,
+    \texttt{distil-large-v3}). From these transcripts the notes were written chapter by chapter, one per
+    lecture, with Claude Code (Anthropic): chapters drafted by Claude Sonnet~5.5 agents, planning, checks
+    and corrections by Claude Opus~5.5, under written rules: paraphrase, never invent; every point linked
+    to the second of the video it comes from; blackboard notation reconstructed from what is said;
+    doubtful points marked~[?]; additions marked ``not said in class''. Notes by other students were
+    used only to check symbols and statements. Not reviewed by the lecturer: mistakes are possible.
+    All rights on the original lectures belong to their author.
   \end{minipage}
   \vspace{1cm}
 \end{titlepage}
@@ -38,7 +44,7 @@ There is one chapter per lecture, and the sections of a chapter follow the lectu
 Schuller presents them. Every chapter opens with a \textbf{Sources} box (the video, its length, what it
 contains) and a \textbf{Reading} box pointing to the matching chapters of the other Schuller notes sets.
 Definitions, theorems and proofs are written as on his blackboard; everything else he says (motivation,
-remarks, digressions, jokes with a point) is kept, the side remarks in the right column.
+remarks, digressions, jokes with a point) is kept, the side remarks in grey course-note boxes.
 
 \paragraph{Boxes.}
 \begin{itemize}
@@ -52,17 +58,17 @@ remarks, digressions, jokes with a point) is kept, the side remarks in the right
         skipped on a first reading.
 \end{itemize}
 
-\paragraph{The right column.} The page is laid out for a screen: the text is always on the left and a
-column on the right holds \textcolor{intcol}{\textbf{examples}}, \textcolor{thmcol}{\textbf{proofs}},
-\textcolor{srccol}{\textbf{course notes}}, \textcolor{histcol}{\textbf{history}} boxes and
-\textcolor{histcol}{\textbf{asides}}, your \textcolor{notecol!80!black}{\textbf{notes}} with their
+\paragraph{Note boxes.} Everything is in the text, right after the paragraph it belongs to:
+\textcolor{intcol}{\textbf{examples}} and \textcolor{thmcol}{\textbf{proofs}} (boxed like the theorems),
+\textcolor{cnotecol}{\textbf{course notes}} (grey), \textcolor{histcol}{\textbf{history}} (brown),
+\textcolor{srccol}{\textbf{asides}}, your \textcolor{notecol!80!black}{\textbf{notes}} with their
 \textcolor{anscol}{\textbf{answers}}, and \textcolor{exercol}{\textbf{feedback}} on your solutions.
 
 \paragraph{Video timestamps.} A tag such as \ts{1}{1}{28:22}\ means: lecture~1, at minute 28:22 of the
 video. Every tag is a link to the YouTube video at that second.
 
 \paragraph{Your annotations.} While reading, write directly in the chapter files. The macro
-\verb|\note{...}| prints a comment in the right column next to the text where it is written. Requests
+\verb|\note{...}| prints a comment in a yellow box right after the paragraph where it is written. Requests
 about the notes themselves are collected in the chapter \emph{Requests about these notes}.
 
 \flushside
