@@ -225,6 +225,56 @@
   {
     \str_set:Nn \l__pn_str {#1}
     \regex_replace_all:nnN { \\ts\x20*\{(\d+)\}\{\d+\}\{([^\}]*)\} } { [L\1\x20@\x20\2] } \l__pn_str
+    % LaTeX accents -> UTF-8 bytes (before the ~ and quote rules below)
+    \regex_match:nnT { \\[\'\`\"\^\~cvHols] } \l__pn_str % accents only if there are any (speed)
+    {
+    \regex_replace_all:nnN { \\\'\x20*(?:\{e\}|e) } { \x{C3}\x{A9} } \l__pn_str
+    \regex_replace_all:nnN { \\\'\x20*(?:\{a\}|a) } { \x{C3}\x{A1} } \l__pn_str
+    \regex_replace_all:nnN { \\\'\x20*(?:\{o\}|o) } { \x{C3}\x{B3} } \l__pn_str
+    \regex_replace_all:nnN { \\\'\x20*(?:\{u\}|u) } { \x{C3}\x{BA} } \l__pn_str
+    \regex_replace_all:nnN { \\\'\x20*(?:\{i\}|i) } { \x{C3}\x{AD} } \l__pn_str
+    \regex_replace_all:nnN { \\\'\x20*(?:\{\\i\}|\\i) } { \x{C3}\x{AD} } \l__pn_str
+    \regex_replace_all:nnN { \\\'\x20*(?:\{E\}|E) } { \x{C3}\x{89} } \l__pn_str
+    \regex_replace_all:nnN { \\\`\x20*(?:\{e\}|e) } { \x{C3}\x{A8} } \l__pn_str
+    \regex_replace_all:nnN { \\\`\x20*(?:\{a\}|a) } { \x{C3}\x{A0} } \l__pn_str
+    \regex_replace_all:nnN { \\\`\x20*(?:\{o\}|o) } { \x{C3}\x{B2} } \l__pn_str
+    \regex_replace_all:nnN { \\\`\x20*(?:\{u\}|u) } { \x{C3}\x{B9} } \l__pn_str
+    \regex_replace_all:nnN { \\\`\x20*(?:\{i\}|i) } { \x{C3}\x{AC} } \l__pn_str
+    \regex_replace_all:nnN { \\\"\x20*(?:\{a\}|a) } { \x{C3}\x{A4} } \l__pn_str
+    \regex_replace_all:nnN { \\\"\x20*(?:\{o\}|o) } { \x{C3}\x{B6} } \l__pn_str
+    \regex_replace_all:nnN { \\\"\x20*(?:\{u\}|u) } { \x{C3}\x{BC} } \l__pn_str
+    \regex_replace_all:nnN { \\\"\x20*(?:\{A\}|A) } { \x{C3}\x{84} } \l__pn_str
+    \regex_replace_all:nnN { \\\"\x20*(?:\{O\}|O) } { \x{C3}\x{96} } \l__pn_str
+    \regex_replace_all:nnN { \\\"\x20*(?:\{U\}|U) } { \x{C3}\x{9C} } \l__pn_str
+    \regex_replace_all:nnN { \\\'\x20*(?:\{c\}|c) } { \x{C4}\x{87} } \l__pn_str
+    \regex_replace_all:nnN { \\\'\x20*(?:\{n\}|n) } { \x{C5}\x{84} } \l__pn_str
+    \regex_replace_all:nnN { \\\'\x20*(?:\{s\}|s) } { \x{C5}\x{9B} } \l__pn_str
+    \regex_replace_all:nnN { \\\'\x20*(?:\{y\}|y) } { \x{C3}\x{BD} } \l__pn_str
+    \regex_replace_all:nnN { \\\"\x20*(?:\{e\}|e) } { \x{C3}\x{AB} } \l__pn_str
+    \regex_replace_all:nnN { \\\"\x20*(?:\{i\}|i) } { \x{C3}\x{AF} } \l__pn_str
+    \regex_replace_all:nnN { \\\^\x20*(?:\{i\}|i) } { \x{C3}\x{AE} } \l__pn_str
+    \regex_replace_all:nnN { \\\^\x20*(?:\{u\}|u) } { \x{C3}\x{BB} } \l__pn_str
+    \regex_replace_all:nnN { \\\^\x20*(?:\{e\}|e) } { \x{C3}\x{AA} } \l__pn_str
+    \regex_replace_all:nnN { \\\^\x20*(?:\{o\}|o) } { \x{C3}\x{B4} } \l__pn_str
+    \regex_replace_all:nnN { \\\^\x20*(?:\{a\}|a) } { \x{C3}\x{A2} } \l__pn_str
+    \regex_replace_all:nnN { \\\~\x20*(?:\{n\}|n) } { \x{C3}\x{B1} } \l__pn_str
+    \regex_replace_all:nnN { \\c(?:\x20*\{c\}|\x20+c) } { \x{C3}\x{A7} } \l__pn_str
+    \regex_replace_all:nnN { \\v(?:\x20*\{c\}|\x20+c) } { \x{C4}\x{8D} } \l__pn_str
+    \regex_replace_all:nnN { \\v(?:\x20*\{s\}|\x20+s) } { \x{C5}\x{A1} } \l__pn_str
+    \regex_replace_all:nnN { \\v(?:\x20*\{z\}|\x20+z) } { \x{C5}\x{BE} } \l__pn_str
+    \regex_replace_all:nnN { \\v(?:\x20*\{r\}|\x20+r) } { \x{C5}\x{99} } \l__pn_str
+    \regex_replace_all:nnN { \\v(?:\x20*\{C\}|\x20+C) } { \x{C4}\x{8C} } \l__pn_str
+    \regex_replace_all:nnN { \\v(?:\x20*\{S\}|\x20+S) } { \x{C5}\x{A0} } \l__pn_str
+    \regex_replace_all:nnN { \\H(?:\x20*\{o\}|\x20+o) } { \x{C5}\x{91} } \l__pn_str
+    \regex_replace_all:nnN { \\H(?:\x20*\{u\}|\x20+u) } { \x{C5}\x{B1} } \l__pn_str
+    \regex_replace_all:nnN { \\o(\W) } { \x{C3}\x{B8}\1 } \l__pn_str
+    \regex_replace_all:nnN { \\l(\W) } { \x{C5}\x{82}\1 } \l__pn_str
+    \regex_replace_all:nnN { \\\^\{\} } { \^ } \l__pn_str
+    \regex_replace_all:nnN { \\([&\%_\#\$]) } { \1 } \l__pn_str
+    \regex_replace_all:nnN { \\ss(\W) } { \x{C3}\x{9F}\1 } \l__pn_str
+    }
+    \regex_replace_all:nnN { --- } { \x{E2}\x{80}\x{94} } \l__pn_str
+    \regex_replace_all:nnN { -- } { \x{E2}\x{80}\x{93} } \l__pn_str
     \regex_replace_all:nnN { \\label\x20*\{[^\}]*\} } { } \l__pn_str
     \regex_replace_all:nnN { \\[cC]ref\x20*\{([^\}]*)\} } { [\1] } \l__pn_str
     \prg_replicate:nn { 3 }
@@ -238,8 +288,12 @@
     \str_set:Nx \l__pn_str { \tl_to_str:N \l__pn_str }
   }
 \cs_generate_variant:Nn \str_set_convert:Nnnn { NV }
-\cs_new_protected:Npn \pdfnote #1#2#3#4 % colour, kind, topic (may be empty), text
+\cs_generate_variant:Nn \regex_extract_all:nnN { nV }
+\seq_new:N \l__pn_labels_seq
+\cs_new_protected:Npn \pdfnote #1#2#3#4#5 % colour, kind, topic (may be empty), text, cleveref type
   {
+    \str_set:Nn \l__pn_str {#4}
+    \regex_extract_all:nVN { \\label\x20*\{\K[^\}]* } \l__pn_str \l__pn_labels_seq
     \tl_if_blank:nTF {#3} { \__pn_clean:n {#2} } { \__pn_clean:n {#2:~#3} }
     \str_set_convert:NVnn \l__pn_title_str \l__pn_str { utf8 } { utf16/hex }
     \__pn_clean:n {#4}
@@ -251,6 +305,7 @@
         \hbox_to_zero:n
           {
             \skip_horizontal:n { \textwidth + 6pt }
+            \seq_map_inline:Nn \l__pn_labels_seq { \refstepcounter{pdfnote} \label[#5]{##1} }
             \pdfannot~width~14pt~height~14pt~depth~0pt
               { /Subtype/Text /Name/Comment /C~[#1] /T~<\l__pn_title_str> /Contents~<\l__pn_str> /Open~false }
             \hss
@@ -259,9 +314,14 @@
     \nointerlineskip
   }
 \ExplSyntaxOff
-\NewDocumentEnvironment{coursenote}{O{} +b}{\side@put{\pdfnote{0.46 0.46 0.46}{Course note}{#1}{#2}}}{}
+% a \label inside a comment anchors at the icon; \cref prints "course note (p. 45)"
+\newcounter{pdfnote}\renewcommand{\thepdfnote}{\thepage}
+\crefformat{coursenote}{#2course note (p.~#1)#3}\Crefformat{coursenote}{#2Course note (p.~#1)#3}
+\crefformat{historynote}{#2history note (p.~#1)#3}\Crefformat{historynote}{#2History note (p.~#1)#3}
+\crefname{coursenote}{course note}{course notes}\crefname{historynote}{history note}{history notes}
+\NewDocumentEnvironment{coursenote}{O{} +b}{\side@put{\pdfnote{0.46 0.46 0.46}{Course note}{#1}{#2}{coursenote}}}{}
 % History: a fact from the history of physics/mathematics (brown PDF comment)
-\NewDocumentEnvironment{history}{O{} +b}{\side@put{\pdfnote{0.47 0.33 0.28}{History}{#1}{#2}}}{}
+\NewDocumentEnvironment{history}{O{} +b}{\side@put{\pdfnote{0.47 0.33 0.28}{History}{#1}{#2}{historynote}}}{}
 % Examples and proofs: in the text, boxed like the theorems (green / light red)
 \tcolorboxenvironment{example}{thmbox=intcol}
 \NewDocumentEnvironment{sideexample}{o +b}{\IfValueTF{#1}{\begin{example}[#1]}{\begin{example}}#2\end{example}}{}

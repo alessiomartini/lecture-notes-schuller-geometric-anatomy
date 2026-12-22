@@ -6,7 +6,7 @@ of the video where it is said.
 
 - Videos: [YouTube playlist](https://www.youtube.com/playlist?list=PLPH7f_7ZlzxTi6kS4vCmv4ZKm9u8g5yic),
   [FAU.tv](https://www.fau.tv/series/lectures-on-the-geometric-anatomy-of-theoretical-physics-w13).
-- Build: `cd lecture-notes && python build.py all` (latexmk + scroll book `build/book.pdf`).
+- Build: `cd lecture-notes && python build.py all` (latexmk, A4 book `build/book.pdf`).
 - Transcripts: `python -I -X utf8 tools/transcripts.py` turns YouTube captions or whisper output in
   `materials/transcripts/raw/` into `materials/transcripts/CXX-V01.txt`; `tools/whisper.py` transcribes
   lectures without captions. `materials/` is gitignored (third-party material, never committed).
