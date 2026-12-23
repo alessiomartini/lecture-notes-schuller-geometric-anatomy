@@ -24,16 +24,16 @@
 % ==================================================================
 \section{A change of character: discovering the structures}\label{sec:qm-intro}
 
-``So good morning, welcome back'': having finished the formal part of the course, a rather informal chapter on applications \ts{26}{1}{0:08}. The first one is quantum mechanics on curved space. In this section and the next few the character of the course changes a little: instead of telling the truth, that is the existing structure, one discovers together how, in the formulae, methods and folklore of physics that everybody knows, one \emph{recognises} the structures found so far; good training in applying them \ts{26}{1}{0:28} \ts{26}{1}{0:48} \ts{26}{1}{1:09}.
+``So good morning, welcome back'': having finished the formal part of the course, a rather informal chapter on applications \ts{26}{1}{0:08}. The first one is quantum mechanics on curved space. In this section and the next few the character of the course changes a little: instead of telling the truth, that is the existing structure, one discovers together how, in the formulae, methods and folklore of physics that everybody knows, one \emph{recognises} the structures found so far; good training in applying them \ts{26}{1}{0:28}\ts{26}{1}{0:48}\ts{26}{1}{1:09}.
 
 % ==================================================================
 \section{Quantum mechanics in the textbook way}\label{sec:qm-textbook}
 
-Quantum mechanics is presented in introductory courses as follows \ts{26}{1}{1:09}. In a position space representation a wave function $\psi$ is an element of $L^2(\R^d)$, for most physics $d=3$ \ts{26}{1}{1:30} \ts{26}{1}{1:51}. Let $\mathcal L^2(\R^d)$ (calligraphic) be the space of complex valued functions $\psi$ on $\R^d$ such that
+Quantum mechanics is presented in introductory courses as follows \ts{26}{1}{1:09}. In a position space representation a wave function $\psi$ is an element of $L^2(\R^d)$, for most physics $d=3$ \ts{26}{1}{1:30}\ts{26}{1}{1:51}. Let $\mathcal L^2(\R^d)$ (calligraphic) be the space of complex valued functions $\psi$ on $\R^d$ such that
 \[
   \int\mathrm d^dx\,|\psi(x)|^2<\infty ,
 \]
-and $L^2(\R^d)$ the space of \emph{equivalence classes}: $\psi\sim\varphi$ if $\int|\psi-\varphi|^2=0$ \ts{26}{1}{2:12} \ts{26}{1}{2:33} \ts{26}{1}{2:58} \ts{26}{1}{3:19}. One needs the Lebesgue integral rather than the Riemann integral, and there are further subtleties which are disregarded here \ts{26}{1}{3:40}.
+and $L^2(\R^d)$ the space of \emph{equivalence classes}: $\psi\sim\varphi$ if $\int|\psi-\varphi|^2=0$ \ts{26}{1}{2:12}\ts{26}{1}{2:33}\ts{26}{1}{2:58}\ts{26}{1}{3:19}. One needs the Lebesgue integral rather than the Riemann integral, and there are further subtleties which are disregarded here \ts{26}{1}{3:40}.
 
 In a representation one wants self-adjoint operators $Q^i$ and $P_i$, $i=1,\dots,d$, acting linearly on $L^2$, self-adjoint with respect to the inner product
 \[
@@ -43,19 +43,19 @@ and satisfying the commutation relations
 \[
   [Q^i,Q^j]=0,\qquad[Q^i,P_j]=\mathrm i\,\delta^i{}_j,\qquad[P_i,P_j]=0
 \]
-(one may insert $\hbar$; here $\hbar=1$) \ts{26}{1}{4:00} \ts{26}{1}{4:22} \ts{26}{1}{4:43} \ts{26}{1}{5:03} \ts{26}{1}{5:24}. The standard folklore: represent $Q^i$ on $\psi$ by multiplication with the coordinate and $P_i=-\mathrm i\hbar\partial_i$, that is
+(one may insert $\hbar$; here $\hbar=1$) \ts{26}{1}{4:00}\ts{26}{1}{4:22}\ts{26}{1}{4:43}\ts{26}{1}{5:03}\ts{26}{1}{5:24}. The standard folklore: represent $Q^i$ on $\psi$ by multiplication with the coordinate and $P_i=-\mathrm i\hbar\partial_i$, that is
 \[
   (Q^i\psi)(x)=x^i\psi(x),\qquad(P_i\psi)(x)=-\mathrm i\,\partial_i\psi(x)
 \]
-\ts{26}{1}{5:47} \ts{26}{1}{6:09}.
+\ts{26}{1}{5:47}\ts{26}{1}{6:09}.
 \begin{coursenote}[Slip: the $\mathrm i$]
-In class the commutation relation is first said as ``$Q^iP_j$ is $\delta_{ij}$'', without the $\mathrm i$; a few minutes later the calculation gives $\mathrm i\delta$, which is the one above. \ts{26}{1}{5:03} \ts{26}{1}{14:58}
+In class the commutation relation is first said as ``$Q^iP_j$ is $\delta_{ij}$'', without the $\mathrm i$; a few minutes later the calculation gives $\mathrm i\delta$, which is the one above. \ts{26}{1}{5:03}\ts{26}{1}{14:58}
 \end{coursenote}
-The problem with this folklore \ts{26}{1}{6:09}: a square integrable function cannot in general be differentiated (``a function that just consists of little boxes''), so $L^2$ is the wrong domain for $P_i$; and the product of a square integrable function with the coordinate need not be square integrable, so it is also the wrong target \ts{26}{1}{6:30} \ts{26}{1}{6:51} \ts{26}{1}{7:15}. This affects the difference between hermiticity and self-adjointness \ts{26}{1}{7:36}.
+The problem with this folklore \ts{26}{1}{6:09}: a square integrable function cannot in general be differentiated (``a function that just consists of little boxes''), so $L^2$ is the wrong domain for $P_i$; and the product of a square integrable function with the coordinate need not be square integrable, so it is also the wrong target \ts{26}{1}{6:30}\ts{26}{1}{6:51}\ts{26}{1}{7:15}. This affects the difference between hermiticity and self-adjointness \ts{26}{1}{7:36}.
 \begin{secondary}[Beyond the core: the Gelfand triple]
-The issues of domains and targets are taken care of by the \emph{Gelfand triple}: take the space $\mathcal S$ of Schwartz functions (rapidly decreasing, arbitrarily often differentiable), certainly square integrable; $Q^i$ and $P_i$ map $\mathcal S\to\mathcal S$ and are first defined there. The space $L^2$ embeds into the dual $\mathcal S'$ (the tempered distributions, linear functionals of a certain type on $\mathcal S$), and the operators defined on $\mathcal S$ can then be lifted to $\mathcal S'$ (``and then you can do everything you want to do''), so $\mathcal S\subset L^2\subset\mathcal S'$ \ts{26}{1}{7:56} \ts{26}{1}{8:17} \ts{26}{1}{8:40} \ts{26}{1}{9:01}. The lecturer explained this at length in his statistical mechanics lecture, and does not look into it here: it has more to do with functional analysis than with differential geometry \ts{26}{1}{9:21} \ts{26}{1}{9:42}.
+The issues of domains and targets are taken care of by the \emph{Gelfand triple}: take the space $\mathcal S$ of Schwartz functions (rapidly decreasing, arbitrarily often differentiable), certainly square integrable; $Q^i$ and $P_i$ map $\mathcal S\to\mathcal S$ and are first defined there. The space $L^2$ embeds into the dual $\mathcal S'$ (the tempered distributions, linear functionals of a certain type on $\mathcal S$), and the operators defined on $\mathcal S$ can then be lifted to $\mathcal S'$ (``and then you can do everything you want to do''), so $\mathcal S\subset L^2\subset\mathcal S'$ \ts{26}{1}{7:56}\ts{26}{1}{8:17}\ts{26}{1}{8:40}\ts{26}{1}{9:01}. The lecturer explained this at length in his statistical mechanics lecture, and does not look into it here: it has more to do with functional analysis than with differential geometry \ts{26}{1}{9:21}\ts{26}{1}{9:42}.
 \end{secondary}
-\textbf{The real issue} \ts{26}{1}{10:02}: it is very often said that the wave function is exactly this, a complex valued function on physical space. ``It turns out that this is an untenable point of view; this is simply not correct.'' From this starting point one is led to claims such as ``this is the right quantisation rule for the operators'', but it only works if $Q^i$ and $P_i$ represent position and momentum in Cartesian coordinates, and that is also wrong; to solve this one has to get rid of the idea that wave functions are complex valued functions \ts{26}{1}{10:22} \ts{26}{1}{10:43}.
+\textbf{The real issue} \ts{26}{1}{10:02}: it is very often said that the wave function is exactly this, a complex valued function on physical space. ``It turns out that this is an untenable point of view; this is simply not correct.'' From this starting point one is led to claims such as ``this is the right quantisation rule for the operators'', but it only works if $Q^i$ and $P_i$ represent position and momentum in Cartesian coordinates, and that is also wrong; to solve this one has to get rid of the idea that wave functions are complex valued functions \ts{26}{1}{10:22}\ts{26}{1}{10:43}.
 
 % ==================================================================
 \section{The Cartesian check}\label{sec:qm-cartesian}
@@ -63,7 +63,7 @@ The issues of domains and targets are taken care of by the \emph{Gelfand triple}
 First a quick check that $Q^i$ and $P_i$ of the standard view have the right properties \ts{26}{1}{11:04}, acting on a suitable restriction of $L^2$ (test functions decaying fast enough) \ts{26}{1}{12:28}.
 \begin{proposition}[Cartesian coordinates]\label{prop:qm-cartesian}
 For $Q^i=x^i\cdot$ and $P_j=-\mathrm i\partial_j$ on $\R^d$ with the inner product above: (a) $Q^i$ and $P_j$ are symmetric, $\langle\psi,P_j\varphi\rangle=\langle P_j\psi,\varphi\rangle$ (and likewise for $Q^i$); (b) $[Q^i,P_j]=\mathrm i\delta^i{}_j$.
-\ts{26}{1}{11:25} \ts{26}{1}{11:46}
+\ts{26}{1}{11:25}\ts{26}{1}{11:46}
 \end{proposition}
 \begin{proof}
 (a) $Q^i$ is multiplication by a real function, so it is symmetric under the integral. For $P_j$,
@@ -74,7 +74,7 @@ For $Q^i=x^i\cdot$ and $P_j=-\mathrm i\partial_j$ on $\R^d$ with the inner produ
   &=\int\mathrm d^dx\,(-\mathrm i\partial_j\psi)^*\varphi .
   \end{aligned}
 \]
-The integration by parts moves $\partial_j$ onto the only other factor, with a minus sign; the $\mathrm i$ left over goes into the starred bracket and becomes $-\mathrm i$ \ts{26}{1}{12:07} \ts{26}{1}{12:28} \ts{26}{1}{12:48} \ts{26}{1}{13:09}.
+The integration by parts moves $\partial_j$ onto the only other factor, with a minus sign; the $\mathrm i$ left over goes into the starred bracket and becomes $-\mathrm i$ \ts{26}{1}{12:07}\ts{26}{1}{12:28}\ts{26}{1}{12:48}\ts{26}{1}{13:09}.
 
 (b) Apply the commutator to a function $\psi$ \ts{26}{1}{13:52}:
 \[
@@ -84,26 +84,26 @@ The integration by parts moves $\partial_j$ onto the only other factor, with a m
   &=\mathrm i\delta^i{}_j\psi .
   \end{aligned}
 \]
-\ts{26}{1}{14:16} \ts{26}{1}{14:37} \ts{26}{1}{14:58}
+\ts{26}{1}{14:16}\ts{26}{1}{14:37}\ts{26}{1}{14:58}
 \end{proof}
-``Everything is absolutely simple and easy, so why do we worry?'' Because we are differential geometers, and one thing we do not want to take for granted is that we are restricted to a particular choice of coordinates: ``there is no detector that detects in physical space coordinates; coordinates are a product of our imagination'' \ts{26}{1}{14:58} \ts{26}{1}{15:18}.
+``Everything is absolutely simple and easy, so why do we worry?'' Because we are differential geometers, and one thing we do not want to take for granted is that we are restricted to a particular choice of coordinates: ``there is no detector that detects in physical space coordinates; coordinates are a product of our imagination'' \ts{26}{1}{14:58}\ts{26}{1}{15:18}.
 
 % ==================================================================
 \section{Polar coordinates: where it breaks}\label{sec:qm-polar}
 
-To discover what goes wrong, take $\R^2$ without the origin, with the usual polar coordinates $(r,\theta)$ (the general case follows once we have the idea of what goes wrong and how to repair it) \ts{26}{1}{15:41} \ts{26}{1}{16:01} \ts{26}{1}{16:21}. Define, with $\alpha\in\{r,\theta\}$,
+To discover what goes wrong, take $\R^2$ without the origin, with the usual polar coordinates $(r,\theta)$ (the general case follows once we have the idea of what goes wrong and how to repair it) \ts{26}{1}{15:41}\ts{26}{1}{16:01}\ts{26}{1}{16:21}. Define, with $\alpha\in\{r,\theta\}$,
 \[
   Q^\alpha:=\text{multiplication by }(r,\theta),\qquad P_\alpha:=-\mathrm i\,\partial_\alpha ,
 \]
-that is $P_r=-\mathrm i\partial/\partial r$ and $P_\theta=-\mathrm i\partial/\partial\theta$ \ts{26}{1}{16:42} \ts{26}{1}{17:03}. They satisfy $[Q^\alpha,P_\beta]=\mathrm i\delta^\alpha{}_\beta$, by the same computation as in \cref{prop:qm-cartesian}(b): only the facts that a coordinate derived with respect to itself gives $1$ and with respect to another coordinate gives $0$ are used \ts{26}{1}{17:24} \ts{26}{1}{17:44}. No problem as far as the commutation relations are concerned.
+that is $P_r=-\mathrm i\partial/\partial r$ and $P_\theta=-\mathrm i\partial/\partial\theta$ \ts{26}{1}{16:42}\ts{26}{1}{17:03}. They satisfy $[Q^\alpha,P_\beta]=\mathrm i\delta^\alpha{}_\beta$, by the same computation as in \cref{prop:qm-cartesian}(b): only the facts that a coordinate derived with respect to itself gives $1$ and with respect to another coordinate gives $0$ are used \ts{26}{1}{17:24}\ts{26}{1}{17:44}. No problem as far as the commutation relations are concerned.
 
-\textbf{The inner product} \ts{26}{1}{18:05} \ts{26}{1}{18:31}: still thinking of $\psi$ as a complex valued function, the two-dimensional integral becomes
+\textbf{The inner product} \ts{26}{1}{18:05}\ts{26}{1}{18:31}: still thinking of $\psi$ as a complex valued function, the two-dimensional integral becomes
 \[
   \langle\psi,\varphi\rangle=\int\mathrm dr\,\mathrm d\theta\;r\;\psi^*(r,\theta)\varphi(r,\theta),
 \]
-with the Jacobian $r$ of the change of coordinates ($\mathrm dx\,\mathrm dy=r\,\mathrm dr\,\mathrm d\theta$) \ts{26}{1}{18:52} \ts{26}{1}{19:13}. This is a proper inner product: ``nothing has happened because we legally changed coordinates'' \ts{26}{1}{19:35} \ts{26}{1}{19:55}.
+with the Jacobian $r$ of the change of coordinates ($\mathrm dx\,\mathrm dy=r\,\mathrm dr\,\mathrm d\theta$) \ts{26}{1}{18:52}\ts{26}{1}{19:13}. This is a proper inner product: ``nothing has happened because we legally changed coordinates'' \ts{26}{1}{19:35}\ts{26}{1}{19:55}.
 
-\textbf{Self-adjointness} \ts{26}{1}{20:17} \ts{26}{1}{20:38}. Follow the same recipe: integrate by parts to free $\varphi$ of the derivative; but now the derivative also hits the factor $r$ from the measure \ts{26}{1}{21:00} \ts{26}{1}{21:20} \ts{26}{1}{21:42} \ts{26}{1}{22:02} \ts{26}{1}{22:23} \ts{26}{1}{22:44} \ts{26}{1}{23:05}.
+\textbf{Self-adjointness} \ts{26}{1}{20:17}\ts{26}{1}{20:38}. Follow the same recipe: integrate by parts to free $\varphi$ of the derivative; but now the derivative also hits the factor $r$ from the measure \ts{26}{1}{21:00}\ts{26}{1}{21:20}\ts{26}{1}{21:42}\ts{26}{1}{22:02}\ts{26}{1}{22:23}\ts{26}{1}{22:44}\ts{26}{1}{23:05}.
 \begin{proposition}[Failure in polar coordinates]\label{prop:qm-polar}
 For $P_\alpha=-\mathrm i\partial_\alpha$ with the inner product $r\,\mathrm dr\,\mathrm d\theta$ and test functions,
 \[
@@ -111,12 +111,12 @@ For $P_\alpha=-\mathrm i\partial_\alpha$ with the inner product $r\,\mathrm dr\,
   \langle\psi,P_r\varphi\rangle=\langle P_r\psi,\varphi\rangle+\mathrm i\!\int\!\mathrm dr\,\mathrm d\theta\,\psi^*\varphi .
 \]
 So $P_r$ is not symmetric, hence not self-adjoint.
-\ts{26}{1}{23:25} \ts{26}{1}{23:47} \ts{26}{1}{24:12}
+\ts{26}{1}{23:25}\ts{26}{1}{23:47}\ts{26}{1}{24:12}
 \end{proposition}
 \begin{proof}
-\emph{Case $\alpha=\theta$} \ts{26}{1}{23:25} \ts{26}{1}{23:47}: $r$ is not seen by $\partial_\theta$, so it can be pulled out and the Cartesian argument goes through.
+\emph{Case $\alpha=\theta$} \ts{26}{1}{23:25}\ts{26}{1}{23:47}: $r$ is not seen by $\partial_\theta$, so it can be pulled out and the Cartesian argument goes through.
 
-\emph{Case $\alpha=r$} \ts{26}{1}{24:12} \ts{26}{1}{24:33}: integrate by parts and use the product rule on $r\psi^*$,
+\emph{Case $\alpha=r$} \ts{26}{1}{24:12}\ts{26}{1}{24:33}: integrate by parts and use the product rule on $r\psi^*$,
 \[
   \begin{aligned}
   \langle\psi,P_r\varphi\rangle&=\int\!\mathrm dr\,\mathrm d\theta\,r\psi^*(-\mathrm i\partial_r\varphi)\\
@@ -125,52 +125,52 @@ So $P_r$ is not symmetric, hence not self-adjoint.
   &\quad+\mathrm i\!\int\!\mathrm dr\,\mathrm d\theta\,\psi^*\varphi .
   \end{aligned}
 \]
-The first term is $\langle P_r\psi,\varphi\rangle$, the last is the extra term: $\partial_r$ acts on $r$ and ``all that is left is the $\psi^*$ itself'' \ts{26}{1}{24:54} \ts{26}{1}{25:14} \ts{26}{1}{25:35}.
+The first term is $\langle P_r\psi,\varphi\rangle$, the last is the extra term: $\partial_r$ acts on $r$ and ``all that is left is the $\psi^*$ itself'' \ts{26}{1}{24:54}\ts{26}{1}{25:14}\ts{26}{1}{25:35}.
 \end{proof}
 \begin{coursenote}[Sign of the extra term]
 In class the extra term is said first with a minus, ``minus $\mathrm i$ times the integral'' \ts{26}{1}{25:14}, and later (\ts{26}{1}{46:44}) with a plus; the integration by parts above gives $+\mathrm i$. The extra term does not contain the factor $r$ of the measure: it is not an integral against the proper volume form, ``there is an $r$ missing''. This does not matter for the next steps, where only the sum $\omega_r+\omega_r^*$ is determined.
 \end{coursenote}
-``This is an observation, and at this point one is inclined to give up'': the commutation relations are satisfied, but with non-Cartesian coordinates the whole thing simply does not work \ts{26}{1}{25:55} \ts{26}{1}{26:16}.
+``This is an observation, and at this point one is inclined to give up'': the commutation relations are satisfied, but with non-Cartesian coordinates the whole thing simply does not work \ts{26}{1}{25:55}\ts{26}{1}{26:16}.
 
 % ==================================================================
 \section{The idea: the wave function is a section}\label{sec:qm-idea}
 
-The discouraging point is that $\psi$ is ingrained as a map $\R^d\to\mathbb C$, suitably restricted (falling off fast, square integrable, \dots): ``it is the name \emph{wave function}''. The solution to the riddle is to forget about exactly this \ts{26}{1}{26:36} \ts{26}{1}{26:57} \ts{26}{1}{27:17} \ts{26}{1}{27:38}. ``You say: how would we forget about it, this is the first line in almost any quantum mechanics textbook''; but as differential geometers we have another idea: it could be that this is true only \emph{locally}. Vague idea: what if $\psi$ is a \emph{section of a $\mathbb C$-vector bundle} $E$ over $\R^d$ \ts{26}{1}{27:58} \ts{26}{1}{28:21}? Draw $\R^d$ in one dimension, attach at each point a fibre $\mathbb C$, with suitable projection; $\psi$ is a section; locally it looks like a function over $\R^d$ \ts{26}{1}{28:41} \ts{26}{1}{29:02} \ts{26}{1}{29:22}. This view has the property of being almost the same as the standard view: ``it would be ridiculous to solve a problem by deviating so far from the standard view that it has nothing to do with it anymore'' \ts{26}{1}{29:43}.
+The discouraging point is that $\psi$ is ingrained as a map $\R^d\to\mathbb C$, suitably restricted (falling off fast, square integrable, \dots): ``it is the name \emph{wave function}''. The solution to the riddle is to forget about exactly this \ts{26}{1}{26:36}\ts{26}{1}{26:57}\ts{26}{1}{27:17}\ts{26}{1}{27:38}. ``You say: how would we forget about it, this is the first line in almost any quantum mechanics textbook''; but as differential geometers we have another idea: it could be that this is true only \emph{locally}. Vague idea: what if $\psi$ is a \emph{section of a $\mathbb C$-vector bundle} $E$ over $\R^d$ \ts{26}{1}{27:58}\ts{26}{1}{28:21}? Draw $\R^d$ in one dimension, attach at each point a fibre $\mathbb C$, with suitable projection; $\psi$ is a section; locally it looks like a function over $\R^d$ \ts{26}{1}{28:41}\ts{26}{1}{29:02}\ts{26}{1}{29:22}. This view has the property of being almost the same as the standard view: ``it would be ridiculous to solve a problem by deviating so far from the standard view that it has nothing to do with it anymore'' \ts{26}{1}{29:43}.
 
-Which principal bundle? One can regard $E$ as an associated bundle of many principal bundles; but if we deal with \emph{general changes of coordinates} the bundle of interest is the \textbf{frame bundle} $LM$: a change of coordinates on the base induces a change of the frames, and this is how we study the behaviour of $\psi$ \ts{26}{1}{30:09} \ts{26}{1}{30:30} \ts{26}{1}{30:51}. So $E$ is an associated bundle to $LM\to M=\R^d$ (the left action of $GL(d,\R)$ on the fibre $\mathbb C$ is still to be chosen) \ts{26}{1}{31:13}.
+Which principal bundle? One can regard $E$ as an associated bundle of many principal bundles; but if we deal with \emph{general changes of coordinates} the bundle of interest is the \textbf{frame bundle} $LM$: a change of coordinates on the base induces a change of the frames, and this is how we study the behaviour of $\psi$ \ts{26}{1}{30:09}\ts{26}{1}{30:30}\ts{26}{1}{30:51}. So $E$ is an associated bundle to $LM\to M=\R^d$ (the left action of $GL(d,\R)$ on the fibre $\mathbb C$ is still to be chosen) \ts{26}{1}{31:13}.
 \begin{recall}[What a connection gives on an associated bundle]
 A connection on $LM$ gives a covariant derivative on sections of any associated vector bundle, and sections correspond to $\mathbb C$-valued equivariant \emph{functions on $LM$}, not on the base (\cref{thm:cd-key}); on those one has $D\Psi=\mathrm d\Psi+\omega\lact\Psi$ (\cref{thm:cd-DPhi}), pulled down to the base by a section as $\nabla_T s=\mathrm ds(T)+\omega_U(T)\lact s$ (\cref{def:cd-cov}).
 \end{recall}
-The idea \ts{26}{1}{31:35} \ts{26}{1}{31:57} \ts{26}{1}{32:18} \ts{26}{1}{32:38} \ts{26}{1}{32:58} \ts{26}{1}{33:20}: with the connection $\omega$ on the principal bundle (with the left action of $GL(d,\R)$ on the fibres) one takes the covariant exterior derivative $D\Psi$ of the function $\Psi$ on $LM$, then pulls it down with a section to the Yang--Mills field and gets a covariant derivative of $\psi$ on the base \ts{26}{1}{33:40} \ts{26}{1}{34:01} \ts{26}{1}{34:22} \ts{26}{1}{34:42}. This is very different from what was done so far, where $P=-\mathrm i\partial$ acted on the base, on $\psi$ as a function: as a section of the $\mathbb C$-bundle one \emph{must} have an extra term in order to have a geometric quantity \ts{26}{1}{35:03} \ts{26}{1}{35:24} \ts{26}{1}{35:44}.
+The idea \ts{26}{1}{31:35}\ts{26}{1}{31:57}\ts{26}{1}{32:18}\ts{26}{1}{32:38}\ts{26}{1}{32:58}\ts{26}{1}{33:20}: with the connection $\omega$ on the principal bundle (with the left action of $GL(d,\R)$ on the fibres) one takes the covariant exterior derivative $D\Psi$ of the function $\Psi$ on $LM$, then pulls it down with a section to the Yang--Mills field and gets a covariant derivative of $\psi$ on the base \ts{26}{1}{33:40}\ts{26}{1}{34:01}\ts{26}{1}{34:22}\ts{26}{1}{34:42}. This is very different from what was done so far, where $P=-\mathrm i\partial$ acted on the base, on $\psi$ as a function: as a section of the $\mathbb C$-bundle one \emph{must} have an extra term in order to have a geometric quantity \ts{26}{1}{35:03}\ts{26}{1}{35:24}\ts{26}{1}{35:44}.
 \begin{aside}[A cloudy idea, to be forgotten again]
-In class: this is a very vague idea, ``which we are now going to forget again''; the only thing taken from it is to modify the definition of the momentum operator by allowing an extra term, to be determined from down-to-earth physics calculations. We go back to the nuts and bolts on the base space and try to come back to the whole picture at the end; ``we only do stuff we fully understand rather than guessing and trying by trial and error'': start from quantum mechanics in Cartesian coordinates, which works, apply only valid operations (change of variables, integrals), and see in which direction one has to go \ts{26}{1}{36:06} \ts{26}{1}{36:26} \ts{26}{1}{39:46} \ts{26}{1}{40:07} \ts{26}{1}{40:27}.
+In class: this is a very vague idea, ``which we are now going to forget again''; the only thing taken from it is to modify the definition of the momentum operator by allowing an extra term, to be determined from down-to-earth physics calculations. We go back to the nuts and bolts on the base space and try to come back to the whole picture at the end; ``we only do stuff we fully understand rather than guessing and trying by trial and error'': start from quantum mechanics in Cartesian coordinates, which works, apply only valid operations (change of variables, integrals), and see in which direction one has to go \ts{26}{1}{36:06}\ts{26}{1}{36:26}\ts{26}{1}{39:46}\ts{26}{1}{40:07}\ts{26}{1}{40:27}.
 \end{aside}
 \begin{coursenote}[Student questions]
-(1) A student asks which projection is meant (\ts{26}{1}{36:48}): there are two bundles, $\pi_E\colon E\to M$ with the fibre $\mathbb C$ over each point of the base, and $\pi\colon LM\to M$ whose fibre over each point is the set of all frames of the tangent space; the latter takes one down to $\R^d$. (2) Another student asks whether one can write down the connection right now (\ts{26}{1}{38:04}). Answer: ``No; that is the point, this is the nature of research''; we have an idea, an extra term, and a derivative of a function which would be replaced by a covariant derivative of a section, and the extra term might cancel the unwanted term; ``that is what we are going to try'' \ts{26}{1}{38:24} \ts{26}{1}{38:45} \ts{26}{1}{39:06} \ts{26}{1}{39:26}.
+(1) A student asks which projection is meant (\ts{26}{1}{36:48}): there are two bundles, $\pi_E\colon E\to M$ with the fibre $\mathbb C$ over each point of the base, and $\pi\colon LM\to M$ whose fibre over each point is the set of all frames of the tangent space; the latter takes one down to $\R^d$. (2) Another student asks whether one can write down the connection right now (\ts{26}{1}{38:04}). Answer: ``No; that is the point, this is the nature of research''; we have an idea, an extra term, and a derivative of a function which would be replaced by a covariant derivative of a section, and the extra term might cancel the unwanted term; ``that is what we are going to try'' \ts{26}{1}{38:24}\ts{26}{1}{38:45}\ts{26}{1}{39:06}\ts{26}{1}{39:26}.
 \end{coursenote}
 
 % ==================================================================
 \section{The modified momentum in polar coordinates}\label{sec:qm-modified}
 
-So propose, rather simple-mindedly \ts{26}{1}{40:48} \ts{26}{1}{41:08}:
+So propose, rather simple-mindedly \ts{26}{1}{40:48}\ts{26}{1}{41:08}:
 \[
   P_\alpha:=-\mathrm i\,\nabla_\alpha ,
 \]
-with $\nabla$ a covariant derivative on a section of $E$. Recall the property (\cref{sec:cd-wish}, on a problem sheet): on a \emph{function} a covariant derivative acts like the partial derivative, $\nabla_Tf=T(f)$; on a \emph{section} it has an extra term with the Yang--Mills field \ts{26}{1}{41:29} \ts{26}{1}{41:50} \ts{26}{1}{42:11}:
+with $\nabla$ a covariant derivative on a section of $E$. Recall the property (\cref{sec:cd-wish}, on a problem sheet): on a \emph{function} a covariant derivative acts like the partial derivative, $\nabla_Tf=T(f)$; on a \emph{section} it has an extra term with the Yang--Mills field \ts{26}{1}{41:29}\ts{26}{1}{41:50}\ts{26}{1}{42:11}:
 \[
   \nabla_\alpha\psi=\partial_\alpha\psi+\omega_\alpha\psi,\qquad\omega_\alpha\in\mathbb C,
 \]
-since the Lie algebra of $GL(1,\mathbb C)$ acts on $\mathbb C$ by multiplication, and $\omega=\omega_\alpha\mathrm dx^\alpha$ is a $1$-form on the base (``this is the Yang--Mills field, because we are down on the base manifold'') \ts{26}{1}{42:31} \ts{26}{1}{42:51}. Assume the derivative in $P_\alpha$ is a covariant derivative on a section of a $\mathbb C$-line bundle, and not a partial derivative on a function \ts{26}{1}{43:12}. We determine the $\omega_\alpha$ by requiring self-adjointness.
+since the Lie algebra of $GL(1,\mathbb C)$ acts on $\mathbb C$ by multiplication, and $\omega=\omega_\alpha\mathrm dx^\alpha$ is a $1$-form on the base (``this is the Yang--Mills field, because we are down on the base manifold'') \ts{26}{1}{42:31}\ts{26}{1}{42:51}. Assume the derivative in $P_\alpha$ is a covariant derivative on a section of a $\mathbb C$-line bundle, and not a partial derivative on a function \ts{26}{1}{43:12}. We determine the $\omega_\alpha$ by requiring self-adjointness.
 
-\textbf{First attempt} \ts{26}{1}{43:12} \ts{26}{1}{43:34} \ts{26}{1}{43:55}. Compute $\langle\psi,P_\alpha\varphi\rangle$ as in \cref{prop:qm-polar}: after the integration by parts one has, besides the old terms, an extra integral $-\mathrm i\!\int\!\mathrm dr\,\mathrm d\theta\,r\,\psi^*\omega_\alpha\varphi$ \ts{26}{1}{44:16} \ts{26}{1}{44:37} \ts{26}{1}{44:58} \ts{26}{1}{45:19}. For $\alpha=\theta$ no correction is needed, so choose $\omega_\theta=0$ \ts{26}{1}{45:41} \ts{26}{1}{46:02}. For $\alpha=r$ one has the old extra term and the new one, and \emph{in the first attempt} one chooses $\omega_r=1/r$ for them to cancel ``(up to a sign)'' \ts{26}{1}{46:23} \ts{26}{1}{46:44} \ts{26}{1}{47:06} \ts{26}{1}{47:27} \ts{26}{1}{47:48}.
+\textbf{First attempt} \ts{26}{1}{43:12}\ts{26}{1}{43:34}\ts{26}{1}{43:55}. Compute $\langle\psi,P_\alpha\varphi\rangle$ as in \cref{prop:qm-polar}: after the integration by parts one has, besides the old terms, an extra integral $-\mathrm i\!\int\!\mathrm dr\,\mathrm d\theta\,r\,\psi^*\omega_\alpha\varphi$ \ts{26}{1}{44:16}\ts{26}{1}{44:37}\ts{26}{1}{44:58}\ts{26}{1}{45:19}. For $\alpha=\theta$ no correction is needed, so choose $\omega_\theta=0$ \ts{26}{1}{45:41}\ts{26}{1}{46:02}. For $\alpha=r$ one has the old extra term and the new one, and \emph{in the first attempt} one chooses $\omega_r=1/r$ for them to cancel ``(up to a sign)'' \ts{26}{1}{46:23}\ts{26}{1}{46:44}\ts{26}{1}{47:06}\ts{26}{1}{47:27}\ts{26}{1}{47:48}.
 
-\textbf{The commutation relations survive} \ts{26}{1}{48:12} \ts{26}{1}{48:33} \ts{26}{1}{48:54}. Does the change of $P$ destroy them? Strictly speaking, as said in the lecture, the $\psi$ on which $P_\alpha$ acts is a section $\Psi$ of the bundle, equivalently (\cref{thm:cd-key}) a $\mathbb C$-valued function on the principal bundle, and the function on the base is the pull-back by a section $\sigma$ of $LM$; this is put ``in the cloud'' for the moment \ts{26}{1}{49:14} \ts{26}{1}{49:35} \ts{26}{1}{49:56} \ts{26}{1}{50:17} \ts{26}{1}{50:38} \ts{26}{1}{50:59} \ts{26}{1}{51:20}. Acting on a function $f$ that really is a smooth function on the base ($\R^d$ as a manifold), $P_\alpha f=-\mathrm i\partial_\alpha f$, since the covariant derivative acts with an extra term only on sections of a bundle \ts{26}{1}{51:40} \ts{26}{1}{52:01}.
+\textbf{The commutation relations survive} \ts{26}{1}{48:12}\ts{26}{1}{48:33}\ts{26}{1}{48:54}. Does the change of $P$ destroy them? Strictly speaking, as said in the lecture, the $\psi$ on which $P_\alpha$ acts is a section $\Psi$ of the bundle, equivalently (\cref{thm:cd-key}) a $\mathbb C$-valued function on the principal bundle, and the function on the base is the pull-back by a section $\sigma$ of $LM$; this is put ``in the cloud'' for the moment \ts{26}{1}{49:14}\ts{26}{1}{49:35}\ts{26}{1}{49:56}\ts{26}{1}{50:17}\ts{26}{1}{50:38}\ts{26}{1}{50:59}\ts{26}{1}{51:20}. Acting on a function $f$ that really is a smooth function on the base ($\R^d$ as a manifold), $P_\alpha f=-\mathrm i\partial_\alpha f$, since the covariant derivative acts with an extra term only on sections of a bundle \ts{26}{1}{51:40}\ts{26}{1}{52:01}.
 \begin{proposition}[Commutation relations with the modified momentum]\label{prop:qm-ccr}
 With $Q^\alpha=$ multiplication by the coordinate function $x^\alpha$ and $P_\alpha=-\mathrm i\nabla_\alpha$, one has $[Q^\alpha,P_\beta]=\mathrm i\delta^\alpha{}_\beta$ on sections.
-\ts{26}{1}{52:23} \ts{26}{1}{52:46}
+\ts{26}{1}{52:23}\ts{26}{1}{52:46}
 \end{proposition}
 \begin{proof}
-Use the Leibniz rule of the covariant derivative, \cref{sec:cd-wish}\,(iii), with the \emph{function} $x^\alpha$ times the section $\psi$ \ts{26}{1}{53:06} \ts{26}{1}{53:27} \ts{26}{1}{53:48}:
+Use the Leibniz rule of the covariant derivative, \cref{sec:cd-wish}\,(iii), with the \emph{function} $x^\alpha$ times the section $\psi$ \ts{26}{1}{53:06}\ts{26}{1}{53:27}\ts{26}{1}{53:48}:
 \[
   \begin{aligned}
   [Q^\alpha,P_\beta]\psi&=-\mathrm i x^\alpha\nabla_\beta\psi+\mathrm i\nabla_\beta(x^\alpha\psi)\\
@@ -179,54 +179,54 @@ Use the Leibniz rule of the covariant derivative, \cref{sec:cd-wish}\,(iii), wit
   &=\mathrm i\delta^\alpha{}_\beta\psi .
   \end{aligned}
 \]
-\ts{26}{1}{54:08} \ts{26}{1}{54:30} \ts{26}{1}{54:51}
+\ts{26}{1}{54:08}\ts{26}{1}{54:30}\ts{26}{1}{54:51}
 \end{proof}
-``Hooray hooray'': although $P$ was modified by an extra term, which looked at naively, without understanding that it is a covariant derivative acting differently on vectors (elements of a vector bundle) than on functions, would leave one stuck with an $\omega$ term and no $\delta$; the difference is crucial. ``Only by the view of covariant derivatives and bundles do you get these two things to work together, the self-adjointness and the commutation relations'' \ts{26}{1}{55:12} \ts{26}{1}{55:32} \ts{26}{1}{55:53}. (The commutator $[P_\alpha,P_\beta]$ is not computed in class; ``you can show similarly''.) \ts{26}{1}{56:14}
+``Hooray hooray'': although $P$ was modified by an extra term, which looked at naively, without understanding that it is a covariant derivative acting differently on vectors (elements of a vector bundle) than on functions, would leave one stuck with an $\omega$ term and no $\delta$; the difference is crucial. ``Only by the view of covariant derivatives and bundles do you get these two things to work together, the self-adjointness and the commutation relations'' \ts{26}{1}{55:12}\ts{26}{1}{55:32}\ts{26}{1}{55:53}. (The commutator $[P_\alpha,P_\beta]$ is not computed in class; ``you can show similarly''.) \ts{26}{1}{56:14}
 \begin{coursenote}[$[P_\alpha,P_\beta]$]
 Not said in class: $[P_\alpha,P_\beta]\psi=-[\nabla_\alpha,\nabla_\beta]\psi=-(\partial_\alpha\omega_\beta-\partial_\beta\omega_\alpha)\psi=-F_{\alpha\beta}\psi$, the field strength of the abelian Yang--Mills field (\cref{sec:cv-base}). It vanishes for $\omega_\alpha=\tfrac12\partial_\alpha\ln\sqrt{\det g}$ found below (a gradient, hence closed), and for the imaginary part chosen $0$.
 \end{coursenote}
 
-\textbf{The mistake found after the break} \ts{26}{1}{56:14} \ts{26}{1}{56:34} \ts{26}{1}{56:55}. One could worry whether it works only in polar coordinates and only in two dimensions; before treating the general case, a correction: ``in the break I realised we just made a mistake'' (the lecturer, who asked the audience to find it). In the first attempt the term $\int\mathrm dr\,\mathrm d\theta\,r(-\mathrm i\partial\psi)^*\varphi$ was identified with $\langle P_\alpha\psi,\varphi\rangle$, but $P_\alpha$ now has the extra term when acting on $\psi$ \ts{26}{1}{57:16} \ts{26}{1}{57:44} \ts{26}{1}{58:06}. Do it right \ts{26}{1}{58:27}: write what we want, $\langle P_\alpha\psi,\varphi\rangle=\int r\,[(-\mathrm i)(\partial_\alpha+\omega_\alpha)\psi]^*\varphi$; compared with the direct computation one subtracts what was wrongly added, namely $\mathrm i\!\int r\,\omega_\alpha^*\psi^*\varphi$, so that in the end the two extra terms (that of $\omega_\alpha\varphi$ and that of $\omega_\alpha^*\psi$) have to cancel the term from the derivative of $r$ \ts{26}{1}{58:48} \ts{26}{1}{59:08} \ts{26}{1}{59:29} \ts{26}{1}{59:50} \ts{26}{1}{1:00:11} \ts{26}{1}{1:00:33}. The condition (``the same up to the fact that here is an $\omega$ and there is a starred $\omega$'') is
+\textbf{The mistake found after the break} \ts{26}{1}{56:14}\ts{26}{1}{56:34}\ts{26}{1}{56:55}. One could worry whether it works only in polar coordinates and only in two dimensions; before treating the general case, a correction: ``in the break I realised we just made a mistake'' (the lecturer, who asked the audience to find it). In the first attempt the term $\int\mathrm dr\,\mathrm d\theta\,r(-\mathrm i\partial\psi)^*\varphi$ was identified with $\langle P_\alpha\psi,\varphi\rangle$, but $P_\alpha$ now has the extra term when acting on $\psi$ \ts{26}{1}{57:16}\ts{26}{1}{57:44}\ts{26}{1}{58:06}. Do it right \ts{26}{1}{58:27}: write what we want, $\langle P_\alpha\psi,\varphi\rangle=\int r\,[(-\mathrm i)(\partial_\alpha+\omega_\alpha)\psi]^*\varphi$; compared with the direct computation one subtracts what was wrongly added, namely $\mathrm i\!\int r\,\omega_\alpha^*\psi^*\varphi$, so that in the end the two extra terms (that of $\omega_\alpha\varphi$ and that of $\omega_\alpha^*\psi$) have to cancel the term from the derivative of $r$ \ts{26}{1}{58:48}\ts{26}{1}{59:08}\ts{26}{1}{59:29}\ts{26}{1}{59:50}\ts{26}{1}{1:00:11}\ts{26}{1}{1:00:33}. The condition (``the same up to the fact that here is an $\omega$ and there is a starred $\omega$'') is
 \[
   r\,(\omega_r+\omega_r^*)=1,\qquad\text{i.e.}\qquad2\,\mathrm{Re}\,\omega_r=\frac1r ,
 \]
-and $\omega_\theta=0$ \ts{26}{1}{1:00:59} \ts{26}{1}{1:01:21} \ts{26}{1}{1:01:49}. Only the real part is determined; ``what do we do about the imaginary part? We could leave it open'': it can be chosen $0$ and nothing changes; this condition is only for $\alpha=r$ \ts{26}{1}{1:02:10} \ts{26}{1}{1:02:38}. The first-attempt value $\omega_r=1/r$ was therefore wrong by a factor $2$ (the $\omega_r$ appears twice, in $P_r$ and, starred, in the adjoint).
+and $\omega_\theta=0$ \ts{26}{1}{1:00:59}\ts{26}{1}{1:01:21}\ts{26}{1}{1:01:49}. Only the real part is determined; ``what do we do about the imaginary part? We could leave it open'': it can be chosen $0$ and nothing changes; this condition is only for $\alpha=r$ \ts{26}{1}{1:02:10}\ts{26}{1}{1:02:38}. The first-attempt value $\omega_r=1/r$ was therefore wrong by a factor $2$ (the $\omega_r$ appears twice, in $P_r$ and, starred, in the adjoint).
 \begin{coursenote}[Details of the correction]
 In class the correction is done on the blackboard with several signs said aloud and rectified (``please correct my signs if there should be a mistake''). The derivation above, with the two $\omega$ terms and the term from $\partial_r r=1$, is the one that leads to the final condition stated in class; the result agrees with the general formula of \cref{thm:qm-general} below. \ts{26}{1}{58:48}
 \end{coursenote}
-The commutation relations were already checked, so they work fine \ts{26}{1}{1:02:38} \ts{26}{1}{1:02:59}.
+The commutation relations were already checked, so they work fine \ts{26}{1}{1:02:38}\ts{26}{1}{1:02:59}.
 
 % ==================================================================
 \section{General coordinates: a metric manifold}\label{sec:qm-general}
 
-This was the introductory example in which the problem was detected; now in more generality \ts{26}{1}{1:02:59} \ts{26}{1}{1:03:24}. For the integral $\int\mathrm d^dx$ we need a volume density. Let $g$ be a section of the $(0,2)$-tensor bundle over the base with
+This was the introductory example in which the problem was detected; now in more generality \ts{26}{1}{1:02:59}\ts{26}{1}{1:03:24}. For the integral $\int\mathrm d^dx$ we need a volume density. Let $g$ be a section of the $(0,2)$-tensor bundle over the base with
 \begin{enumerate}
-  \item[(i)] $g(X,Y)=g(Y,X)$ for all vector fields $X,Y$ (symmetric) \ts{26}{1}{1:03:45} \ts{26}{1}{1:04:07};
+  \item[(i)] $g(X,Y)=g(Y,X)$ for all vector fields $X,Y$ (symmetric) \ts{26}{1}{1:03:45}\ts{26}{1}{1:04:07};
   \item[(ii)] non-degenerate: if $g(X,Y)=0$ for all $Y$ then $X=0$ (pointwise) \ts{26}{1}{1:04:29};
-  \item[(iii)] positive signature: the matrix $g_{\alpha\beta}$ of its components in a chart is symmetric and positive definite, so that by Sylvester's theorem there is at each point a frame, i.e.\ a transformation $\frac{\partial x^\alpha}{\partial\tilde x^\mu}\frac{\partial x^\beta}{\partial\tilde x^\nu}g_{\alpha\beta}=\delta_{\mu\nu}$, in which it is the identity \ts{26}{1}{1:04:50} \ts{26}{1}{1:05:10} \ts{26}{1}{1:05:31} \ts{26}{1}{1:05:57}.
+  \item[(iii)] positive signature: the matrix $g_{\alpha\beta}$ of its components in a chart is symmetric and positive definite, so that by Sylvester's theorem there is at each point a frame, i.e.\ a transformation $\frac{\partial x^\alpha}{\partial\tilde x^\mu}\frac{\partial x^\beta}{\partial\tilde x^\nu}g_{\alpha\beta}=\delta_{\mu\nu}$, in which it is the identity \ts{26}{1}{1:04:50}\ts{26}{1}{1:05:10}\ts{26}{1}{1:05:31}\ts{26}{1}{1:05:57}.
 \end{enumerate}
 That is the standard inner product at each point; but frames at each point producing it do not necessarily come from coordinates in an extended region \ts{26}{1}{1:06:19}. A smooth manifold equipped with such a $g$ is called a \textbf{metric manifold} or \textbf{Riemannian manifold} \ts{26}{1}{1:06:40}.
 
-One thing it gives us is the determinant $\det g$ of the matrix of components \ts{26}{1}{1:07:00}: funny at first sight, since normally one takes determinants of endomorphisms (indices up and down), but in any frame one can take the determinant of a bilinear form and get a number. It does not behave as a scalar under a change of coordinates: it picks up the \emph{square} of the Jacobian, so $\sqrt{\det g}$ picks up the Jacobian, precisely the inverse of the factor picked up by $\mathrm d^dx$ \ts{26}{1}{1:07:21} \ts{26}{1}{1:07:42} \ts{26}{1}{1:08:02}. So the Jacobian factors cancel in $\sqrt{\det g}\,\mathrm d^dx$, and if one wants an integral over a manifold of a scalar function one always includes this factor ``and then we never again need to worry about the Jacobians'' \ts{26}{1}{1:08:22} \ts{26}{1}{1:09:05}. The famous Cartesian coordinates exist only in flat space, with the metric of this form everywhere, so $\sqrt{\det g}=1$: ``that is why it is normally never written; secretly there is a $1$ and it remains $1$'' \ts{26}{1}{1:08:22} \ts{26}{1}{1:08:44}.
+One thing it gives us is the determinant $\det g$ of the matrix of components \ts{26}{1}{1:07:00}: funny at first sight, since normally one takes determinants of endomorphisms (indices up and down), but in any frame one can take the determinant of a bilinear form and get a number. It does not behave as a scalar under a change of coordinates: it picks up the \emph{square} of the Jacobian, so $\sqrt{\det g}$ picks up the Jacobian, precisely the inverse of the factor picked up by $\mathrm d^dx$ \ts{26}{1}{1:07:21}\ts{26}{1}{1:07:42}\ts{26}{1}{1:08:02}. So the Jacobian factors cancel in $\sqrt{\det g}\,\mathrm d^dx$, and if one wants an integral over a manifold of a scalar function one always includes this factor ``and then we never again need to worry about the Jacobians'' \ts{26}{1}{1:08:22}\ts{26}{1}{1:09:05}. The famous Cartesian coordinates exist only in flat space, with the metric of this form everywhere, so $\sqrt{\det g}=1$: ``that is why it is normally never written; secretly there is a $1$ and it remains $1$'' \ts{26}{1}{1:08:22}\ts{26}{1}{1:08:44}.
 \begin{definition}[New concepts: the inner product on a metric manifold]\label{def:qm-inner}
 For a chart $(U,x)$ of a metric manifold $(M,g)$ and sections $\psi,\varphi$ with support in $U$, with the components $g=g_{\alpha\beta}\,\mathrm dx^\alpha\otimes\mathrm dx^\beta$ in this chart,
 \[
   \langle\psi,\varphi\rangle:=\int\mathrm d^dx\,\sqrt{\det g}\;\psi^*(x)\,\varphi(x).
 \]
-\ts{26}{1}{1:09:25} \ts{26}{1}{1:09:48}
+\ts{26}{1}{1:09:25}\ts{26}{1}{1:09:48}
 \end{definition}
-For $M=\R^d$ and coordinates which give everywhere $g=\delta$ one has the old integral, and a change of coordinates only gives another representation of the same integral. But nobody forces one to start with a metric admitting such a coordinate system; and then the formula still works: so one puts an inner product on a \emph{curved} physical space, and does quantum mechanics there, for instance on a sphere (``how does an electron that is for some reason confined to a sphere behave? You need to start here'') \ts{26}{1}{1:10:08} \ts{26}{1}{1:10:29} \ts{26}{1}{1:10:50}. For the polar coordinates of the flat plane: $g=\mathrm{diag}(1,r^2)$ (a student confirms ``absolutely right''), $\det g=r^2$ and $\sqrt{\det g}=r$, which is the $r$ above \ts{26}{1}{1:13:55} \ts{26}{1}{1:14:17} \ts{26}{1}{1:14:37} \ts{26}{1}{1:14:58}.
+For $M=\R^d$ and coordinates which give everywhere $g=\delta$ one has the old integral, and a change of coordinates only gives another representation of the same integral. But nobody forces one to start with a metric admitting such a coordinate system; and then the formula still works: so one puts an inner product on a \emph{curved} physical space, and does quantum mechanics there, for instance on a sphere (``how does an electron that is for some reason confined to a sphere behave? You need to start here'') \ts{26}{1}{1:10:08}\ts{26}{1}{1:10:29}\ts{26}{1}{1:10:50}. For the polar coordinates of the flat plane: $g=\mathrm{diag}(1,r^2)$ (a student confirms ``absolutely right''), $\det g=r^2$ and $\sqrt{\det g}=r$, which is the $r$ above \ts{26}{1}{1:13:55}\ts{26}{1}{1:14:17}\ts{26}{1}{1:14:37}\ts{26}{1}{1:14:58}.
 
-\textbf{The general computation} \ts{26}{1}{1:11:11} \ts{26}{1}{1:11:32}. Take $P_j=-\mathrm i\nabla_j=-\mathrm i(\partial_j+\omega_j)$ with $\omega_j$ the components of the Yang--Mills field in the same coordinates (a $1$-form on the base), and $Q^j$ multiplication by the coordinate; on a function $\nabla_j$ is the partial derivative \ts{26}{1}{1:11:52} \ts{26}{1}{1:12:13}. $Q^j$ is always hermitian (real coordinate function), so only $P_j$ can cause problems \ts{26}{1}{1:12:34} \ts{26}{1}{1:12:54}.
+\textbf{The general computation} \ts{26}{1}{1:11:11}\ts{26}{1}{1:11:32}. Take $P_j=-\mathrm i\nabla_j=-\mathrm i(\partial_j+\omega_j)$ with $\omega_j$ the components of the Yang--Mills field in the same coordinates (a $1$-form on the base), and $Q^j$ multiplication by the coordinate; on a function $\nabla_j$ is the partial derivative \ts{26}{1}{1:11:52}\ts{26}{1}{1:12:13}. $Q^j$ is always hermitian (real coordinate function), so only $P_j$ can cause problems \ts{26}{1}{1:12:34}\ts{26}{1}{1:12:54}.
 \begin{theorem}[Self-adjointness of $P_j$ on a metric manifold]\label{thm:qm-general}
 In a chart, for test functions, $P_j=-\mathrm i(\partial_j+\omega_j)$ is symmetric with respect to the inner product of \cref{def:qm-inner} if and only if
 \[
   2\,\mathrm{Re}\,\omega_j=\partial_j\ln\sqrt{\det g}\qquad(j=1,\dots,d).
 \]
-\ts{26}{1}{1:20:50} \ts{26}{1}{1:21:13} \ts{26}{1}{1:21:33} \ts{26}{1}{1:21:54} \ts{26}{1}{1:22:18}
+\ts{26}{1}{1:20:50}\ts{26}{1}{1:21:13}\ts{26}{1}{1:21:33}\ts{26}{1}{1:21:54}\ts{26}{1}{1:22:18}
 \end{theorem}
 \begin{proof}
-Write $\gamma:=\sqrt{\det g}$ \ts{26}{1}{1:13:14} \ts{26}{1}{1:13:35}. The $\gamma$ is now not constant, it changes from point to point; the integration by parts also derives it \ts{26}{1}{1:13:55} \ts{26}{1}{1:15:18}:
+Write $\gamma:=\sqrt{\det g}$ \ts{26}{1}{1:13:14}\ts{26}{1}{1:13:35}. The $\gamma$ is now not constant, it changes from point to point; the integration by parts also derives it \ts{26}{1}{1:13:55}\ts{26}{1}{1:15:18}:
 \[
   \begin{aligned}
   \langle\psi,P_j\varphi\rangle&=\int\mathrm d^dx\,\gamma\,\psi^*(-\mathrm i)(\partial_j\varphi+\omega_j\varphi)\\
@@ -235,14 +235,14 @@ Write $\gamma:=\sqrt{\det g}$ \ts{26}{1}{1:13:14} \ts{26}{1}{1:13:35}. The $\gam
   &\quad-\mathrm i\!\int\!\mathrm d^dx\,\gamma\,\omega_j\,\psi^*\varphi .
   \end{aligned}
 \]
-\ts{26}{1}{1:15:40} \ts{26}{1}{1:16:01} \ts{26}{1}{1:16:22} \ts{26}{1}{1:16:43} \ts{26}{1}{1:17:06} \ts{26}{1}{1:17:28} \ts{26}{1}{1:17:51}. On the other side
+\ts{26}{1}{1:15:40}\ts{26}{1}{1:16:01}\ts{26}{1}{1:16:22}\ts{26}{1}{1:16:43}\ts{26}{1}{1:17:06}\ts{26}{1}{1:17:28}\ts{26}{1}{1:17:51}. On the other side
 \[
   \begin{aligned}
   \langle P_j\psi,\varphi\rangle&=\int\mathrm d^dx\,\gamma\,(-\mathrm i\partial_j\psi)^*\varphi\\
   &\quad+\mathrm i\!\int\!\mathrm d^dx\,\gamma\,\omega_j^*\,\psi^*\varphi ,
   \end{aligned}
 \]
-the first term being the one of ``adding $\omega_j$ in the first slot'', compensated by subtracting what was added \ts{26}{1}{1:18:12} \ts{26}{1}{1:18:33} \ts{26}{1}{1:18:56} \ts{26}{1}{1:19:21} \ts{26}{1}{1:19:41} \ts{26}{1}{1:20:04} \ts{26}{1}{1:20:26}. The difference is
+the first term being the one of ``adding $\omega_j$ in the first slot'', compensated by subtracting what was added \ts{26}{1}{1:18:12}\ts{26}{1}{1:18:33}\ts{26}{1}{1:18:56}\ts{26}{1}{1:19:21}\ts{26}{1}{1:19:41}\ts{26}{1}{1:20:04}\ts{26}{1}{1:20:26}. The difference is
 \[
   \begin{aligned}
   \langle\psi,P_j\varphi\rangle&-\langle P_j\psi,\varphi\rangle\\
@@ -250,29 +250,29 @@ the first term being the one of ``adding $\omega_j$ in the first slot'', compens
   &\qquad-\gamma(\omega_j+\omega_j^*)\bigr),
   \end{aligned}
 \]
-which vanishes for all $\psi,\varphi$ iff $\partial_j\gamma=\gamma\,2\mathrm{Re}\,\omega_j$; dividing by $\gamma$ gives the claim, since $\partial_j\gamma/\gamma=\partial_j\ln\gamma$ \ts{26}{1}{1:21:13} \ts{26}{1}{1:21:33}.
+which vanishes for all $\psi,\varphi$ iff $\partial_j\gamma=\gamma\,2\mathrm{Re}\,\omega_j$; dividing by $\gamma$ gives the claim, since $\partial_j\gamma/\gamma=\partial_j\ln\gamma$ \ts{26}{1}{1:21:13}\ts{26}{1}{1:21:33}.
 \end{proof}
-In words: take the square root of the determinant of the metric, take the logarithm and derive with respect to the coordinates; this gives twice the real part of the Yang--Mills field \ts{26}{1}{1:22:18} \ts{26}{1}{1:22:39}. The imaginary part is not fixed by this condition. The formula holds for a general manifold with a metric, locally, in a chart, because partial derivatives in a patch are used; in another patch it looks different but ``it meshes together properly'' \ts{26}{1}{1:24:47} \ts{26}{1}{1:25:08}.
+In words: take the square root of the determinant of the metric, take the logarithm and derive with respect to the coordinates; this gives twice the real part of the Yang--Mills field \ts{26}{1}{1:22:18}\ts{26}{1}{1:22:39}. The imaginary part is not fixed by this condition. The formula holds for a general manifold with a metric, locally, in a chart, because partial derivatives in a patch are used; in another patch it looks different but ``it meshes together properly'' \ts{26}{1}{1:24:47}\ts{26}{1}{1:25:08}.
 
-\textbf{Check with polar coordinates} \ts{26}{1}{1:22:39} \ts{26}{1}{1:23:01}. There $g_{rr}=1$, $g_{r\theta}=g_{\theta r}=0$, $g_{\theta\theta}=r^2$ for flat space coming from Cartesian coordinates, so $\det g=r^2$, $\sqrt{\det g}=r$ (everything positive, no absolute value needed) \ts{26}{1}{1:23:21} \ts{26}{1}{1:23:42}. Then
+\textbf{Check with polar coordinates} \ts{26}{1}{1:22:39}\ts{26}{1}{1:23:01}. There $g_{rr}=1$, $g_{r\theta}=g_{\theta r}=0$, $g_{\theta\theta}=r^2$ for flat space coming from Cartesian coordinates, so $\det g=r^2$, $\sqrt{\det g}=r$ (everything positive, no absolute value needed) \ts{26}{1}{1:23:21}\ts{26}{1}{1:23:42}. Then
 \[
   2\,\mathrm{Re}\,\omega_\theta=\partial_\theta\ln r=0,\qquad2\,\mathrm{Re}\,\omega_r=\partial_r\ln r=\frac1r ,
 \]
-exactly the result found by hand (with the correct factor, $\mathrm{Re}\,\omega_r=1/(2r)$) \ts{26}{1}{1:24:02} \ts{26}{1}{1:24:24}.
+exactly the result found by hand (with the correct factor, $\mathrm{Re}\,\omega_r=1/(2r)$) \ts{26}{1}{1:24:02}\ts{26}{1}{1:24:24}.
 \begin{coursenote}[A factor $2$ in the check]
 In class the check is spoken as ``$\partial_J R/R$ is $2\,\mathrm{Re}\,\omega$'' and then ``for $\omega_R$ this is $1/R$'', the factor $2$ is not carried through; the content is as above, in agreement with the corrected hand computation. Note also that the remark at the end of \cref{ch:l25} on a factor $2$ in front of a connection coefficient, announced there for this lecture, is not taken up again in class; here the $2$ is only the sum $\omega_j+\omega_j^*$, and the choice $\omega_j=\tfrac12\partial_j\ln\sqrt{\det g}$ is real, a genuine Yang--Mills field of $GL(1,\mathbb C)$ which is a gradient. [check later]
 \end{coursenote}
 
-\textbf{The result} \ts{26}{1}{1:25:08} \ts{26}{1}{1:25:31}: for the appropriate covariant derivative $P$ is well defined: ``we freed ourselves from any such folklore that says you cannot realise these commutation relations in self-adjoint form unless you are on a flat space; you can do it on a curved space, but even in flat space you can go to arbitrary coordinates, which on curved space you need, since there are no Cartesian coordinates, that is the whole point'' \ts{26}{1}{1:25:53} \ts{26}{1}{1:26:13}.
+\textbf{The result} \ts{26}{1}{1:25:08}\ts{26}{1}{1:25:31}: for the appropriate covariant derivative $P$ is well defined: ``we freed ourselves from any such folklore that says you cannot realise these commutation relations in self-adjoint form unless you are on a flat space; you can do it on a curved space, but even in flat space you can go to arbitrary coordinates, which on curved space you need, since there are no Cartesian coordinates, that is the whole point'' \ts{26}{1}{1:25:53}\ts{26}{1}{1:26:13}.
 
 % ==================================================================
 \section{Where do the objects live?}\label{sec:qm-where}
 
-This is a calculation which works out in a chart; we still have to understand where it lives \ts{26}{1}{1:26:13}. The $\omega_j$ is a Yang--Mills field: it has a tangent index down (a covector, a $1$-form on the base) and acts on $\psi$. If $\sigma$ is the section of the frame bundle which associates with every point of $U$ the frame induced by the coordinate chart $x\colon U\to\R^d$, then $\omega_j$ is the Yang--Mills field, the pull-back of a connection 1-form $\omega$ on $LM$ by this section \ts{26}{1}{1:26:33} \ts{26}{1}{1:26:53} \ts{26}{1}{1:28:38} \ts{26}{1}{1:28:58}. The $\psi$ is the pull-back to this chart of a section of the associated $\mathbb C$-bundle, which by the theorem is the same as a $\mathbb C$-valued function on the frame bundle (\cref{thm:cd-key}) \ts{26}{1}{1:27:14} \ts{26}{1}{1:27:36}. So on this chart $\psi$ is a complex valued function, ``but if you go to another chart it does not transform like a function: it transforms like such a pulled-back section of the vector bundle, or alternatively like a $\mathbb C$-valued function on the frame bundle'' \ts{26}{1}{1:27:56} \ts{26}{1}{1:28:16}. And the covariant derivative $\nabla_j$ on the base is to be understood as the pull-back of the covariant exterior derivative $D\Psi$ of the function $\Psi$ on the frame bundle, which also has to be pulled down \ts{26}{1}{1:29:19} \ts{26}{1}{1:29:39}.
+This is a calculation which works out in a chart; we still have to understand where it lives \ts{26}{1}{1:26:13}. The $\omega_j$ is a Yang--Mills field: it has a tangent index down (a covector, a $1$-form on the base) and acts on $\psi$. If $\sigma$ is the section of the frame bundle which associates with every point of $U$ the frame induced by the coordinate chart $x\colon U\to\R^d$, then $\omega_j$ is the Yang--Mills field, the pull-back of a connection 1-form $\omega$ on $LM$ by this section \ts{26}{1}{1:26:33}\ts{26}{1}{1:26:53}\ts{26}{1}{1:28:38}\ts{26}{1}{1:28:58}. The $\psi$ is the pull-back to this chart of a section of the associated $\mathbb C$-bundle, which by the theorem is the same as a $\mathbb C$-valued function on the frame bundle (\cref{thm:cd-key}) \ts{26}{1}{1:27:14}\ts{26}{1}{1:27:36}. So on this chart $\psi$ is a complex valued function, ``but if you go to another chart it does not transform like a function: it transforms like such a pulled-back section of the vector bundle, or alternatively like a $\mathbb C$-valued function on the frame bundle'' \ts{26}{1}{1:27:56}\ts{26}{1}{1:28:16}. And the covariant derivative $\nabla_j$ on the base is to be understood as the pull-back of the covariant exterior derivative $D\Psi$ of the function $\Psi$ on the frame bundle, which also has to be pulled down \ts{26}{1}{1:29:19}\ts{26}{1}{1:29:39}.
 
-These are thoughts on how the calculation on the base, which is a ``chart calculation'', with objects in charts and their transformation behaviour, is related to the geometric objects of the game; the aim is to deduce the overarching structure on the frame bundle and get a proper picture of quantum mechanics on curved spaces, in arbitrary coordinates; to be looked at in more detail next time \ts{26}{1}{1:30:00} \ts{26}{1}{1:30:21} \ts{26}{1}{1:31:23}.
+These are thoughts on how the calculation on the base, which is a ``chart calculation'', with objects in charts and their transformation behaviour, is related to the geometric objects of the game; the aim is to deduce the overarching structure on the frame bundle and get a proper picture of quantum mechanics on curved spaces, in arbitrary coordinates; to be looked at in more detail next time \ts{26}{1}{1:30:00}\ts{26}{1}{1:30:21}\ts{26}{1}{1:31:23}.
 
-\textbf{The message} \ts{26}{1}{1:30:42}. To reconcile this with what we know of quantum mechanics we have to go as far back as giving up the idea of a wave function being a function: ``this is just a bad idea''. This has nothing to do with the difficulties of space-time and relativity: it is already in basic non-relativistic quantum mechanics; if one wants quantum matter on a curved space-time, or quantum gravity, then failing to understand it there leaves no hope of understanding the bigger question \ts{26}{1}{1:31:03} \ts{26}{1}{1:31:23}. These concepts help to understand standard issues: ``one shouldn't start from the formal idea, the formal idea is only the guideline where you push what you already know'' \ts{26}{1}{1:31:44}. The next lecture is on Thursday.
+\textbf{The message} \ts{26}{1}{1:30:42}. To reconcile this with what we know of quantum mechanics we have to go as far back as giving up the idea of a wave function being a function: ``this is just a bad idea''. This has nothing to do with the difficulties of space-time and relativity: it is already in basic non-relativistic quantum mechanics; if one wants quantum matter on a curved space-time, or quantum gravity, then failing to understand it there leaves no hope of understanding the bigger question \ts{26}{1}{1:31:03}\ts{26}{1}{1:31:23}. These concepts help to understand standard issues: ``one shouldn't start from the formal idea, the formal idea is only the guideline where you push what you already know'' \ts{26}{1}{1:31:44}. The next lecture is on Thursday.
 
 % ==================================================================
 \section*{Key concepts}

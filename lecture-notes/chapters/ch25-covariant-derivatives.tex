@@ -24,46 +24,46 @@
 % ==================================================================
 \section{Two ways to a covariant derivative}\label{sec:cd-two}
 
-``Good morning and welcome back'': today some technical aspects of covariant derivatives on associated vector bundles \ts{25}{1}{0:08}. The set-up so far \ts{25}{1}{0:29}: a principal bundle $(P,\pi,M)$ with structure group $G$ and right action $\ract$, carrying a connection 1-form $\omega$ (``without a connection 1-form somewhere there are no covariant derivatives either''); and an associated bundle $(P_F,\pi_F,M)$ with typical fibre $F$, which requires in addition a \emph{left} action $\lact$ of $G$ on $F$ (\cref{def:ab-assoc}) \ts{25}{1}{0:50} \ts{25}{1}{1:11} \ts{25}{1}{1:32}.
+``Good morning and welcome back'': today some technical aspects of covariant derivatives on associated vector bundles \ts{25}{1}{0:08}. The set-up so far \ts{25}{1}{0:29}: a principal bundle $(P,\pi,M)$ with structure group $G$ and right action $\ract$, carrying a connection 1-form $\omega$ (``without a connection 1-form somewhere there are no covariant derivatives either''); and an associated bundle $(P_F,\pi_F,M)$ with typical fibre $F$, which requires in addition a \emph{left} action $\lact$ of $G$ on $F$ (\cref{def:ab-assoc}) \ts{25}{1}{0:50}\ts{25}{1}{1:11}\ts{25}{1}{1:32}.
 
-\textbf{First view} \ts{25}{1}{1:53}. The connection effects a parallel transport between the fibres of the principal bundle along a prescribed curve in $M$, and this parallel transport can be used also between the fibres of the associated bundle, for the same curve (\cref{sec:pt-assoc}) \ts{25}{1}{2:13} \ts{25}{1}{2:34} \ts{25}{1}{2:55}. If $F$ is a vector space and the left action is \emph{linear}, one can compare: take a section $\Sigma$, transport its value at one point along the curve to the other point, subtract (the vector space structure gives us the minus) and form a differential quotient (\cref{sec:pt-cov}) \ts{25}{1}{3:16} \ts{25}{1}{4:04} \ts{25}{1}{4:25} \ts{25}{1}{4:45}. ``Very geometric, very intuitive, and technically a disaster'': it is difficult to implement, one gets the right result, but there is a much neater way \ts{25}{1}{5:06}.
+\textbf{First view} \ts{25}{1}{1:53}. The connection effects a parallel transport between the fibres of the principal bundle along a prescribed curve in $M$, and this parallel transport can be used also between the fibres of the associated bundle, for the same curve (\cref{sec:pt-assoc}) \ts{25}{1}{2:13}\ts{25}{1}{2:34}\ts{25}{1}{2:55}. If $F$ is a vector space and the left action is \emph{linear}, one can compare: take a section $\Sigma$, transport its value at one point along the curve to the other point, subtract (the vector space structure gives us the minus) and form a differential quotient (\cref{sec:pt-cov}) \ts{25}{1}{3:16}\ts{25}{1}{4:04}\ts{25}{1}{4:25}\ts{25}{1}{4:45}. ``Very geometric, very intuitive, and technically a disaster'': it is difficult to implement, one gets the right result, but there is a much neater way \ts{25}{1}{5:06}.
 \begin{recall}[The first view]
 Covariant derivative along a curve on a vector bundle, via horizontal lift and parallel transport: \cref{sec:pt-assoc,sec:pt-cov}.
 \end{recall}
 
-\textbf{Second view} \ts{25}{1}{5:27}. The section $\Sigma$ lives on the associated bundle, and so far the only thing the principal bundle gave us there was the parallel transport. The new idea: with $\Sigma$ associate a unique $F$-valued \emph{function} $\Phi_\Sigma$ on the total space $P$, which is $G$-equivariant, and where the equivariance condition carries all the information about the left action; then use the covariant exterior derivative (\cref{def:cv-covd}) on $F$-valued functions, which gives a derivative of the function up on $P$, and push it down to a derivative of the section. The associated bundle is then not needed any more: everything happens on $P$, and the only thing which remains of the associated bundle is the left action entering the equivariance, ``technically fantastically much more simple'' \ts{25}{1}{5:47} \ts{25}{1}{6:08} \ts{25}{1}{6:28} \ts{25}{1}{6:49} \ts{25}{1}{7:12} \ts{25}{1}{7:33} \ts{25}{1}{7:53} \ts{25}{1}{8:14} \ts{25}{1}{8:35} \ts{25}{1}{8:55} \ts{25}{1}{9:16}. (The lecturer says that the result coincides with the construction of the first view; this is not proved in class and not checked here.)
+\textbf{Second view} \ts{25}{1}{5:27}. The section $\Sigma$ lives on the associated bundle, and so far the only thing the principal bundle gave us there was the parallel transport. The new idea: with $\Sigma$ associate a unique $F$-valued \emph{function} $\Phi_\Sigma$ on the total space $P$, which is $G$-equivariant, and where the equivariance condition carries all the information about the left action; then use the covariant exterior derivative (\cref{def:cv-covd}) on $F$-valued functions, which gives a derivative of the function up on $P$, and push it down to a derivative of the section. The associated bundle is then not needed any more: everything happens on $P$, and the only thing which remains of the associated bundle is the left action entering the equivariance, ``technically fantastically much more simple'' \ts{25}{1}{5:47}\ts{25}{1}{6:08}\ts{25}{1}{6:28}\ts{25}{1}{6:49}\ts{25}{1}{7:12}\ts{25}{1}{7:33}\ts{25}{1}{7:53}\ts{25}{1}{8:14}\ts{25}{1}{8:35}\ts{25}{1}{8:55}\ts{25}{1}{9:16}. (The lecturer says that the result coincides with the construction of the first view; this is not proved in class and not checked here.)
 
 % ==================================================================
 \section{Sections of $P_F$ are equivariant functions on $P$}\label{sec:cd-key}
 
-The key theorem was quoted before (\cref{thm:ab-sections}); the proof was meant for a problem sheet, but ``the problem sheet was filled with other important stuff'', so it is done today \ts{25}{1}{9:36} \ts{25}{1}{9:56}. The bracket $[p,f]$ denotes the class of $(p,f)$ in $P_F$, with $[p\ract g,f]=[p,g\lact f]$ (\cref{def:ab-assoc}); the lecture writes this as ``acting from the right on the first slot and from the left by $g^{-1}$ on the second'' without changing the class.
+The key theorem was quoted before (\cref{thm:ab-sections}); the proof was meant for a problem sheet, but ``the problem sheet was filled with other important stuff'', so it is done today \ts{25}{1}{9:36}\ts{25}{1}{9:56}. The bracket $[p,f]$ denotes the class of $(p,f)$ in $P_F$, with $[p\ract g,f]=[p,g\lact f]$ (\cref{def:ab-assoc}); the lecture writes this as ``acting from the right on the first slot and from the left by $g^{-1}$ on the second'' without changing the class.
 \begin{theorem}[Sections of $P_F$ and equivariant functions on $P$]\label{thm:cd-key}
 Let $(P,\pi,M)$ be a principal $G$-bundle and $(P_F,\pi_F,M)$ an associated bundle with respect to a left action $\lact$ of $G$ on $F$. There is a bijective correspondence between sections $\Sigma\colon M\to P_F$ and functions $\Phi\colon P\to F$ which are $G$-equivariant,
 \[
   \Phi(p\ract g)=g^{-1}\lact\Phi(p)\qquad(p\in P,\ g\in G).
 \]
 It is given by $\Sigma_\Phi(x):=[p,\Phi(p)]$ for any $p\in\pi^{-1}(x)$, and $\Phi_\Sigma(p):=i_p^{-1}\bigl(\Sigma(\pi(p))\bigr)$ with $i_p\colon F\to\pi_F^{-1}(\pi(p))$, $i_p(f):=[p,f]$.
-\ts{25}{1}{10:17} \ts{25}{1}{10:40} \ts{25}{1}{11:03} \ts{25}{1}{11:23} \ts{25}{1}{11:44} \ts{25}{1}{12:04}
+\ts{25}{1}{10:17}\ts{25}{1}{10:40}\ts{25}{1}{11:03}\ts{25}{1}{11:23}\ts{25}{1}{11:44}\ts{25}{1}{12:04}
 \end{theorem}
-In words: whether one speaks of a section of the associated bundle or of an equivariant $F$-valued function on the principal bundle is the same thing; there is no information loss in going back and forth (the lecture stresses that the two constructions must be shown to be inverse to each other, not just to produce something) \ts{25}{1}{12:25} \ts{25}{1}{12:46} \ts{25}{1}{13:07}. ``That is of fantastic technical use.'' Nothing about a vector space structure of $F$ is used so far.
+In words: whether one speaks of a section of the associated bundle or of an equivariant $F$-valued function on the principal bundle is the same thing; there is no information loss in going back and forth (the lecture stresses that the two constructions must be shown to be inverse to each other, not just to produce something) \ts{25}{1}{12:25}\ts{25}{1}{12:46}\ts{25}{1}{13:07}. ``That is of fantastic technical use.'' Nothing about a vector space structure of $F$ is used so far.
 \begin{coursenote}[The condition and the lecture's notation]
 Today the equivariance condition is written out in class (it had been left out when the theorem was first stated, \cref{thm:ab-sections}). The map $i_p$ is the one of an earlier problem sheet. When introducing $i_p^{-1}$ the lecturer first confuses it with a preimage under $\pi$ (``this inverse is not an inverse, this is the preimage'') and then corrects himself: $i_p^{-1}$ is the inverse of the bijection $i_p\colon F\to\pi_F^{-1}(\pi(p))$. \ts{25}{1}{20:46}
 \end{coursenote}
 \begin{proof}
-\emph{(a) $\Sigma_\Phi$ is well defined and a section} \ts{25}{1}{13:31} \ts{25}{1}{13:52} \ts{25}{1}{14:13}. Given an equivariant $\Phi$, define $\Sigma_\Phi(x):=[p,\Phi(p)]$ with \emph{any} $p$ in the fibre over $x$. Another point of the fibre is $p'=p\ract g$ for a unique $g$, and
+\emph{(a) $\Sigma_\Phi$ is well defined and a section} \ts{25}{1}{13:31}\ts{25}{1}{13:52}\ts{25}{1}{14:13}. Given an equivariant $\Phi$, define $\Sigma_\Phi(x):=[p,\Phi(p)]$ with \emph{any} $p$ in the fibre over $x$. Another point of the fibre is $p'=p\ract g$ for a unique $g$, and
 \[
   \begin{aligned}
   [p\ract g,\Phi(p\ract g)]&=[p\ract g,g^{-1}\lact\Phi(p)]\\
   &=[p,\Phi(p)] ,
   \end{aligned}
 \]
-by equivariance and the definition of the class \ts{25}{1}{14:56} \ts{25}{1}{15:37} \ts{25}{1}{16:19} \ts{25}{1}{17:01}. Moreover $\pi_F(\Sigma_\Phi(x))=\pi(p)=x$, so $\pi_F\circ\Sigma_\Phi=\mathrm{id}_M$ \ts{25}{1}{17:49} \ts{25}{1}{18:10}.
+by equivariance and the definition of the class \ts{25}{1}{14:56}\ts{25}{1}{15:37}\ts{25}{1}{16:19}\ts{25}{1}{17:01}. Moreover $\pi_F(\Sigma_\Phi(x))=\pi(p)=x$, so $\pi_F\circ\Sigma_\Phi=\mathrm{id}_M$ \ts{25}{1}{17:49}\ts{25}{1}{18:10}.
 
-\emph{(b) $\Phi_\Sigma$ is defined and equivariant} \ts{25}{1}{19:00} \ts{25}{1}{19:23}. Given a section $\Sigma$, put $\Phi_\Sigma(p):=i_p^{-1}(\Sigma(\pi(p)))\in F$. The map $i_p$ is a bijection onto the fibre over $\pi(p)$ (it was constructed on a problem sheet; not said in class: every element of that fibre is $[q,f_0]=[p,g\lact f_0]$ with $q=p\ract g$, and $[p,f]=[p,f']$ forces $f=f'$ by freeness), so $i_p^{-1}$ exists and $\Phi_\Sigma$ is $F$-valued \ts{25}{1}{19:44} \ts{25}{1}{20:04} \ts{25}{1}{20:25} \ts{25}{1}{21:06} \ts{25}{1}{21:27} \ts{25}{1}{21:48} \ts{25}{1}{22:09} \ts{25}{1}{22:31} \ts{25}{1}{22:52} \ts{25}{1}{23:16} \ts{25}{1}{23:38}. Key relation
+\emph{(b) $\Phi_\Sigma$ is defined and equivariant} \ts{25}{1}{19:00}\ts{25}{1}{19:23}. Given a section $\Sigma$, put $\Phi_\Sigma(p):=i_p^{-1}(\Sigma(\pi(p)))\in F$. The map $i_p$ is a bijection onto the fibre over $\pi(p)$ (it was constructed on a problem sheet; not said in class: every element of that fibre is $[q,f_0]=[p,g\lact f_0]$ with $q=p\ract g$, and $[p,f]=[p,f']$ forces $f=f'$ by freeness), so $i_p^{-1}$ exists and $\Phi_\Sigma$ is $F$-valued \ts{25}{1}{19:44}\ts{25}{1}{20:04}\ts{25}{1}{20:25}\ts{25}{1}{21:06}\ts{25}{1}{21:27}\ts{25}{1}{21:48}\ts{25}{1}{22:09}\ts{25}{1}{22:31}\ts{25}{1}{22:52}\ts{25}{1}{23:16}\ts{25}{1}{23:38}. Key relation
 \[
   i_{p\ract g}(f)=[p\ract g,f]=[p,g\lact f]=i_p(g\lact f),
 \]
-that is $i_{p\ract g}=i_p\circ(g\lact\,\cdot\,)$ and so $i_{p\ract g}^{-1}=(g^{-1}\lact\,\cdot\,)\circ i_p^{-1}$ \ts{25}{1}{23:59} \ts{25}{1}{24:19} \ts{25}{1}{25:02} \ts{25}{1}{25:22} \ts{25}{1}{25:43}. Now, since $\pi(p\ract g)=\pi(p)$ (the right action stays in the fibre),
+that is $i_{p\ract g}=i_p\circ(g\lact\,\cdot\,)$ and so $i_{p\ract g}^{-1}=(g^{-1}\lact\,\cdot\,)\circ i_p^{-1}$ \ts{25}{1}{23:59}\ts{25}{1}{24:19}\ts{25}{1}{25:02}\ts{25}{1}{25:22}\ts{25}{1}{25:43}. Now, since $\pi(p\ract g)=\pi(p)$ (the right action stays in the fibre),
 \[
   \begin{aligned}
   \Phi_\Sigma(p\ract g)&=i_{p\ract g}^{-1}\bigl(\Sigma(\pi(p))\bigr)\\
@@ -71,17 +71,17 @@ that is $i_{p\ract g}=i_p\circ(g\lact\,\cdot\,)$ and so $i_{p\ract g}^{-1}=(g^{-
   &=g^{-1}\lact\Phi_\Sigma(p).
   \end{aligned}
 \]
-This is the equivariance \ts{25}{1}{26:03} \ts{25}{1}{26:24} \ts{25}{1}{26:45} \ts{25}{1}{27:05} \ts{25}{1}{27:29} \ts{25}{1}{27:49} \ts{25}{1}{28:13} \ts{25}{1}{28:39} \ts{25}{1}{28:59} \ts{25}{1}{29:19}.
+This is the equivariance \ts{25}{1}{26:03}\ts{25}{1}{26:24}\ts{25}{1}{26:45}\ts{25}{1}{27:05}\ts{25}{1}{27:29}\ts{25}{1}{27:49}\ts{25}{1}{28:13}\ts{25}{1}{28:39}\ts{25}{1}{28:59}\ts{25}{1}{29:19}.
 
-\emph{(c) No information is lost} \ts{25}{1}{29:45} \ts{25}{1}{30:05} \ts{25}{1}{30:26} \ts{25}{1}{30:49}. Going back and forth must return the start. First, $\Sigma_{\Phi_\Sigma}=\Sigma$: for $x\in M$ and $p$ over $x$,
+\emph{(c) No information is lost} \ts{25}{1}{29:45}\ts{25}{1}{30:05}\ts{25}{1}{30:26}\ts{25}{1}{30:49}. Going back and forth must return the start. First, $\Sigma_{\Phi_\Sigma}=\Sigma$: for $x\in M$ and $p$ over $x$,
 \[
   \Sigma_{\Phi_\Sigma}(x)=[p,i_p^{-1}(\Sigma(x))]=i_p\bigl(i_p^{-1}(\Sigma(x))\bigr)=\Sigma(x) .
 \]
-\ts{25}{1}{31:11} \ts{25}{1}{31:33} \ts{25}{1}{32:35} \ts{25}{1}{32:55} \ts{25}{1}{33:16} \ts{25}{1}{33:36} \ts{25}{1}{33:58} \ts{25}{1}{34:20} \ts{25}{1}{34:41} \ts{25}{1}{35:02}. Second, $\Phi_{\Sigma_\Phi}=\Phi$: for $p\in P$,
+\ts{25}{1}{31:11}\ts{25}{1}{31:33}\ts{25}{1}{32:35}\ts{25}{1}{32:55}\ts{25}{1}{33:16}\ts{25}{1}{33:36}\ts{25}{1}{33:58}\ts{25}{1}{34:20}\ts{25}{1}{34:41}\ts{25}{1}{35:02}. Second, $\Phi_{\Sigma_\Phi}=\Phi$: for $p\in P$,
 \[
   \Phi_{\Sigma_\Phi}(p)=i_p^{-1}\bigl([p,\Phi(p)]\bigr)=i_p^{-1}\bigl(i_p(\Phi(p))\bigr)=\Phi(p) .
 \]
-\ts{25}{1}{31:54} \ts{25}{1}{32:15} \ts{25}{1}{35:26} \ts{25}{1}{35:50} \ts{25}{1}{36:13} \ts{25}{1}{36:35} \ts{25}{1}{36:56} \ts{25}{1}{37:18} \ts{25}{1}{37:39} \ts{25}{1}{38:03}. (Smoothness is not discussed in the lecture.)
+\ts{25}{1}{31:54}\ts{25}{1}{32:15}\ts{25}{1}{35:26}\ts{25}{1}{35:50}\ts{25}{1}{36:13}\ts{25}{1}{36:35}\ts{25}{1}{36:56}\ts{25}{1}{37:18}\ts{25}{1}{37:39}\ts{25}{1}{38:03}. (Smoothness is not discussed in the lecture.)
 \end{proof}
 \begin{aside}[Why the check (c) is needed]
 In class: one could construct from a section the zero function and from a function the zero section, which are equivariant and sections respectively, ``constructed from the other in a sense'', but with all information lost; this is why one has to check that one can go the whole way around and come back to what one started from. \ts{25}{1}{30:05}
@@ -89,118 +89,118 @@ In class: one could construct from a section the zero function and from a functi
 \begin{coursenote}[Slips in the proof]
 At \ts{25}{1}{24:41} the lecture starts to rewrite $[p\ract g,f]$ and says ``this last step was not correct''; the relation used is the one above, from the definition of the bracket. In the definition of $\Sigma_\Phi$ the point $p$ is taken in the fibre of the \emph{principal} bundle over $x$ (said so explicitly in class) \ts{25}{1}{14:36}.
 \end{coursenote}
-The theorem says: the section of the associated bundle is ``the same thing'' as the equivariant function up on $P$, so in order to construct the covariant derivative of a section, we first push the section up to a function, ``so we know we can always do this without losing information'', and this is the approach of today \ts{25}{1}{38:28} \ts{25}{1}{38:49}.
+The theorem says: the section of the associated bundle is ``the same thing'' as the equivariant function up on $P$, so in order to construct the covariant derivative of a section, we first push the section up to a function, ``so we know we can always do this without losing information'', and this is the approach of today \ts{25}{1}{38:28}\ts{25}{1}{38:49}.
 
 % ==================================================================
 \section{The infinitesimal form of equivariance}\label{sec:cd-infin}
 
-Look at $G$-equivariance near the identity \ts{25}{1}{39:11} \ts{25}{1}{39:32}. For $A\in T_eG$, take the one-parameter subgroup $t\mapsto\exp(tA)$; equivariance reads
+Look at $G$-equivariance near the identity \ts{25}{1}{39:11}\ts{25}{1}{39:32}. For $A\in T_eG$, take the one-parameter subgroup $t\mapsto\exp(tA)$; equivariance reads
 \[
   \Phi\bigl(p\ract\exp(tA)\bigr)=\exp(-tA)\lact\Phi(p)
 \]
-(``if you go backwards you get the inverse'') \ts{25}{1}{39:53} \ts{25}{1}{40:14}. From here on we specialise to the case where the left action is \emph{linear}, which only makes sense if $F$ is a vector space (finite-dimensional, to fix ideas): the theorem did not use any vector space property of $F$, but now we do \ts{25}{1}{40:39} \ts{25}{1}{41:22}. For a linear action each $g$ acts by a matrix, $g\lact f=\rho(g)f$ with $\rho\colon G\to GL(F)$, and then the Lie algebra can act too, by the matrices
+(``if you go backwards you get the inverse'') \ts{25}{1}{39:53}\ts{25}{1}{40:14}. From here on we specialise to the case where the left action is \emph{linear}, which only makes sense if $F$ is a vector space (finite-dimensional, to fix ideas): the theorem did not use any vector space property of $F$, but now we do \ts{25}{1}{40:39}\ts{25}{1}{41:22}. For a linear action each $g$ acts by a matrix, $g\lact f=\rho(g)f$ with $\rho\colon G\to GL(F)$, and then the Lie algebra can act too, by the matrices
 \[
   \rho_*(A):=\frac{\mathrm d}{\mathrm dt}\Big|_0\rho\bigl(\exp(tA)\bigr),
 \]
-the same type of action (``that is the trick we are going to use''; the lecture writes just ``$A$ acting from the left'') \ts{25}{1}{41:43} \ts{25}{1}{42:04}.
+the same type of action (``that is the trick we are going to use''; the lecture writes just ``$A$ acting from the left'') \ts{25}{1}{41:43}\ts{25}{1}{42:04}.
 \begin{corollary}[Infinitesimal equivariance]\label{cor:cd-infin}
 For an equivariant $\Phi\colon P\to F$ and a linear left action, for every $A\in T_eG$ and $X^A$ the vertical field of \cref{def:cn-XA},
 \[
   \mathrm d\Phi(X^A)+\omega(X^A)\lact\Phi=0 ,
 \]
 where $\omega(X^A)\lact\Phi:=\rho_*(\omega(X^A))\Phi=\rho_*(A)\Phi$.
-\ts{25}{1}{45:57} \ts{25}{1}{46:20} \ts{25}{1}{46:44}
+\ts{25}{1}{45:57}\ts{25}{1}{46:20}\ts{25}{1}{46:44}
 \end{corollary}
 \begin{proof}
-Differentiate the equivariance at $t=0$ \ts{25}{1}{42:25}. Left: the curve $t\mapsto p\ract\exp(tA)$ is the integral curve of $X^A$ through $p$, so (``the chain rule'') the derivative is $\mathrm d\Phi_p(X^A_p)$ \ts{25}{1}{43:07} \ts{25}{1}{43:27} \ts{25}{1}{43:48}. Right: the factor $\Phi(p)$ does not depend on $t$, so only $\exp(-tA)$ is differentiated, and gives $-\rho_*(A)\Phi(p)$ \ts{25}{1}{44:09} \ts{25}{1}{44:31} \ts{25}{1}{44:53}. Finally, by property (a) of the connection 1-form, $\omega(X^A)=A$, which allows one to write $A$ as $\omega(X^A)$ \ts{25}{1}{45:14} \ts{25}{1}{45:35}.
+Differentiate the equivariance at $t=0$ \ts{25}{1}{42:25}. Left: the curve $t\mapsto p\ract\exp(tA)$ is the integral curve of $X^A$ through $p$, so (``the chain rule'') the derivative is $\mathrm d\Phi_p(X^A_p)$ \ts{25}{1}{43:07}\ts{25}{1}{43:27}\ts{25}{1}{43:48}. Right: the factor $\Phi(p)$ does not depend on $t$, so only $\exp(-tA)$ is differentiated, and gives $-\rho_*(A)\Phi(p)$ \ts{25}{1}{44:09}\ts{25}{1}{44:31}\ts{25}{1}{44:53}. Finally, by property (a) of the connection 1-form, $\omega(X^A)=A$, which allows one to write $A$ as $\omega(X^A)$ \ts{25}{1}{45:14}\ts{25}{1}{45:35}.
 \end{proof}
 A little corollary ``which will come in very handy in a second'' \ts{25}{1}{46:44}.
 
 % ==================================================================
 \section{What we want from a covariant derivative}\label{sec:cd-wish}
 
-Equipped with this tool we construct the covariant derivative of a section $\Sigma$ of the associated vector bundle \ts{25}{1}{47:04}. It will be denoted $\nabla$; it eats a tangent vector $T\in T_xM$ and a section $\Sigma$ and produces again a section of the same bundle (for the tangent bundle again a vector field, for a tensor bundle again a tensor field) \ts{25}{1}{47:30} \ts{25}{1}{47:51} \ts{25}{1}{48:12}. We require:
+Equipped with this tool we construct the covariant derivative of a section $\Sigma$ of the associated vector bundle \ts{25}{1}{47:04}. It will be denoted $\nabla$; it eats a tangent vector $T\in T_xM$ and a section $\Sigma$ and produces again a section of the same bundle (for the tangent bundle again a vector field, for a tensor bundle again a tensor field) \ts{25}{1}{47:30}\ts{25}{1}{47:51}\ts{25}{1}{48:12}. We require:
 \begin{enumerate}
-  \item[(i)] $C^\infty(M)$-linearity in the lower index: $\nabla_{fT+T'}\Sigma=f\,\nabla_T\Sigma+\nabla_{T'}\Sigma$ for $f\in C^\infty(M)$ and vectors $T,T'$ at the same point \ts{25}{1}{48:33} \ts{25}{1}{48:54};
-  \item[(ii)] additivity in the section: $\nabla_T(\Sigma+\Sigma')=\nabla_T\Sigma+\nabla_T\Sigma'$ \ts{25}{1}{49:16} \ts{25}{1}{49:37};
+  \item[(i)] $C^\infty(M)$-linearity in the lower index: $\nabla_{fT+T'}\Sigma=f\,\nabla_T\Sigma+\nabla_{T'}\Sigma$ for $f\in C^\infty(M)$ and vectors $T,T'$ at the same point \ts{25}{1}{48:33}\ts{25}{1}{48:54};
+  \item[(ii)] additivity in the section: $\nabla_T(\Sigma+\Sigma')=\nabla_T\Sigma+\nabla_T\Sigma'$ \ts{25}{1}{49:16}\ts{25}{1}{49:37};
   \item[(iii)] the Leibniz rule for a function $f\in C^\infty(M)$: $\nabla_T(f\Sigma)=T(f)\,\Sigma+f\,\nabla_T\Sigma$ \ts{25}{1}{49:59}.
 \end{enumerate}
-No Leibniz rule for tensor products is required, since that would leave the bundle at this level; the three above are what is needed for the quantum mechanics example \ts{25}{1}{50:20} \ts{25}{1}{50:41}. These are the conditions one writes down in the more naive construction on the base, where one then has to provide the coefficients $\Gamma$; here the point is \emph{not to postulate} this structure but to import it from the principal bundle with its connection \ts{25}{1}{51:02} \ts{25}{1}{51:22}.
+No Leibniz rule for tensor products is required, since that would leave the bundle at this level; the three above are what is needed for the quantum mechanics example \ts{25}{1}{50:20}\ts{25}{1}{50:41}. These are the conditions one writes down in the more naive construction on the base, where one then has to provide the coefficients $\Gamma$; here the point is \emph{not to postulate} this structure but to import it from the principal bundle with its connection \ts{25}{1}{51:02}\ts{25}{1}{51:22}.
 
 From now on we do not work with $\Sigma$ but with the function $\Phi=\Phi_\Sigma$ constructed from it by \cref{thm:cd-key} (``whenever I now speak of $\Phi$ I mean the $\Phi$ that has been constructed from the $\Sigma$'') \ts{25}{1}{51:44}. Two steps.
 
 % ==================================================================
 \section{Step 1: the covariant exterior derivative on $P$}\label{sec:cd-step1}
 
-The first step \ts{25}{1}{52:10}: $\Phi$ is an $F$-valued $0$-form on $P$, and for such forms we already have the covariant exterior derivative (\cref{def:cv-covd}, the recalled definition; there the target space was called $V$, here it is $F$) \ts{25}{1}{52:31} \ts{25}{1}{52:51}:
+The first step \ts{25}{1}{52:10}: $\Phi$ is an $F$-valued $0$-form on $P$, and for such forms we already have the covariant exterior derivative (\cref{def:cv-covd}, the recalled definition; there the target space was called $V$, here it is $F$) \ts{25}{1}{52:31}\ts{25}{1}{52:51}:
 \[
   (D\Phi)(X):=\mathrm d\Phi(\mathrm{hor}X).
 \]
-For the connection 1-form (\cref{ch:l24}) we had an explicit expression, now we must find one for an equivariant function \ts{25}{1}{53:12} \ts{25}{1}{53:32}.
+For the connection 1-form (\cref{ch:l24}) we had an explicit expression, now we must find one for an equivariant function \ts{25}{1}{53:12}\ts{25}{1}{53:32}.
 \begin{theorem}[$D$ of an equivariant function]\label{thm:cd-DPhi}
 Let $\Phi\colon P\to F$ be $G$-equivariant for a linear left action. For every tangent vector $X\in T_pP$,
 \[
   (D\Phi)(X)=\mathrm d\Phi(X)+\omega(X)\lact\Phi ,
 \]
 where $\omega(X)\lact\Phi:=\rho_*(\omega(X))\,\Phi(p)$ and $\mathrm d\Phi$ is the ordinary exterior derivative of the function $\Phi$ (acting on the components).
-\ts{25}{1}{53:53} \ts{25}{1}{54:14} \ts{25}{1}{54:34} \ts{25}{1}{54:55} \ts{25}{1}{55:15}
+\ts{25}{1}{53:53}\ts{25}{1}{54:14}\ts{25}{1}{54:34}\ts{25}{1}{54:55}\ts{25}{1}{55:15}
 \end{theorem}
-This is the covariant exterior derivative: the exterior derivative with a correction term, ``and the correction term is $\omega(X)$ acting on $\Phi$''; very similar to the structure equation of \cref{thm:cv-structure}, where the correction was the double wedge $\omega\dwedge\omega$. Here it is a wedge between a $1$-form and a $0$-form, which is just a product, with the Lie algebra element acting on $\Phi$; in the literature one finds ``$\omega\wedge\Phi$'' \ts{25}{1}{54:34} \ts{25}{1}{54:55} \ts{25}{1}{55:15}. We have to prove it.
+This is the covariant exterior derivative: the exterior derivative with a correction term, ``and the correction term is $\omega(X)$ acting on $\Phi$''; very similar to the structure equation of \cref{thm:cv-structure}, where the correction was the double wedge $\omega\dwedge\omega$. Here it is a wedge between a $1$-form and a $0$-form, which is just a product, with the Lie algebra element acting on $\Phi$; in the literature one finds ``$\omega\wedge\Phi$'' \ts{25}{1}{54:34}\ts{25}{1}{54:55}\ts{25}{1}{55:15}. We have to prove it.
 \begin{proof}
-Decompose $X=\mathrm{hor}X+\mathrm{ver}X$ and treat the two cases, since both sides are linear in $X$ \ts{25}{1}{55:36} \ts{25}{1}{55:57}.
+Decompose $X=\mathrm{hor}X+\mathrm{ver}X$ and treat the two cases, since both sides are linear in $X$ \ts{25}{1}{55:36}\ts{25}{1}{55:57}.
 
-\emph{(A) $X$ vertical}, $X=X^A$ \ts{25}{1}{55:36}. Left side: $D\Phi(X^A)=\mathrm d\Phi(\mathrm{hor}X^A)=\mathrm d\Phi(0)=0$. Right side: $\mathrm d\Phi(X^A)+\omega(X^A)\lact\Phi$, which vanishes by \cref{cor:cd-infin}, that is by the $G$-equivariance of $\Phi$ \ts{25}{1}{56:17} \ts{25}{1}{56:38}.
+\emph{(A) $X$ vertical}, $X=X^A$ \ts{25}{1}{55:36}. Left side: $D\Phi(X^A)=\mathrm d\Phi(\mathrm{hor}X^A)=\mathrm d\Phi(0)=0$. Right side: $\mathrm d\Phi(X^A)+\omega(X^A)\lact\Phi$, which vanishes by \cref{cor:cd-infin}, that is by the $G$-equivariance of $\Phi$ \ts{25}{1}{56:17}\ts{25}{1}{56:38}.
 
-\emph{(B) $X$ horizontal} \ts{25}{1}{56:38}. Left side: $\mathrm d\Phi(\mathrm{hor}X)=\mathrm d\Phi(X)$. Right side: $\omega(X)=0$ because $\omega$ annihilates horizontal vectors, so it is $\mathrm d\Phi(X)$ as well \ts{25}{1}{56:59} \ts{25}{1}{57:20} \ts{25}{1}{57:41}.
+\emph{(B) $X$ horizontal} \ts{25}{1}{56:38}. Left side: $\mathrm d\Phi(\mathrm{hor}X)=\mathrm d\Phi(X)$. Right side: $\omega(X)=0$ because $\omega$ annihilates horizontal vectors, so it is $\mathrm d\Phi(X)$ as well \ts{25}{1}{56:59}\ts{25}{1}{57:20}\ts{25}{1}{57:41}.
 \end{proof}
-The expression $D_X\Phi:=D\Phi(X)$ is $C^\infty(P)$-linear in $X$ and has the other properties of a covariant derivative, but it is a derivative in the direction of a tangent vector of $P$, whereas we want a derivative in the direction of a tangent vector of the \emph{base} manifold, and of a field on the base: so this is only step one \ts{25}{1}{58:01} \ts{25}{1}{58:22} \ts{25}{1}{58:44} \ts{25}{1}{59:04} \ts{25}{1}{59:26}.
+The expression $D_X\Phi:=D\Phi(X)$ is $C^\infty(P)$-linear in $X$ and has the other properties of a covariant derivative, but it is a derivative in the direction of a tangent vector of $P$, whereas we want a derivative in the direction of a tangent vector of the \emph{base} manifold, and of a field on the base: so this is only step one \ts{25}{1}{58:01}\ts{25}{1}{58:22}\ts{25}{1}{58:44}\ts{25}{1}{59:04}\ts{25}{1}{59:26}.
 
 % ==================================================================
 \section{Step 2: pull-back along a local section}\label{sec:cd-step2}
 
-``We do the standard trick and localise the whole thing'': choose a section $\sigma\colon U\to P$ of the principal bundle, $\pi\circ\sigma=\mathrm{id}_U$ (only a local one, since a global section would make the principal bundle trivial) \ts{25}{1}{59:26} \ts{25}{1}{59:47} \ts{25}{1}{1:00:09}. We pull back three objects \ts{25}{1}{1:00:32}:
+``We do the standard trick and localise the whole thing'': choose a section $\sigma\colon U\to P$ of the principal bundle, $\pi\circ\sigma=\mathrm{id}_U$ (only a local one, since a global section would make the principal bundle trivial) \ts{25}{1}{59:26}\ts{25}{1}{59:47}\ts{25}{1}{1:00:09}. We pull back three objects \ts{25}{1}{1:00:32}:
 \begin{itemize}
-  \item the function $\Phi$, to the $F$-valued function $s:=\sigma^*\Phi=\Phi\circ\sigma$ on $U$ (the pull-back of a $0$-form is the composition; the lecture calls it ``little $s$'', ``we did not give it a name before'') \ts{25}{1}{1:00:53} \ts{25}{1}{1:01:15} \ts{25}{1}{1:07:28} \ts{25}{1}{1:07:50};
-  \item the connection 1-form, to the Yang--Mills field $\omega_U:=\sigma^*\omega$, a Lie-algebra valued 1-form on $U\subseteq M$ (\cref{def:ym-field}) \ts{25}{1}{1:01:36} \ts{25}{1}{1:01:57} \ts{25}{1}{1:02:18};
-  \item the $F$-valued 1-form $D\Phi$, to $\sigma^*D\Phi$, an $F$-valued 1-form on $U$: a tangent vector at a point of the base goes in, an element of $F$ comes out \ts{25}{1}{1:02:39} \ts{25}{1}{1:03:00} \ts{25}{1}{1:03:20}.
+  \item the function $\Phi$, to the $F$-valued function $s:=\sigma^*\Phi=\Phi\circ\sigma$ on $U$ (the pull-back of a $0$-form is the composition; the lecture calls it ``little $s$'', ``we did not give it a name before'') \ts{25}{1}{1:00:53}\ts{25}{1}{1:01:15}\ts{25}{1}{1:07:28}\ts{25}{1}{1:07:50};
+  \item the connection 1-form, to the Yang--Mills field $\omega_U:=\sigma^*\omega$, a Lie-algebra valued 1-form on $U\subseteq M$ (\cref{def:ym-field}) \ts{25}{1}{1:01:36}\ts{25}{1}{1:01:57}\ts{25}{1}{1:02:18};
+  \item the $F$-valued 1-form $D\Phi$, to $\sigma^*D\Phi$, an $F$-valued 1-form on $U$: a tangent vector at a point of the base goes in, an element of $F$ comes out \ts{25}{1}{1:02:39}\ts{25}{1}{1:03:00}\ts{25}{1}{1:03:20}.
 \end{itemize}
-Apply $\sigma^*$ to \cref{thm:cd-DPhi}, written without arguments, $D\Phi=\mathrm d\Phi+\omega\lact\Phi$ \ts{25}{1}{1:03:41} \ts{25}{1}{1:04:04} \ts{25}{1}{1:04:25} \ts{25}{1}{1:05:17}. The pull-back is linear, commutes with $\mathrm d$ (``in quotation marks''), and distributes over the wedge, which here is a multiplication of a $1$-form by a $0$-form \ts{25}{1}{1:05:39} \ts{25}{1}{1:06:00} \ts{25}{1}{1:06:23} \ts{25}{1}{1:06:45} \ts{25}{1}{1:07:07}. Hence, for a tangent vector $T$ at a point of $U$,
+Apply $\sigma^*$ to \cref{thm:cd-DPhi}, written without arguments, $D\Phi=\mathrm d\Phi+\omega\lact\Phi$ \ts{25}{1}{1:03:41}\ts{25}{1}{1:04:04}\ts{25}{1}{1:04:25}\ts{25}{1}{1:05:17}. The pull-back is linear, commutes with $\mathrm d$ (``in quotation marks''), and distributes over the wedge, which here is a multiplication of a $1$-form by a $0$-form \ts{25}{1}{1:05:39}\ts{25}{1}{1:06:00}\ts{25}{1}{1:06:23}\ts{25}{1}{1:06:45}\ts{25}{1}{1:07:07}. Hence, for a tangent vector $T$ at a point of $U$,
 \[
   (\sigma^*D\Phi)(T)=\mathrm ds(T)+\omega_U(T)\lact s .
 \]
-\ts{25}{1}{1:08:11} \ts{25}{1}{1:08:32}
+\ts{25}{1}{1:08:11}\ts{25}{1}{1:08:32}
 \begin{definition}[New concepts: the covariant derivative on $P_F$ in a local section]\label{def:cd-cov}
 Let $\sigma\colon U\to P$ be a local section, $\omega_U=\sigma^*\omega$ the Yang--Mills field and $s=\sigma^*\Phi_\Sigma$ the $F$-valued function on $U$ which represents $\Sigma$. The \textbf{covariant derivative} of $\Sigma$ in the direction $T\in T_xM$ is represented by
 \[
   \nabla_Ts:=\mathrm ds(T)+\omega_U(T)\lact s=\mathrm ds(T)+\rho_*\bigl(\omega_U(T)\bigr)s .
 \]
-\ts{25}{1}{1:09:33} \ts{25}{1}{1:09:54} \ts{25}{1}{1:10:16} \ts{25}{1}{1:10:37}
+\ts{25}{1}{1:09:33}\ts{25}{1}{1:09:54}\ts{25}{1}{1:10:16}\ts{25}{1}{1:10:37}
 \end{definition}
-The lecture writes $\nabla_T$ directly on the little $s$ (``now it is not $\nabla_T$ of the $\Sigma$, because that was our idea from the right-hand side; instead we use the local version of $\Sigma$'') \ts{25}{1}{1:09:33}. Locally $s\colon U\to F$ is an $F$-valued function, which says what a local section does: it attaches to every point of $U$ an element of $F$; for the tangent bundle as associated bundle of the frame bundle (the familiar example) $s$ is the local representation of a vector field, attaching to every point of a patch a tangent vector, and it is this which is differentiated \ts{25}{1}{1:08:11} \ts{25}{1}{1:08:32} \ts{25}{1}{1:08:52} \ts{25}{1}{1:09:13}.
+The lecture writes $\nabla_T$ directly on the little $s$ (``now it is not $\nabla_T$ of the $\Sigma$, because that was our idea from the right-hand side; instead we use the local version of $\Sigma$'') \ts{25}{1}{1:09:33}. Locally $s\colon U\to F$ is an $F$-valued function, which says what a local section does: it attaches to every point of $U$ an element of $F$; for the tangent bundle as associated bundle of the frame bundle (the familiar example) $s$ is the local representation of a vector field, attaching to every point of a patch a tangent vector, and it is this which is differentiated \ts{25}{1}{1:08:11}\ts{25}{1}{1:08:32}\ts{25}{1}{1:08:52}\ts{25}{1}{1:09:13}.
 \begin{coursenote}[From $s$ back to the section]
 Not said in class: the section represented by $\nabla_Ts$ is $x\mapsto[\sigma(x),\nabla_Ts(x)]$ in $P_F$. That it does not depend on the choice of $\sigma$ follows from $r_g^*D\Phi=\rho(g^{-1})D\Phi$, which holds since $r_g$ preserves horizontality (compare the coursenote on the tensoriality of $F_U$ in \cref{sec:cv-base}); the lecture does not check it, and also stays at the level of $s$.
 \end{coursenote}
-Check of the three requirements, ``easily seen'' \ts{25}{1}{1:11:38} \ts{25}{1}{1:11:58}: (i) $\mathrm ds(T)$ and $\omega_U(T)$ are linear over $C^\infty(U)$ in $T$; (ii) both terms are additive in $s$; (iii) $\nabla_T(fs)=\mathrm d(fs)(T)+f\,\omega_U(T)\lact s=T(f)\,s+f\,\nabla_Ts$ by the Leibniz rule for $\mathrm d$ (not written out in class).
+Check of the three requirements, ``easily seen'' \ts{25}{1}{1:11:38}\ts{25}{1}{1:11:58}: (i) $\mathrm ds(T)$ and $\omega_U(T)$ are linear over $C^\infty(U)$ in $T$; (ii) both terms are additive in $s$; (iii) $\nabla_T(fs)=\mathrm d(fs)(T)+f\,\omega_U(T)\lact s=T(f)\,s+f\,\nabla_Ts$ by the Leibniz rule for $\mathrm d$ (not written out in class).
 
-\textbf{In coordinates} \ts{25}{1}{1:10:16} \ts{25}{1}{1:10:37} \ts{25}{1}{1:10:57}. With $T=T^\alpha\partial_\alpha$ and $\omega_U=\omega_\alpha\,\mathrm dx^\alpha$,
+\textbf{In coordinates} \ts{25}{1}{1:10:16}\ts{25}{1}{1:10:37}\ts{25}{1}{1:10:57}. With $T=T^\alpha\partial_\alpha$ and $\omega_U=\omega_\alpha\,\mathrm dx^\alpha$,
 \[
   \nabla_Ts=T^\alpha\bigl(\partial_\alpha s+\rho_*(\omega_\alpha)\,s\bigr),
 \]
-``precisely the formula you know for an $F$-valued covariant derivative'': the derivative of the function, the partial derivative with the vector $T$ plugged in, plus the connection coefficients, of which one lower index is filled with the direction $T$, and the other two are the Lie algebra indices which act on the vector-valued thing. For the tangent bundle with the frame bundle ($F=\R^d$, $\omega_U=\Gamma$ of \cref{ch:l22}) this is $\nabla_\alpha s^i=\partial_\alpha s^i+\Gamma^i{}_{j\alpha}\,s^j$, with the notes' convention that the last index is the form index. ``You now understand how these connection coefficients that precisely appear in the covariant derivative originally come: here is the Yang--Mills field, by choice of the section, from the connection 1-form up there'' \ts{25}{1}{1:10:57} \ts{25}{1}{1:11:18} \ts{25}{1}{1:11:38}.
+``precisely the formula you know for an $F$-valued covariant derivative'': the derivative of the function, the partial derivative with the vector $T$ plugged in, plus the connection coefficients, of which one lower index is filled with the direction $T$, and the other two are the Lie algebra indices which act on the vector-valued thing. For the tangent bundle with the frame bundle ($F=\R^d$, $\omega_U=\Gamma$ of \cref{ch:l22}) this is $\nabla_\alpha s^i=\partial_\alpha s^i+\Gamma^i{}_{j\alpha}\,s^j$, with the notes' convention that the last index is the form index. ``You now understand how these connection coefficients that precisely appear in the covariant derivative originally come: here is the Yang--Mills field, by choice of the section, from the connection 1-form up there'' \ts{25}{1}{1:10:57}\ts{25}{1}{1:11:18}\ts{25}{1}{1:11:38}.
 
-\textbf{Everything is local} \ts{25}{1}{1:11:58}. The naive idea of a vector field, a vector at every point, works only locally; a global function $s$ would require a global section $\sigma$, and that exists only if the principal bundle is trivial. So $s$ and the connection coefficients are valid locally only; by construction we are forced to work locally \ts{25}{1}{1:12:19} \ts{25}{1}{1:12:39}. For a trivial bundle one could write the section also as a global function.
+\textbf{Everything is local} \ts{25}{1}{1:11:58}. The naive idea of a vector field, a vector at every point, works only locally; a global function $s$ would require a global section $\sigma$, and that exists only if the principal bundle is trivial. So $s$ and the connection coefficients are valid locally only; by construction we are forced to work locally \ts{25}{1}{1:12:19}\ts{25}{1}{1:12:39}. For a trivial bundle one could write the section also as a global function.
 
 % ==================================================================
 \section{Two independent choices}\label{sec:cd-choices}
 
-One important remark \ts{25}{1}{1:13:00}. In the construction we may choose the connection 1-form $\omega$ as we like, but there is a second, quite independent choice: for a fixed vector space $F$, which left action $\lact$ (linear!) we take, because the Lie algebra of $G$ acts through it \ts{25}{1}{1:13:21} \ts{25}{1}{1:13:42}.
+One important remark \ts{25}{1}{1:13:00}. In the construction we may choose the connection 1-form $\omega$ as we like, but there is a second, quite independent choice: for a fixed vector space $F$, which left action $\lact$ (linear!) we take, because the Lie algebra of $G$ acts through it \ts{25}{1}{1:13:21}\ts{25}{1}{1:13:42}.
 
-This matters for quantum mechanics (the next lecture, \cref{ch:l26}) \ts{25}{1}{1:14:02}: there an extra factor $2$ shows up in front of a connection coefficient, which cannot be absorbed into the Yang--Mills field. The reason: under a change of section (a gauge transformation, \cref{sec:ym-gauge}) the Yang--Mills field of a matrix group transforms with the extra Maurer--Cartan term; if one took $2\omega_U$, the first term would double but the extra term would not, so it would no longer be a Yang--Mills field: \emph{a multiple of a connection is not a connection}. (The difference of two connections is not a connection either; but the arithmetic mean of several connections is a connection, since the weights add up to $1$ and the extra term is reproduced.) One can however absorb the factor into the action, because if something acts linearly, acting ``twice'' is again a linear action (``it is not the same thing, but it is another linear action'') \ts{25}{1}{1:14:23} \ts{25}{1}{1:14:44} \ts{25}{1}{1:15:05} \ts{25}{1}{1:15:27} \ts{25}{1}{1:15:48} \ts{25}{1}{1:16:09}. ``We will see an application of this next time, when we discuss quantum mechanics on curved spaces.''
+This matters for quantum mechanics (the next lecture, \cref{ch:l26}) \ts{25}{1}{1:14:02}: there an extra factor $2$ shows up in front of a connection coefficient, which cannot be absorbed into the Yang--Mills field. The reason: under a change of section (a gauge transformation, \cref{sec:ym-gauge}) the Yang--Mills field of a matrix group transforms with the extra Maurer--Cartan term; if one took $2\omega_U$, the first term would double but the extra term would not, so it would no longer be a Yang--Mills field: \emph{a multiple of a connection is not a connection}. (The difference of two connections is not a connection either; but the arithmetic mean of several connections is a connection, since the weights add up to $1$ and the extra term is reproduced.) One can however absorb the factor into the action, because if something acts linearly, acting ``twice'' is again a linear action (``it is not the same thing, but it is another linear action'') \ts{25}{1}{1:14:23}\ts{25}{1}{1:14:44}\ts{25}{1}{1:15:05}\ts{25}{1}{1:15:27}\ts{25}{1}{1:15:48}\ts{25}{1}{1:16:09}. ``We will see an application of this next time, when we discuss quantum mechanics on curved spaces.''
 \begin{coursenote}[Two cautions on this remark]
-In class: ``the difference between two connections is a connection''. Not correct as said: the difference of two connections has \emph{no} inhomogeneous term (it cancels) and is a tensorial (homogeneously transforming) $1$-form; it is the weighted sums with total weight $1$ which are connections. And not said in class: replacing $\rho_*$ by $2\rho_*$ gives again a representation of the Lie algebra only when the bracket vanishes ($[2\rho_*A,2\rho_*B]=4\rho_*[A,B]\ne2\rho_*[A,B]$), for instance for abelian $G$ such as $\mathrm U(1)$ or $\mathrm{GL}(1,\mathbb C)$. \ts{25}{1}{1:14:44} \ts{25}{1}{1:15:05}
+In class: ``the difference between two connections is a connection''. Not correct as said: the difference of two connections has \emph{no} inhomogeneous term (it cancels) and is a tensorial (homogeneously transforming) $1$-form; it is the weighted sums with total weight $1$ which are connections. And not said in class: replacing $\rho_*$ by $2\rho_*$ gives again a representation of the Lie algebra only when the bracket vanishes ($[2\rho_*A,2\rho_*B]=4\rho_*[A,B]\ne2\rho_*[A,B]$), for instance for abelian $G$ such as $\mathrm U(1)$ or $\mathrm{GL}(1,\mathbb C)$. \ts{25}{1}{1:14:44}\ts{25}{1}{1:15:05}
 \end{coursenote}
 \begin{aside}[The dimension remark]
-In class, in connection with the same point: ``the secret why the literature says that in two dimensions you cannot write quantum mechanics in polar coordinates but in three dimensions you can'' (the captions are garbled here and the sentence is attributed to a remark of a student or colleague): in two dimensions one must choose the left action slightly differently, absorbing a factor $2$. [?: not verified, and not taken up in the next lecture.] \ts{25}{1}{1:14:02} \ts{25}{1}{1:14:23}
+In class, in connection with the same point: ``the secret why the literature says that in two dimensions you cannot write quantum mechanics in polar coordinates but in three dimensions you can'' (the captions are garbled here and the sentence is attributed to a remark of a student or colleague): in two dimensions one must choose the left action slightly differently, absorbing a factor $2$. [?: not verified, and not taken up in the next lecture.] \ts{25}{1}{1:14:02}\ts{25}{1}{1:14:23}
 \end{aside}
 
 % ==================================================================
