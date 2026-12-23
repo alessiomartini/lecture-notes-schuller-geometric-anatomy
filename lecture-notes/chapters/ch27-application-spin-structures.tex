@@ -25,25 +25,25 @@
 % ==================================================================
 \section{The aim: spinor fields on curved spaces}\label{sec:sp-aim}
 
-``So good morning, welcome back'': today spin, or rather spinor fields on curved spaces and also on curved space-times \ts{27}{1}{0:00}. This is a topic that cannot be made precise without the full formalism of principal and associated bundles, so it is another honest application of what has been done \ts{27}{1}{0:21}. A spinor field will be a section of an appropriate bundle, the \emph{spin bundle}, which will be an associated bundle of a suitable principal bundle, the \emph{spin frame bundle}. To write this down some preparation is needed, and the first thing to look at is the spin group \ts{27}{1}{0:42} \ts{27}{1}{1:03} \ts{27}{1}{1:26}.
+``So good morning, welcome back'': today spin, or rather spinor fields on curved spaces and also on curved space-times \ts{27}{1}{0:00}. This is a topic that cannot be made precise without the full formalism of principal and associated bundles, so it is another honest application of what has been done \ts{27}{1}{0:21}. A spinor field will be a section of an appropriate bundle, the \emph{spin bundle}, which will be an associated bundle of a suitable principal bundle, the \emph{spin frame bundle}. To write this down some preparation is needed, and the first thing to look at is the spin group \ts{27}{1}{0:42}\ts{27}{1}{1:03}\ts{27}{1}{1:26}.
 
 % ==================================================================
 \section{The spin group}\label{sec:sp-group}
 
-A spin group is a \emph{double cover} (a more general topological notion; in the context of Lie groups it is quite simple) of the special orthogonal group $SO(n)$ \ts{27}{1}{1:46}. Here $SO(n)$ is the group of linear maps $\R^n\to\R^n$ (of determinant $+1$) which keep an inner product constant; by Sylvester's theorem a positive definite inner product can be taken to be the standard one, $\langle x,y\rangle=\sum_{i=1}^nx^iy^i$ \ts{27}{1}{2:08} \ts{27}{1}{2:30}.
+A spin group is a \emph{double cover} (a more general topological notion; in the context of Lie groups it is quite simple) of the special orthogonal group $SO(n)$ \ts{27}{1}{1:46}. Here $SO(n)$ is the group of linear maps $\R^n\to\R^n$ (of determinant $+1$) which keep an inner product constant; by Sylvester's theorem a positive definite inner product can be taken to be the standard one, $\langle x,y\rangle=\sum_{i=1}^nx^iy^i$ \ts{27}{1}{2:08}\ts{27}{1}{2:30}.
 \begin{definition}[New concepts: the spin group $\mathrm{Spin}(n)$]\label{def:sp-spin}
 The group $\mathrm{Spin}(n)$ is a Lie group together with a Lie group homomorphism
 \[
   \rho\colon\mathrm{Spin}(n)\longrightarrow SO(n)
 \]
 whose kernel is isomorphic to $\mathbb Z_2$, the group with two elements. In other words $\rho$ is a \emph{two-to-one} map (always pairs of elements are mapped to the same one); it is not asked to be an isomorphism. The same for an inner product with $p$ pluses and $q$ minuses in the Sylvester form: $\rho\colon\mathrm{Spin}(p,q)\to SO(p,q)$, a double cover of $SO(p,q)$.
-\ts{27}{1}{2:51} \ts{27}{1}{3:16} \ts{27}{1}{3:37} \ts{27}{1}{3:58} \ts{27}{1}{4:20} \ts{27}{1}{4:40} \ts{27}{1}{5:01} \ts{27}{1}{5:22} \ts{27}{1}{5:44} \ts{27}{1}{6:04} \ts{27}{1}{8:51} \ts{27}{1}{9:13}
+\ts{27}{1}{2:51}\ts{27}{1}{3:16}\ts{27}{1}{3:37}\ts{27}{1}{3:58}\ts{27}{1}{4:20}\ts{27}{1}{4:40}\ts{27}{1}{5:01}\ts{27}{1}{5:22}\ts{27}{1}{5:44}\ts{27}{1}{6:04}\ts{27}{1}{8:51}\ts{27}{1}{9:13}
 \end{definition}
-The kernel is the set of elements of the domain mapped to the neutral element of the target, which for a group is the identity (for the vector space $\R^n$ it would be $0$, but the group operation here is another one); $\mathbb Z_2$ has the identity and a second element $e$ with $e\cdot e=$ identity \ts{27}{1}{4:20} \ts{27}{1}{5:01} \ts{27}{1}{5:22}. The name: it is the group that doubles ``covers'' $SO(n)$ with two sheets \ts{27}{1}{5:44}.
+The kernel is the set of elements of the domain mapped to the neutral element of the target, which for a group is the identity (for the vector space $\R^n$ it would be $0$, but the group operation here is another one); $\mathbb Z_2$ has the identity and a second element $e$ with $e\cdot e=$ identity \ts{27}{1}{4:20}\ts{27}{1}{5:01}\ts{27}{1}{5:22}. The name: it is the group that doubles ``covers'' $SO(n)$ with two sheets \ts{27}{1}{5:44}.
 
-The spin groups are constructed explicitly in the cases of interest, here the result first, concentrating on three space dimensions and four-dimensional space-time \ts{27}{1}{6:25} \ts{27}{1}{6:45}.
+The spin groups are constructed explicitly in the cases of interest, here the result first, concentrating on three space dimensions and four-dimensional space-time \ts{27}{1}{6:25}\ts{27}{1}{6:45}.
 
-\textbf{The table of coincidental isomorphisms} \ts{27}{1}{7:07} \ts{27}{1}{7:27} \ts{27}{1}{7:48} \ts{27}{1}{8:10}:
+\textbf{The table of coincidental isomorphisms} \ts{27}{1}{7:07}\ts{27}{1}{7:27}\ts{27}{1}{7:48}\ts{27}{1}{8:10}:
 \begin{center}
 \renewcommand{\arraystretch}{1.35}
 \begin{tabular}{@{}l l@{}}
@@ -60,35 +60,35 @@ $\mathrm{Spin}(1,3)$ & $SL(2,\C)$\\
 \bottomrule
 \end{tabular}
 \end{center}
-\ts{27}{1}{9:33} \ts{27}{1}{9:53} \ts{27}{1}{10:14} \ts{27}{1}{10:34} \ts{27}{1}{10:55} \ts{27}{1}{11:16} \ts{27}{1}{11:36} \ts{27}{1}{11:58} \ts{27}{1}{12:19} \ts{27}{1}{12:39}
-These are called \emph{coincidental} (accidental) isomorphisms: $\mathrm{Spin}(n)$ is as a group isomorphic to a known group, but in some dimensions there is no other simple classical Lie group where it fits in this simple way \ts{27}{1}{8:10}. So if one sees ``$SU(2)$ is the spin group'' one knows that it means $\mathrm{Spin}(3)$, and $U(1)$ would be $\mathrm{Spin}(2)$. The result for the Lorentz group, $\mathrm{Spin}(1,3)\cong SL(2,\C)$ (the double cover of $SO(1,3)$, relevant for relativity), needs to be proven, ``that is why I said \emph{result}'' \ts{27}{1}{8:31} \ts{27}{1}{9:33}. For $(1,2)$: electrons constrained to a thin film have the Lorentz group $SO(1,2)$ and the spin group $SL(2,\R)$ \ts{27}{1}{10:55} \ts{27}{1}{11:16}.
+\ts{27}{1}{9:33}\ts{27}{1}{9:53}\ts{27}{1}{10:14}\ts{27}{1}{10:34}\ts{27}{1}{10:55}\ts{27}{1}{11:16}\ts{27}{1}{11:36}\ts{27}{1}{11:58}\ts{27}{1}{12:19}\ts{27}{1}{12:39}
+These are called \emph{coincidental} (accidental) isomorphisms: $\mathrm{Spin}(n)$ is as a group isomorphic to a known group, but in some dimensions there is no other simple classical Lie group where it fits in this simple way \ts{27}{1}{8:10}. So if one sees ``$SU(2)$ is the spin group'' one knows that it means $\mathrm{Spin}(3)$, and $U(1)$ would be $\mathrm{Spin}(2)$. The result for the Lorentz group, $\mathrm{Spin}(1,3)\cong SL(2,\C)$ (the double cover of $SO(1,3)$, relevant for relativity), needs to be proven, ``that is why I said \emph{result}'' \ts{27}{1}{8:31}\ts{27}{1}{9:33}. For $(1,2)$: electrons constrained to a thin film have the Lorentz group $SO(1,2)$ and the spin group $SL(2,\R)$ \ts{27}{1}{10:55}\ts{27}{1}{11:16}.
 \begin{coursenote}[Slips in the table]
 (1) The group written first for the orthogonal group is only the $SO$ if one requires determinant $+1$: the lecturer notices that he had written $O$ and suppressed the condition, ``this $S$ here is this extra condition that the determinant be $+1$'' \ts{27}{1}{11:16}. (2) For $(1,1)$ the lecturer is not sure (``I think it's true''), and $GL(1,\R)=\R^*$ does appear; the double cover of the identity component of $SO(1,1)\cong\R$ is [?] itself $\R$, with the kernel $\mathbb Z_2$ as a separate factor. Not checked; take the line as ``to be checked''. (3) For $SO(1,3)$ the double cover is of its identity component; the lecture does not say this. [check later]
 \ts{27}{1}{11:58}
 \end{coursenote}
-There is no zero-dimensional space-time, ``$(1,0)$ is just the time axis, whatnot'' \ts{27}{1}{12:39}. We now focus on $\mathrm{Spin}(3)=SU(2)$: in non-relativistic physics, in the lab, space is three-dimensional and we want to understand spinor fields there; once this case is understood, it turns out that $\mathrm{Spin}(1,3)$, the spin group of four-dimensional space-time, goes in the same way \ts{27}{1}{13:01} \ts{27}{1}{13:21} \ts{27}{1}{13:43}.
+There is no zero-dimensional space-time, ``$(1,0)$ is just the time axis, whatnot'' \ts{27}{1}{12:39}. We now focus on $\mathrm{Spin}(3)=SU(2)$: in non-relativistic physics, in the lab, space is three-dimensional and we want to understand spinor fields there; once this case is understood, it turns out that $\mathrm{Spin}(1,3)$, the spin group of four-dimensional space-time, goes in the same way \ts{27}{1}{13:01}\ts{27}{1}{13:21}\ts{27}{1}{13:43}.
 \begin{aside}[$\R^n$ is really the tangent space]
-When one writes $\R^n$ one should not think of space-time as a vector space: ``very often we talk about Minkowski space as a vector space and so on, well that is very fishy'': it is the \emph{tangent spaces} to space-time that are vector spaces, and everything here happens at one point. The point of the principal bundle approach will be to distribute this over the whole manifold: later the $\R^n$ is identified with the tangent space \ts{27}{1}{13:43} \ts{27}{1}{14:03} \ts{27}{1}{14:24}.
+When one writes $\R^n$ one should not think of space-time as a vector space: ``very often we talk about Minkowski space as a vector space and so on, well that is very fishy'': it is the \emph{tangent spaces} to space-time that are vector spaces, and everything here happens at one point. The point of the principal bundle approach will be to distribute this over the whole manifold: later the $\R^n$ is identified with the tangent space \ts{27}{1}{13:43}\ts{27}{1}{14:03}\ts{27}{1}{14:24}.
 \end{aside}
 
 % ==================================================================
 \section{Construction of $\rho\colon SU(2)\to SO(3)$}\label{sec:sp-construction}
 
-\textbf{Aim} \ts{27}{1}{14:24} \ts{27}{1}{14:44} \ts{27}{1}{15:06}: construct a Lie group homomorphism $\rho\colon SU(2)\to SO(3)$ whose kernel is $\mathbb Z_2$. Strategy: ``make a number of observations'' and discover the construction together rather than just write the map down in line one (``and then you say how on earth do you come to this expression'') \ts{27}{1}{15:27} \ts{27}{1}{15:48}. A way to get started whenever one knows nothing: to put one's hands on a Lie group it is good to have a representation, and one can always take the \emph{adjoint action}, the action of the group on its own Lie algebra (\cref{sec:rp-triv,def:rp-Ad} [the adjoint representation of \cref{ch:l17}]) \ts{27}{1}{16:08} \ts{27}{1}{16:29}.
+\textbf{Aim} \ts{27}{1}{14:24}\ts{27}{1}{14:44}\ts{27}{1}{15:06}: construct a Lie group homomorphism $\rho\colon SU(2)\to SO(3)$ whose kernel is $\mathbb Z_2$. Strategy: ``make a number of observations'' and discover the construction together rather than just write the map down in line one (``and then you say how on earth do you come to this expression'') \ts{27}{1}{15:27}\ts{27}{1}{15:48}. A way to get started whenever one knows nothing: to put one's hands on a Lie group it is good to have a representation, and one can always take the \emph{adjoint action}, the action of the group on its own Lie algebra (\cref{sec:rp-triv,def:rp-Ad} [the adjoint representation of \cref{ch:l17}]) \ts{27}{1}{16:08}\ts{27}{1}{16:29}.
 
 \subsection{The Lie algebra of $SU(2)$, quick and dirty}\label{sec:sp-liealg}
-The Lie algebra of $SU(2)$: the formal derivation, in the differential-geometric spirit, was given in an earlier lecture (for $SL(2,\C)$, \cref{ch:l15}); the formal one is more insightful, without ambiguity, but ``most of the time not really necessary''. Now a ``quick and dirty derivation, two or three lines'' \ts{27}{1}{16:29} \ts{27}{1}{16:50} \ts{27}{1}{17:11}. By definition
+The Lie algebra of $SU(2)$: the formal derivation, in the differential-geometric spirit, was given in an earlier lecture (for $SL(2,\C)$, \cref{ch:l15}); the formal one is more insightful, without ambiguity, but ``most of the time not really necessary''. Now a ``quick and dirty derivation, two or three lines'' \ts{27}{1}{16:29}\ts{27}{1}{16:50}\ts{27}{1}{17:11}. By definition
 \[
   SU(2)=\{U\in\C^{2\times2}:\ UU^\dagger=\mathbb 1,\ \det U=1\}.
 \]
 \ts{27}{1}{17:32}
-Take a group element close to the identity, $U=\mathbb 1+\mathrm i\varepsilon H$ with $H$ a complex $2\times2$ matrix and $\varepsilon\in\R$ small (``the $\mathrm i$ is there just for convenience, one can put it, this is the addition on the complex matrices'') \ts{27}{1}{17:52} \ts{27}{1}{18:12} \ts{27}{1}{18:33}.
+Take a group element close to the identity, $U=\mathbb 1+\mathrm i\varepsilon H$ with $H$ a complex $2\times2$ matrix and $\varepsilon\in\R$ small (``the $\mathrm i$ is there just for convenience, one can put it, this is the addition on the complex matrices'') \ts{27}{1}{17:52}\ts{27}{1}{18:12}\ts{27}{1}{18:33}.
 \begin{coursenote}[How dirty it is]
-In class: this is ``dirty as hell'': on a matrix group the only group operation is matrix multiplication, and nobody allowed the use of the \emph{addition} of matrices, which could destroy the properties of the group; ``it is good physics tradition to do it and will produce exactly the right result'', and the result is the same as the formal one (the tangent vectors at the identity of a curve $t\mapsto U(t)$), but anyone who really asks what this means has to go back to the formal definition of the Lie algebra (left-invariant vector fields, \cref{ch:l13,ch:l15}) \ts{27}{1}{18:33} \ts{27}{1}{18:53} \ts{27}{1}{19:14} \ts{27}{1}{19:35} \ts{27}{1}{19:56} \ts{27}{1}{22:46} \ts{27}{1}{23:06}. The lecturer adds that $SL(2,\C)$ is the case done formally, ``the one for $SO(1,3)$ and this is the one for $SO(3)$''.
+In class: this is ``dirty as hell'': on a matrix group the only group operation is matrix multiplication, and nobody allowed the use of the \emph{addition} of matrices, which could destroy the properties of the group; ``it is good physics tradition to do it and will produce exactly the right result'', and the result is the same as the formal one (the tangent vectors at the identity of a curve $t\mapsto U(t)$), but anyone who really asks what this means has to go back to the formal definition of the Lie algebra (left-invariant vector fields, \cref{ch:l13,ch:l15}) \ts{27}{1}{18:33}\ts{27}{1}{18:53}\ts{27}{1}{19:14}\ts{27}{1}{19:35}\ts{27}{1}{19:56}\ts{27}{1}{22:46}\ts{27}{1}{23:06}. The lecturer adds that $SL(2,\C)$ is the case done formally, ``the one for $SO(1,3)$ and this is the one for $SO(3)$''.
 \end{coursenote}
 \begin{proposition}[The tangent vectors of $SU(2)$ at the identity]\label{prop:sp-hermitian}
 If $U=\mathbb 1+\mathrm i\varepsilon H+O(\varepsilon^2)$ lies in $SU(2)$, then $H=H^\dagger$ and $\Tr H=0$. So the tangent vectors at the identity are the traceless hermitian $2\times2$ matrices.
-\ts{27}{1}{19:56} \ts{27}{1}{20:17}
+\ts{27}{1}{19:56}\ts{27}{1}{20:17}
 \end{proposition}
 \begin{proof}
 \emph{Unitarity.}
@@ -100,15 +100,15 @@ If $U=\mathbb 1+\mathrm i\varepsilon H+O(\varepsilon^2)$ lies in $SU(2)$, then $
   &\quad+O(\varepsilon^2).
   \end{aligned}
 \]
-(``It is not the binomial theorem because there is an $H$ and an $H^\dagger$''.) Neglecting the $O(\varepsilon^2)$ term (taking the derivative with respect to $\varepsilon$ at $0$) one gets $\mathrm i\varepsilon(H-H^\dagger)=0$ for $\varepsilon\neq0$ real, hence $H=H^\dagger$. Without the $\mathrm i$ in front one would have got an anti-hermitian matrix, ``that's as good'' \ts{27}{1}{20:17} \ts{27}{1}{20:37} \ts{27}{1}{20:58} \ts{27}{1}{21:18} \ts{27}{1}{21:39} \ts{27}{1}{22:00} \ts{27}{1}{22:22}.
+(``It is not the binomial theorem because there is an $H$ and an $H^\dagger$''.) Neglecting the $O(\varepsilon^2)$ term (taking the derivative with respect to $\varepsilon$ at $0$) one gets $\mathrm i\varepsilon(H-H^\dagger)=0$ for $\varepsilon\neq0$ real, hence $H=H^\dagger$. Without the $\mathrm i$ in front one would have got an anti-hermitian matrix, ``that's as good'' \ts{27}{1}{20:17}\ts{27}{1}{20:37}\ts{27}{1}{20:58}\ts{27}{1}{21:18}\ts{27}{1}{21:39}\ts{27}{1}{22:00}\ts{27}{1}{22:22}.
 
 \emph{Determinant.} By the expansion of the determinant, $\det(\mathbb 1+A)=1+\Tr A+\dots$, so
 \[
   1=\det U=1+\mathrm i\varepsilon\Tr H+O(\varepsilon^2),
 \]
-and linearity of the trace gives $\Tr H=0$ \ts{27}{1}{23:27} \ts{27}{1}{23:48} \ts{27}{1}{24:08}. (The expansion is the Taylor expansion of the determinant: the first term is $\det\mathbb 1=1$, the linear one is the trace \ts{27}{1}{25:13} \ts{27}{1}{25:33}.)
+and linearity of the trace gives $\Tr H=0$ \ts{27}{1}{23:27}\ts{27}{1}{23:48}\ts{27}{1}{24:08}. (The expansion is the Taylor expansion of the determinant: the first term is $\det\mathbb 1=1$, the linear one is the trace \ts{27}{1}{25:13}\ts{27}{1}{25:33}.)
 \end{proof}
-The space gets a name \ts{27}{1}{24:29} \ts{27}{1}{24:50}:
+The space gets a name \ts{27}{1}{24:29}\ts{27}{1}{24:50}:
 \begin{definition}[New concepts: the space $\mathfrak h$]\label{def:sp-h}
 \[
   \mathfrak h:=\{X\in\C^{2\times2}:\ X=X^\dagger,\ \Tr X=0\}.
@@ -116,20 +116,20 @@ The space gets a name \ts{27}{1}{24:29} \ts{27}{1}{24:50}:
 \end{definition}
 (The real Lie algebra $\mathfrak{su}(2)$ is $\mathrm i\mathfrak h$; the lecture works with $\mathfrak h$, ``it is just convenient to have the $\mathrm i$ there''.)
 
-\emph{Dimension.} $\dim_\R\mathfrak h=3$: a hermitian $2\times2$ matrix has two real diagonal entries and an off-diagonal entry which is a complex number $b$ with the other one $b^*$ (``no new information''), so $4$ real numbers; the trace-free condition makes the lower diagonal entry minus the upper one, leaving $3$ \ts{27}{1}{28:42} \ts{27}{1}{29:03} \ts{27}{1}{29:23} \ts{27}{1}{29:44}.
+\emph{Dimension.} $\dim_\R\mathfrak h=3$: a hermitian $2\times2$ matrix has two real diagonal entries and an off-diagonal entry which is a complex number $b$ with the other one $b^*$ (``no new information''), so $4$ real numbers; the trace-free condition makes the lower diagonal entry minus the upper one, leaving $3$ \ts{27}{1}{28:42}\ts{27}{1}{29:03}\ts{27}{1}{29:23}\ts{27}{1}{29:44}.
 
 \subsection{The adjoint action, and why $\mathfrak h$ is interesting}\label{sec:sp-adjoint}
 $SU(2)$ acts on $\mathfrak h$ by the adjoint action
 \[
   \mathrm{Ad}_U(X)=UXU^{-1}=UXU^\dagger,
 \]
-using $U^\dagger=U^{-1}$ \ts{27}{1}{25:54} \ts{27}{1}{26:15} \ts{27}{1}{26:35} \ts{27}{1}{26:58}. This is a representation of $SU(2)$ on $\mathfrak h$; one can do this with any group, but here is the special deal: we want a Lie group homomorphism $SU(2)\to SO(3)$ \ts{27}{1}{26:58}. $SU(2)$ acts in its defining representation on $\C^2$, and $SO(3)$ in its defining representation (maps $R$ with $RR^T=\mathbb 1$ and $\det R=+1$) on $\R^3$ \ts{27}{1}{27:18} \ts{27}{1}{27:40} \ts{27}{1}{28:01}. The two defining representations have nothing to do with each other ($\C^2$ is maybe an $\R^4$ with extra structure, but it seems to have nothing to do with $\R^3$); the trick is to compare the representation space $\R^3$ of $SO(3)$ with $\mathfrak h$, which has the same real dimension $3$ \ts{27}{1}{28:01} \ts{27}{1}{28:22} \ts{27}{1}{28:42}. ``It is an accident'': that is the table of coincidences \ts{27}{1}{30:04} \ts{27}{1}{30:26}.
+using $U^\dagger=U^{-1}$ \ts{27}{1}{25:54}\ts{27}{1}{26:15}\ts{27}{1}{26:35}\ts{27}{1}{26:58}. This is a representation of $SU(2)$ on $\mathfrak h$; one can do this with any group, but here is the special deal: we want a Lie group homomorphism $SU(2)\to SO(3)$ \ts{27}{1}{26:58}. $SU(2)$ acts in its defining representation on $\C^2$, and $SO(3)$ in its defining representation (maps $R$ with $RR^T=\mathbb 1$ and $\det R=+1$) on $\R^3$ \ts{27}{1}{27:18}\ts{27}{1}{27:40}\ts{27}{1}{28:01}. The two defining representations have nothing to do with each other ($\C^2$ is maybe an $\R^4$ with extra structure, but it seems to have nothing to do with $\R^3$); the trick is to compare the representation space $\R^3$ of $SO(3)$ with $\mathfrak h$, which has the same real dimension $3$ \ts{27}{1}{28:01}\ts{27}{1}{28:22}\ts{27}{1}{28:42}. ``It is an accident'': that is the table of coincidences \ts{27}{1}{30:04}\ts{27}{1}{30:26}.
 \begin{coursenote}[What is three-dimensional]
-In class a confusion arises and is cleared up \ts{27}{1}{31:08} \ts{27}{1}{31:28}: it is not the group element $R\in SO(3)$ which is ``three-dimensional''; a representation is a Lie group homomorphism $\mathcal R\colon G\to GL(V)$ (the invertible linear maps, a group under composition, usually only a subgroup of it is reached), and $SO(3)\subset GL(\R^3)$, the $3\times3$ real matrices of nonvanishing determinant, here with determinant $+1$. What is $3$-dimensional is the representation \emph{space} on which it acts \ts{27}{1}{31:49} \ts{27}{1}{32:10} \ts{27}{1}{32:30} \ts{27}{1}{32:51} \ts{27}{1}{33:12} \ts{27}{1}{33:33}. Also the aside ``R2 to R2'' for the defining representation of $SO(3)$ (``a map from $\R^2$ to $\R^2$'', \ts{27}{1}{27:40}) is a slip, and the same for the second ``$\R^3\to\R^3$'' for $SO(2)$ (\ts{27}{1}{28:01}): the defining representation of $SO(3)$ is on $\R^3$.
+In class a confusion arises and is cleared up \ts{27}{1}{31:08}\ts{27}{1}{31:28}: it is not the group element $R\in SO(3)$ which is ``three-dimensional''; a representation is a Lie group homomorphism $\mathcal R\colon G\to GL(V)$ (the invertible linear maps, a group under composition, usually only a subgroup of it is reached), and $SO(3)\subset GL(\R^3)$, the $3\times3$ real matrices of nonvanishing determinant, here with determinant $+1$. What is $3$-dimensional is the representation \emph{space} on which it acts \ts{27}{1}{31:49}\ts{27}{1}{32:10}\ts{27}{1}{32:30}\ts{27}{1}{32:51}\ts{27}{1}{33:12}\ts{27}{1}{33:33}. Also the aside ``R2 to R2'' for the defining representation of $SO(3)$ (``a map from $\R^2$ to $\R^2$'', \ts{27}{1}{27:40}) is a slip, and the same for the second ``$\R^3\to\R^3$'' for $SO(2)$ (\ts{27}{1}{28:01}): the defining representation of $SO(3)$ is on $\R^3$.
 \end{coursenote}
 
 \subsection{An isomorphism of vector spaces $\mu\colon\R^3\to\mathfrak h$}\label{sec:sp-mu}
-All finite dimensional real vector spaces of the same dimension are isomorphic, so $\mathfrak h\cong\R^3$ as vector spaces is clear; what we want is an \emph{explicit} isomorphism, and with respect to it, one that is also an isomorphism of \emph{inner product} spaces: $\R^3$ with the standard inner product $g$ (not a metric field over a manifold, just an inner product on this vector space), and $\mathfrak h$ with a suitable inner product to be defined \ts{27}{1}{30:46} \ts{27}{1}{31:08} \ts{27}{1}{33:53} \ts{27}{1}{34:14} \ts{27}{1}{34:35}. This construction will make the later definition of the homomorphism natural \ts{27}{1}{34:55} \ts{27}{1}{35:15}.
+All finite dimensional real vector spaces of the same dimension are isomorphic, so $\mathfrak h\cong\R^3$ as vector spaces is clear; what we want is an \emph{explicit} isomorphism, and with respect to it, one that is also an isomorphism of \emph{inner product} spaces: $\R^3$ with the standard inner product $g$ (not a metric field over a manifold, just an inner product on this vector space), and $\mathfrak h$ with a suitable inner product to be defined \ts{27}{1}{30:46}\ts{27}{1}{31:08}\ts{27}{1}{33:53}\ts{27}{1}{34:14}\ts{27}{1}{34:35}. This construction will make the later definition of the homomorphism natural \ts{27}{1}{34:55}\ts{27}{1}{35:15}.
 
 Choose bases: the standard basis $e_1=(1,0,0)$, $e_2=(0,1,0)$, $e_3=(0,0,1)$ of $\R^3$ (``isn't the point of a basis to introduce it without components with respect to another basis? But $\R^3=\R\times\R\times\R$ is the space of triples, so this is an honest element without having chosen a basis''), and of $\mathfrak h$ the \emph{Pauli matrices}
 \[
@@ -137,7 +137,7 @@ Choose bases: the standard basis $e_1=(1,0,0)$, $e_2=(0,1,0)$, $e_3=(0,0,1)$ of 
   \sigma_2=\begin{pmatrix}0&-\mathrm i\\\mathrm i&0\end{pmatrix},\
   \sigma_3=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
 \]
-which are traceless, hermitian and linearly independent, hence a basis of $\mathfrak h$ (``I learned them meanwhile'': the matrices themselves are not in the captions; these are the standard ones) \ts{27}{1}{35:15} \ts{27}{1}{35:37} \ts{27}{1}{35:57} \ts{27}{1}{36:18} \ts{27}{1}{36:39} \ts{27}{1}{37:00}.
+which are traceless, hermitian and linearly independent, hence a basis of $\mathfrak h$ (``I learned them meanwhile'': the matrices themselves are not in the captions; these are the standard ones) \ts{27}{1}{35:15}\ts{27}{1}{35:37}\ts{27}{1}{35:57}\ts{27}{1}{36:18}\ts{27}{1}{36:39}\ts{27}{1}{37:00}.
 \begin{definition}[New concepts: the map $\mu$]\label{def:sp-mu}
 \[
   \mu\colon\R^3\to\mathfrak h,\qquad
@@ -148,15 +148,15 @@ linear (the $x$ appears once and distributes), and, explicitly,
   \mu^{-1}(X)=\tfrac12\Tr(X\sigma^i)\,e_i,\qquad X\in\mathfrak h ,
 \]
 where $\sigma^i:=\sigma_i$ as matrices (the index is put up because the components in $\R^3$ have it up; once we do relativity this will be defined with a relative minus sign).
-\ts{27}{1}{37:00} \ts{27}{1}{37:21} \ts{27}{1}{37:42} \ts{27}{1}{38:03} \ts{27}{1}{38:23} \ts{27}{1}{38:45} \ts{27}{1}{39:05} \ts{27}{1}{39:25} \ts{27}{1}{39:46} \ts{27}{1}{40:06}
+\ts{27}{1}{37:00}\ts{27}{1}{37:21}\ts{27}{1}{37:42}\ts{27}{1}{38:03}\ts{27}{1}{38:23}\ts{27}{1}{38:45}\ts{27}{1}{39:05}\ts{27}{1}{39:25}\ts{27}{1}{39:46}\ts{27}{1}{40:06}
 \end{definition}
 The first component of $\mu^{-1}(X)$ is $\frac12\Tr(X\sigma_1)$, the second $\frac12\Tr(X\sigma_2)$, and so on; $\mu^{-1}$ is linear because $X$ appears linearly and the trace is the trace of $2\times2$ complex matrices \ts{27}{1}{40:06}.
 \begin{proposition}[$\mu$ is an isomorphism]\label{prop:sp-mu}
 $\mu^{-1}(\mu(x))=x$ for all $x\in\R^3$ (and also the other way around), hence $\mu$ is a linear isomorphism of real vector spaces.
-\ts{27}{1}{40:27} \ts{27}{1}{40:48} \ts{27}{1}{45:45}
+\ts{27}{1}{40:27}\ts{27}{1}{40:48}\ts{27}{1}{45:45}
 \end{proposition}
 \begin{proof}
-We use $\{\sigma_i,\sigma_j\}=2g_{ij}\mathbb 1$ with $g_{ij}=\delta_{ij}$ for the anticommutator \ts{27}{1}{41:08} \ts{27}{1}{41:31} \ts{27}{1}{41:52}. (The commutator is, up to factors, the rotation algebra, the angular momentum algebra; the anticommutator is exactly the above. ``Usually one writes $\delta_{ij}$, but I do not like it, $\delta$ has one index up and one down and is the same in all bases, whereas this $g_{ij}$ is a bilinear form which is not the same in all bases; we choose the basis where it has the simple form'' \ts{27}{1}{42:12} \ts{27}{1}{42:33}.) Then
+We use $\{\sigma_i,\sigma_j\}=2g_{ij}\mathbb 1$ with $g_{ij}=\delta_{ij}$ for the anticommutator \ts{27}{1}{41:08}\ts{27}{1}{41:31}\ts{27}{1}{41:52}. (The commutator is, up to factors, the rotation algebra, the angular momentum algebra; the anticommutator is exactly the above. ``Usually one writes $\delta_{ij}$, but I do not like it, $\delta$ has one index up and one down and is the same in all bases, whereas this $g_{ij}$ is a bilinear form which is not the same in all bases; we choose the basis where it has the simple form'' \ts{27}{1}{42:12}\ts{27}{1}{42:33}.) Then
 \[
   \begin{aligned}
   \mu^{-1}(\mu(x))&=\tfrac12\Tr\bigl(x^j\sigma_j\sigma^i\bigr)e_i\\
@@ -166,7 +166,7 @@ We use $\{\sigma_i,\sigma_j\}=2g_{ij}\mathbb 1$ with $g_{ij}=\delta_{ij}$ for th
   &=x^ie_i=x ,
   \end{aligned}
 \]
-where cyclicity of the trace was used to write $\Tr(\sigma_j\sigma_k)=\frac12\Tr(\sigma_j\sigma_k+\sigma_k\sigma_j)$, the real numbers $x^j$ are pulled out of the trace, $g^{ik}g_{jk}=\delta^i{}_j$ and $\Tr(\mathbb 1)=2$ on the $2\times2$ complex matrices cancels the remaining factor \ts{27}{1}{41:08} \ts{27}{1}{42:54} \ts{27}{1}{43:15} \ts{27}{1}{43:35} \ts{27}{1}{43:57} \ts{27}{1}{44:19} \ts{27}{1}{44:40} \ts{27}{1}{45:03}. The other direction is ``similar'' and left; since $\mu$ is linear with an explicit (left) inverse between spaces of the same dimension $3$, it is an isomorphism \ts{27}{1}{45:23} \ts{27}{1}{45:45} \ts{27}{1}{46:06}.
+where cyclicity of the trace was used to write $\Tr(\sigma_j\sigma_k)=\frac12\Tr(\sigma_j\sigma_k+\sigma_k\sigma_j)$, the real numbers $x^j$ are pulled out of the trace, $g^{ik}g_{jk}=\delta^i{}_j$ and $\Tr(\mathbb 1)=2$ on the $2\times2$ complex matrices cancels the remaining factor \ts{27}{1}{41:08}\ts{27}{1}{42:54}\ts{27}{1}{43:15}\ts{27}{1}{43:35}\ts{27}{1}{43:57}\ts{27}{1}{44:19}\ts{27}{1}{44:40}\ts{27}{1}{45:03}. The other direction is ``similar'' and left; since $\mu$ is linear with an explicit (left) inverse between spaces of the same dimension $3$, it is an isomorphism \ts{27}{1}{45:23}\ts{27}{1}{45:45}\ts{27}{1}{46:06}.
 \end{proof}
 Not a surprise (``we knew it has to exist''), but the explicit construction will be very useful \ts{27}{1}{46:06}.
 \begin{coursenote}[Commutator or anticommutator]
@@ -180,12 +180,12 @@ For $X,Y\in\mathfrak h$,
   \langle X,Y\rangle_{\mathfrak h}:=\tfrac12\Tr(XY),
 \]
 with the matrix product of $2\times2$ complex matrices.
-\ts{27}{1}{46:26} \ts{27}{1}{46:47} \ts{27}{1}{47:07} \ts{27}{1}{47:29} \ts{27}{1}{47:50} \ts{27}{1}{48:12} \ts{27}{1}{48:33} \ts{27}{1}{48:53} \ts{27}{1}{49:16}
+\ts{27}{1}{46:26}\ts{27}{1}{46:47}\ts{27}{1}{47:07}\ts{27}{1}{47:29}\ts{27}{1}{47:50}\ts{27}{1}{48:12}\ts{27}{1}{48:33}\ts{27}{1}{48:53}\ts{27}{1}{49:16}
 \end{definition}
-It is real valued (``it better be''; it is shown below: it takes the value $g(x,y)$ on images of $\mu$) and symmetric by cyclicity of the trace; it is positive definite, since $\langle X,X\rangle_{\mathfrak h}=\frac12\Tr(X^2)$ is non-negative and vanishes only for $X=0$ for a hermitian matrix [the sum of the squared absolute values of the entries up to the factor]; the triangle inequality is not checked, since it will follow from the isomorphism with $(\R^3,g)$ \ts{27}{1}{49:16} \ts{27}{1}{49:37} \ts{27}{1}{49:58}. The compatibility (``isomorphism as inner product spaces''):
+It is real valued (``it better be''; it is shown below: it takes the value $g(x,y)$ on images of $\mu$) and symmetric by cyclicity of the trace; it is positive definite, since $\langle X,X\rangle_{\mathfrak h}=\frac12\Tr(X^2)$ is non-negative and vanishes only for $X=0$ for a hermitian matrix [the sum of the squared absolute values of the entries up to the factor]; the triangle inequality is not checked, since it will follow from the isomorphism with $(\R^3,g)$ \ts{27}{1}{49:16}\ts{27}{1}{49:37}\ts{27}{1}{49:58}. The compatibility (``isomorphism as inner product spaces''):
 \begin{proposition}[$\mu$ is an isometry]\label{prop:sp-isometry}
 For all $x,y\in\R^3$: $\ g(x,y)=\langle\mu(x),\mu(y)\rangle_{\mathfrak h}$.
-\ts{27}{1}{46:26} \ts{27}{1}{50:19} \ts{27}{1}{50:39}
+\ts{27}{1}{46:26}\ts{27}{1}{50:19}\ts{27}{1}{50:39}
 \end{proposition}
 \begin{proof}
 \[
@@ -197,13 +197,13 @@ For all $x,y\in\R^3$: $\ g(x,y)=\langle\mu(x),\mu(y)\rangle_{\mathfrak h}$.
   &=x^iy^jg_{ij}=g(x,y),
   \end{aligned}
 \]
-with cyclicity of the trace, the anticommutator and $\Tr\mathbb 1=2$ \ts{27}{1}{50:39} \ts{27}{1}{50:59} \ts{27}{1}{51:20} \ts{27}{1}{51:41} \ts{27}{1}{52:03} \ts{27}{1}{52:24}.
+with cyclicity of the trace, the anticommutator and $\Tr\mathbb 1=2$ \ts{27}{1}{50:39}\ts{27}{1}{50:59}\ts{27}{1}{51:20}\ts{27}{1}{51:41}\ts{27}{1}{52:03}\ts{27}{1}{52:24}.
 \end{proof}
 So $(\R^3,g)$ and $(\mathfrak h,\langle\,,\rangle_{\mathfrak h})$ are isomorphic as inner product spaces.
 
 \begin{proposition}[The adjoint action preserves $\langle\,,\rangle_{\mathfrak h}$]\label{prop:sp-ad}
 For $U\in SU(2)$ and $X,Y\in\mathfrak h$: $\langle\mathrm{Ad}_UX,\mathrm{Ad}_UY\rangle_{\mathfrak h}=\langle X,Y\rangle_{\mathfrak h}$.
-\ts{27}{1}{52:46} \ts{27}{1}{53:06} \ts{27}{1}{53:27} \ts{27}{1}{53:47}
+\ts{27}{1}{52:46}\ts{27}{1}{53:06}\ts{27}{1}{53:27}\ts{27}{1}{53:47}
 \end{proposition}
 \begin{proof}
 \[
@@ -213,12 +213,12 @@ For $U\in SU(2)$ and $X,Y\in\mathfrak h$: $\langle\mathrm{Ad}_UX,\mathrm{Ad}_UY\
   &=\tfrac12\Tr(XY),
   \end{aligned}
 \]
-the last step by cyclicity of the trace. (In class $U^{-1}$ is written $U^\dagger$, ``it doesn't matter in this context because $SU(2)$''.) \ts{27}{1}{54:08} \ts{27}{1}{54:29} \ts{27}{1}{54:49}
+the last step by cyclicity of the trace. (In class $U^{-1}$ is written $U^\dagger$, ``it doesn't matter in this context because $SU(2)$''.) \ts{27}{1}{54:08}\ts{27}{1}{54:29}\ts{27}{1}{54:49}
 \end{proof}
-So: the vector (defining) representation of $SO(3)$ on $\R^3$ is defined as the transformations keeping $g$ invariant with determinant $+1$; the adjoint representation of $SU(2)$ was not defined by keeping an inner product invariant (the defining representation of $SU(2)$ keeps a hermitian product on $\C^2$, which is not this one), but it \emph{can} now be understood as a group that keeps this inner product invariant \ts{27}{1}{52:46} \ts{27}{1}{54:49} \ts{27}{1}{55:10} \ts{27}{1}{55:31}.
+So: the vector (defining) representation of $SO(3)$ on $\R^3$ is defined as the transformations keeping $g$ invariant with determinant $+1$; the adjoint representation of $SU(2)$ was not defined by keeping an inner product invariant (the defining representation of $SU(2)$ keeps a hermitian product on $\C^2$, which is not this one), but it \emph{can} now be understood as a group that keeps this inner product invariant \ts{27}{1}{52:46}\ts{27}{1}{54:49}\ts{27}{1}{55:10}\ts{27}{1}{55:31}.
 
 \subsection{The homomorphism $\rho$}\label{sec:sp-rho}
-With all the elements together one may dare the conjecture of a Lie group homomorphism $\rho\colon SU(2)\to SO(3)$ \ts{27}{1}{55:31} \ts{27}{1}{55:52}: to $U\in SU(2)$ one associates $\rho(U)\in SO(3)$, a linear map $\R^3\to\R^3$, namely the one corresponding under $\mu$ to the adjoint action,
+With all the elements together one may dare the conjecture of a Lie group homomorphism $\rho\colon SU(2)\to SO(3)$ \ts{27}{1}{55:31}\ts{27}{1}{55:52}: to $U\in SU(2)$ one associates $\rho(U)\in SO(3)$, a linear map $\R^3\to\R^3$, namely the one corresponding under $\mu$ to the adjoint action,
 \[
   \rho(U)=\mu^{-1}\circ\mathrm{Ad}_U\circ\mu .
 \]
@@ -228,13 +228,13 @@ In components, with $\{\varepsilon^i\}$ the dual basis of $\{e_j\}$ ($\varepsilo
   \rho(U):=\tfrac12\Tr\bigl(U\sigma_iU^\dagger\sigma^j\bigr)\,e_j\otimes\varepsilon^i ,
 \]
 that is $\rho(U)x=\mu^{-1}\bigl(U\mu(x)U^\dagger\bigr)$.
-\ts{27}{1}{56:13} \ts{27}{1}{56:34} \ts{27}{1}{56:55} \ts{27}{1}{57:16} \ts{27}{1}{57:38} \ts{27}{1}{57:58} \ts{27}{1}{58:19} \ts{27}{1}{58:41} \ts{27}{1}{59:02} \ts{27}{1}{59:23}
+\ts{27}{1}{56:13}\ts{27}{1}{56:34}\ts{27}{1}{56:55}\ts{27}{1}{57:16}\ts{27}{1}{57:38}\ts{27}{1}{57:58}\ts{27}{1}{58:19}\ts{27}{1}{58:41}\ts{27}{1}{59:02}\ts{27}{1}{59:23}
 \end{definition}
-The numbers $\frac12\Tr(U\sigma_iU^\dagger\sigma^j)$ are real (``the trace of it is real, one can check that''), so $\rho(U)$ is a real $3\times3$ matrix, an element of $GL(3,\R)$, since the tensor products $e_j\otimes\varepsilon^i$ are a basis of the linear maps $\R^3\to\R^3$ and these are its coefficients \ts{27}{1}{59:23} \ts{27}{1}{59:43} \ts{27}{1}{1:00:04}.
+The numbers $\frac12\Tr(U\sigma_iU^\dagger\sigma^j)$ are real (``the trace of it is real, one can check that''), so $\rho(U)$ is a real $3\times3$ matrix, an element of $GL(3,\R)$, since the tensor products $e_j\otimes\varepsilon^i$ are a basis of the linear maps $\R^3\to\R^3$ and these are its coefficients \ts{27}{1}{59:23}\ts{27}{1}{59:43}\ts{27}{1}{1:00:04}.
 \begin{coursenote}[The definition on the board]
-The first attempt at the definition on the board is wrong (the lecturer notices ``it's not linear'': what is needed is the \emph{conjugated} $U\sigma_iU^\dagger$ inside the trace) and the position of the dual basis and of the basis vectors is exchanged several times; the form above is the one the lecture arrives at \ts{27}{1}{57:16} \ts{27}{1}{57:38} \ts{27}{1}{57:58} \ts{27}{1}{58:19}. In the following computation there is also ``one $U^\dagger$ too much'' which is noticed and corrected \ts{27}{1}{1:11:55}.
+The first attempt at the definition on the board is wrong (the lecturer notices ``it's not linear'': what is needed is the \emph{conjugated} $U\sigma_iU^\dagger$ inside the trace) and the position of the dual basis and of the basis vectors is exchanged several times; the form above is the one the lecture arrives at \ts{27}{1}{57:16}\ts{27}{1}{57:38}\ts{27}{1}{57:58}\ts{27}{1}{58:19}. In the following computation there is also ``one $U^\dagger$ too much'' which is noticed and corrected \ts{27}{1}{1:11:55}.
 \end{coursenote}
-Three things have to be shown \ts{27}{1}{1:00:04} \ts{27}{1}{1:00:24}:
+Three things have to be shown \ts{27}{1}{1:00:04}\ts{27}{1}{1:00:24}:
 \begin{enumerate}
   \item[(i)] $\rho(U)\in SO(3)$: it keeps $g$ invariant (orthogonal) and has determinant $+1$;
   \item[(ii)] $\rho$ is a Lie group homomorphism;
@@ -242,7 +242,7 @@ Three things have to be shown \ts{27}{1}{1:00:04} \ts{27}{1}{1:00:24}:
 \end{enumerate}
 \begin{proposition}[$\rho(U)$ is orthogonal]\label{prop:sp-orth}
 $g(\rho(U)x,\rho(U)y)=g(x,y)$ for all $x,y\in\R^3$.
-\ts{27}{1}{1:00:44} \ts{27}{1}{1:01:04} \ts{27}{1}{1:01:25}
+\ts{27}{1}{1:00:44}\ts{27}{1}{1:01:04}\ts{27}{1}{1:01:25}
 \end{proposition}
 \begin{proof}
 By \cref{prop:sp-isometry} (``a clever way to do this''), then the definition of $\rho$, then \cref{prop:sp-ad}:
@@ -253,29 +253,29 @@ By \cref{prop:sp-isometry} (``a clever way to do this''), then the definition of
   &=\langle\mu(x),\mu(y)\rangle_{\mathfrak h}=g(x,y).
   \end{aligned}
 \]
-Explicitly in class, \ts{27}{1}{1:01:46} \ts{27}{1}{1:02:06} \ts{27}{1}{1:02:27} \ts{27}{1}{1:02:47} \ts{27}{1}{1:03:09}: $\rho(U)=\mu^{-1}\bigl(U\sigma_iU^\dagger\bigr)\otimes\varepsilon^i$ so that $\mu\bigl(\rho(U)x\bigr)=x^iU\sigma_iU^\dagger$, ``we have $\mu\circ\mu^{-1}$ and that is simply $U\sigma_iU^\dagger$''; the numbers $x^i$ are pulled in by linearity of $\mu$ and $\mu^{-1}$, and in the end
+Explicitly in class, \ts{27}{1}{1:01:46}\ts{27}{1}{1:02:06}\ts{27}{1}{1:02:27}\ts{27}{1}{1:02:47}\ts{27}{1}{1:03:09}: $\rho(U)=\mu^{-1}\bigl(U\sigma_iU^\dagger\bigr)\otimes\varepsilon^i$ so that $\mu\bigl(\rho(U)x\bigr)=x^iU\sigma_iU^\dagger$, ``we have $\mu\circ\mu^{-1}$ and that is simply $U\sigma_iU^\dagger$''; the numbers $x^i$ are pulled in by linearity of $\mu$ and $\mu^{-1}$, and in the end
 \[
   \langle U\sigma_iU^\dagger x^i,\,U\sigma_jU^\dagger y^j\rangle_{\mathfrak h}
   =\tfrac12x^iy^j\Tr(\sigma_i\sigma_j)=g(x,y)
 \]
-(\ts{27}{1}{1:11:34} \ts{27}{1}{1:11:55} \ts{27}{1}{1:12:15}). The cyclicity of the trace removes $U^\dagger U=\mathbb 1$, and the two factors $\frac12\cdot2$ cancel as before \ts{27}{1}{1:12:15} \ts{27}{1}{1:12:36}.
+(\ts{27}{1}{1:11:34}\ts{27}{1}{1:11:55}\ts{27}{1}{1:12:15}). The cyclicity of the trace removes $U^\dagger U=\mathbb 1$, and the two factors $\frac12\cdot2$ cancel as before \ts{27}{1}{1:12:15}\ts{27}{1}{1:12:36}.
 \end{proof}
 \begin{coursenote}[A student's point about $\mu^{-1}$]
-Between \ts{27}{1}{1:03:57} and \ts{27}{1}{1:11:12} a student and the lecturer clear up where $\mu$ and $\mu^{-1}$ act: the object $\mu^{-1}(U\sigma_iU^\dagger)\otimes\varepsilon^i$ is a tensor product of a vector in $\R^3$ (the first slot) with the covector $\varepsilon^i$ which first eats the vector $x$ from the right and gives the number $x^i$; so in $\mu\bigl(\rho(U)x\bigr)$ the $\mu$ acts only on the vector part, which makes sense because it is an element of $\mathfrak h$ \ts{27}{1}{1:04:18} \ts{27}{1}{1:05:01} \ts{27}{1}{1:07:40} \ts{27}{1}{1:08:01}. The student is right, and the lecturer writes it out ``for your peace of mind''; the point is that for maps $T\otimes S$ the definition is $(T\otimes S)(\omega,e)=T(\omega)S(e)$ \ts{27}{1}{1:08:01} \ts{27}{1}{1:08:23} \ts{27}{1}{1:08:45} \ts{27}{1}{1:09:07} \ts{27}{1}{1:09:28} \ts{27}{1}{1:09:48} \ts{27}{1}{1:10:09} \ts{27}{1}{1:10:31} \ts{27}{1}{1:10:52}.
+Between \ts{27}{1}{1:03:57} and \ts{27}{1}{1:11:12} a student and the lecturer clear up where $\mu$ and $\mu^{-1}$ act: the object $\mu^{-1}(U\sigma_iU^\dagger)\otimes\varepsilon^i$ is a tensor product of a vector in $\R^3$ (the first slot) with the covector $\varepsilon^i$ which first eats the vector $x$ from the right and gives the number $x^i$; so in $\mu\bigl(\rho(U)x\bigr)$ the $\mu$ acts only on the vector part, which makes sense because it is an element of $\mathfrak h$ \ts{27}{1}{1:04:18}\ts{27}{1}{1:05:01}\ts{27}{1}{1:07:40}\ts{27}{1}{1:08:01}. The student is right, and the lecturer writes it out ``for your peace of mind''; the point is that for maps $T\otimes S$ the definition is $(T\otimes S)(\omega,e)=T(\omega)S(e)$ \ts{27}{1}{1:08:01}\ts{27}{1}{1:08:23}\ts{27}{1}{1:08:45}\ts{27}{1}{1:09:07}\ts{27}{1}{1:09:28}\ts{27}{1}{1:09:48}\ts{27}{1}{1:10:09}\ts{27}{1}{1:10:31}\ts{27}{1}{1:10:52}.
 \end{coursenote}
-So $\rho(U)\in O(3)$. For $SO(3)$ one still has to show $\det\rho(U)=+1$ (``you need to use the epsilon definition of the determinant of an endomorphism''), and that $\rho$ is a Lie group homomorphism, $\rho(U_1U_2)=\rho(U_1)\rho(U_2)$; both are left to the problem sheet, ``if I write problem sheet that is an imperative'' \ts{27}{1}{1:12:36} \ts{27}{1}{1:12:56} \ts{27}{1}{1:13:16} \ts{27}{1}{1:13:37} \ts{27}{1}{1:13:57} \ts{27}{1}{1:14:18} \ts{27}{1}{1:14:39}.
+So $\rho(U)\in O(3)$. For $SO(3)$ one still has to show $\det\rho(U)=+1$ (``you need to use the epsilon definition of the determinant of an endomorphism''), and that $\rho$ is a Lie group homomorphism, $\rho(U_1U_2)=\rho(U_1)\rho(U_2)$; both are left to the problem sheet, ``if I write problem sheet that is an imperative'' \ts{27}{1}{1:12:36}\ts{27}{1}{1:12:56}\ts{27}{1}{1:13:16}\ts{27}{1}{1:13:37}\ts{27}{1}{1:13:57}\ts{27}{1}{1:14:18}\ts{27}{1}{1:14:39}.
 \begin{exercise}[$\rho$ is a homomorphism into $SO(3)$]\label{ex:sp-det}
 Show (a) $\det\rho(U)=1$ (use the $\varepsilon$ definition of the determinant of an endomorphism); (b) $\rho(U_1U_2)=\rho(U_1)\rho(U_2)$; (c) the numbers $\frac12\Tr(U\sigma_iU^\dagger\sigma_j)$ are real. Full statement and hints: \cref{ex:sp-full}.
 \end{exercise}
 \begin{proposition}[The kernel]\label{prop:sp-kernel}
 $\ker\rho=\{\mathbb 1,-\mathbb 1\}\cong\mathbb Z_2$.
-\ts{27}{1}{1:14:39} \ts{27}{1}{1:15:00} \ts{27}{1}{1:15:21} \ts{27}{1}{1:15:48} \ts{27}{1}{1:16:09} \ts{27}{1}{1:16:31}
+\ts{27}{1}{1:14:39}\ts{27}{1}{1:15:00}\ts{27}{1}{1:15:21}\ts{27}{1}{1:15:48}\ts{27}{1}{1:16:09}\ts{27}{1}{1:16:31}
 \end{proposition}
 \begin{proof}
-$U\in\ker\rho$ iff $\rho(U)=\mathrm{id}_{\R^3}$, i.e.\ iff the components $\frac12\Tr(U\sigma_iU^\dagger\sigma^j)$ are $\delta_i{}^j$. If $U$ is a solution, so is $-U$, because $U$ appears quadratically (once as $U$ and once as $U^\dagger$): this is what the lecture shows, hence there are (at least) two \ts{27}{1}{1:15:48} \ts{27}{1}{1:16:09}.
+$U\in\ker\rho$ iff $\rho(U)=\mathrm{id}_{\R^3}$, i.e.\ iff the components $\frac12\Tr(U\sigma_iU^\dagger\sigma^j)$ are $\delta_i{}^j$. If $U$ is a solution, so is $-U$, because $U$ appears quadratically (once as $U$ and once as $U^\dagger$): this is what the lecture shows, hence there are (at least) two \ts{27}{1}{1:15:48}\ts{27}{1}{1:16:09}.
 \emph{Not said in class:} $\rho(U)=\mathrm{id}$ means $U\mu(x)U^{-1}=\mu(x)$ for all $x$, so $U$ commutes with $\sigma_1,\sigma_2,\sigma_3$, hence with the span of $\mathbb 1,\sigma_1,\sigma_2,\sigma_3$, which is all of $\C^{2\times2}$; so $U$ is a multiple of $\mathbb 1$, $U=\lambda\mathbb 1$ with $\lambda^2=\det U=1$, i.e.\ $U=\pm\mathbb 1$.
 \end{proof}
-So $\mathrm{Spin}(3)=SU(2)$, ``as claimed'': all that was done is the proof of what was claimed in the table, for one special case, and we have the explicit map $\rho$, which will be needed \ts{27}{1}{1:16:31} \ts{27}{1}{1:16:51} \ts{27}{1}{1:17:13}.
+So $\mathrm{Spin}(3)=SU(2)$, ``as claimed'': all that was done is the proof of what was claimed in the table, for one special case, and we have the explicit map $\rho$, which will be needed \ts{27}{1}{1:16:31}\ts{27}{1}{1:16:51}\ts{27}{1}{1:17:13}.
 \begin{coursenote}[What is not shown]
 Not said in class: the surjectivity of $\rho$ onto $SO(3)$ (the image is connected, a subgroup of dimension $3$ of $SO(3)$, hence all of it), and the analogue for $SL(2,\C)\to SO^+(1,3)$, which is also in the table but only asserted in the lecture. The same construction goes through with $\mu(x)=x^0\mathbb 1+x^i\sigma_i$ on the hermitian $2\times2$ matrices, where $\det\mu(x)$ is the Minkowski form [not said in class].
 \end{coursenote}
@@ -283,12 +283,12 @@ Not said in class: the surjectivity of $\rho$ onto $SO(3)$ (the image is connect
 % ==================================================================
 \section{The spin frame bundle and the spin structure}\label{sec:sp-bundle}
 
-\textbf{Reminder} \ts{27}{1}{1:17:13} \ts{27}{1}{1:17:36}: the $\R^3$ is to be understood, in everything done so far, as the tangent space at a point of a three-dimensional manifold. Now we want to put this over an entire manifold, and we make the definition \ts{27}{1}{1:17:36} \ts{27}{1}{1:17:58}.
+\textbf{Reminder} \ts{27}{1}{1:17:13}\ts{27}{1}{1:17:36}: the $\R^3$ is to be understood, in everything done so far, as the tangent space at a point of a three-dimensional manifold. Now we want to put this over an entire manifold, and we make the definition \ts{27}{1}{1:17:36}\ts{27}{1}{1:17:58}.
 
 First the structure needed for orthogonal frames \ts{27}{1}{1:19:44}.
 \begin{definition}[New concepts: Riemannian and Lorentzian metric, orthonormal frame bundle]\label{def:sp-metric}
 A \emph{Riemannian metric} $g$ on a smooth manifold $M$ is a section of $T^0_2M$ which is symmetric, $g(X,Y)=g(Y,X)$ for vector fields $X,Y$, and positive definite: $g(X,X)\ge0$, with equality iff $X=0$. A \emph{Lorentzian metric} weakens positivity to non-degeneracy ($g(X,Y)=0$ for all $X$ implies $Y=0$) with signature $(1,n-1)$; pseudo-Riemannian metrics allow any signature. The \emph{orthonormal frame bundle} $OM\subset LM$ consists of the frames $(e_1,\dots,e_n)$ at a point which are orthonormal, $g(e_i,e_j)=\delta_{ij}$ (Riemannian case; $\eta_{ij}$ in the Lorentzian one, restricted to the right orientation if one uses $SO^+$): the frames of the frame bundle $LM$ (\cref{def:pb-frame}) satisfying this condition.
-\ts{27}{1}{1:19:23} \ts{27}{1}{1:19:44} \ts{27}{1}{1:20:05} \ts{27}{1}{1:20:26} \ts{27}{1}{1:20:46} \ts{27}{1}{1:21:07} \ts{27}{1}{1:21:28} \ts{27}{1}{1:21:49} \ts{27}{1}{1:30:06} \ts{27}{1}{1:30:27}
+\ts{27}{1}{1:19:23}\ts{27}{1}{1:19:44}\ts{27}{1}{1:20:05}\ts{27}{1}{1:20:26}\ts{27}{1}{1:20:46}\ts{27}{1}{1:21:07}\ts{27}{1}{1:21:28}\ts{27}{1}{1:21:49}\ts{27}{1}{1:30:06}\ts{27}{1}{1:30:27}
 \end{definition}
 (Orthogonality needs a metric: it cannot be done on a bare smooth manifold \ts{27}{1}{1:21:49}.) The bundle $OM$ is a principal $SO(n)$-bundle: the group $SO(n)$ acts on a frame and does not upset the condition, since it is the group designed to keep it invariant \ts{27}{1}{1:23:55}. By \cref{ex:ab-metric}, $OM$ is the restriction of $LM$ to $SO(n)$, which exists (as a section of $LM/SO(n)$) always: this is a Riemannian metric (the Lorentzian case may not exist).
 \begin{definition}[New concepts: spin frame bundle, spin structure]\label{def:sp-spinframe}
@@ -301,54 +301,54 @@ Let $(M,g)$ be an $n$-dimensional Riemannian manifold. A \emph{spin frame bundle
   \]
 \end{enumerate}
 with $\rho\colon\mathrm{Spin}(n)\to SO(n)$ the double cover map of \cref{def:sp-spin}. The pair $(P,\phi)$ is called a \emph{spin structure} for $(M,g)$.
-\ts{27}{1}{1:17:58} \ts{27}{1}{1:18:20} \ts{27}{1}{1:18:40} \ts{27}{1}{1:19:01} \ts{27}{1}{1:19:23} \ts{27}{1}{1:22:12} \ts{27}{1}{1:22:32} \ts{27}{1}{1:25:43} \ts{27}{1}{1:26:04}
+\ts{27}{1}{1:17:58}\ts{27}{1}{1:18:20}\ts{27}{1}{1:18:40}\ts{27}{1}{1:19:01}\ts{27}{1}{1:19:23}\ts{27}{1}{1:22:12}\ts{27}{1}{1:22:32}\ts{27}{1}{1:25:43}\ts{27}{1}{1:26:04}
 \end{definition}
-The equivariance, in words \ts{27}{1}{1:22:32} \ts{27}{1}{1:22:53} \ts{27}{1}{1:23:15} \ts{27}{1}{1:23:35}: both $P$ and $OM$ are principal bundles with a right action; $\mathrm{Spin}(n)$ acts on $P$ only, and $SO(n)$ on $OM$. To compare, first map $p$ to $OM$ with $\phi$ and act with an element of $SO(n)$, or first act on $P$ with $u\in\mathrm{Spin}(n)$ and then map: these two must agree provided the element of $SO(n)$ is $\rho(u)$, obtained by the double cover map, ``that does the trick'' \ts{27}{1}{1:23:55} \ts{27}{1}{1:24:17} \ts{27}{1}{1:24:38} \ts{27}{1}{1:25:01}. This is exactly the map constructed above for the special case $SU(2)\to SO(3)$.
+The equivariance, in words \ts{27}{1}{1:22:32}\ts{27}{1}{1:22:53}\ts{27}{1}{1:23:15}\ts{27}{1}{1:23:35}: both $P$ and $OM$ are principal bundles with a right action; $\mathrm{Spin}(n)$ acts on $P$ only, and $SO(n)$ on $OM$. To compare, first map $p$ to $OM$ with $\phi$ and act with an element of $SO(n)$, or first act on $P$ with $u\in\mathrm{Spin}(n)$ and then map: these two must agree provided the element of $SO(n)$ is $\rho(u)$, obtained by the double cover map, ``that does the trick'' \ts{27}{1}{1:23:55}\ts{27}{1}{1:24:17}\ts{27}{1}{1:24:38}\ts{27}{1}{1:25:01}. This is exactly the map constructed above for the special case $SU(2)\to SO(3)$.
 
-The data to provide are the total space $P$ and the map $\phi$ (``once you are given an $n$-dimensional Riemannian manifold you need to provide this spin total space and this $\phi$''), so that this is satisfied, and that it is a double cover \ts{27}{1}{1:25:01} \ts{27}{1}{1:25:22} \ts{27}{1}{1:25:43}. A natural question: does it exist?
+The data to provide are the total space $P$ and the map $\phi$ (``once you are given an $n$-dimensional Riemannian manifold you need to provide this spin total space and this $\phi$''), so that this is satisfied, and that it is a double cover \ts{27}{1}{1:25:01}\ts{27}{1}{1:25:22}\ts{27}{1}{1:25:43}. A natural question: does it exist?
 \begin{coursenote}[Principal $SU(2)$ ``let's not be silly'']
-In class the definition is begun as ``a principal $SU(2)$ bundle over a three-dimensional manifold'' and then stated for general $n$ with $\mathrm{Spin}(n)$ \ts{27}{1}{1:18:20} \ts{27}{1}{1:18:40}. The text just before ``and then you construct it over the Riemannian manifold or rather over the principal bundle associated to which this Riemannian manifold is'' \ts{27}{1}{1:25:43} is garbled in the captions; the content is the one above [?].
+In class the definition is begun as ``a principal $SU(2)$ bundle over a three-dimensional manifold'' and then stated for general $n$ with $\mathrm{Spin}(n)$ \ts{27}{1}{1:18:20}\ts{27}{1}{1:18:40}. The text just before ``and then you construct it over the Riemannian manifold or rather over the principal bundle associated to which this Riemannian manifold is'' \ts{27}{1}{1:25:43} is garbled in the captions; the content is the one above [?].
 \end{coursenote}
 
 \subsection{Existence}\label{sec:sp-existence}
 \begin{theorem}[Existence of spin structures, as stated in class]\label{thm:sp-existence}
 A Riemannian manifold admits a spin structure if and only if its second Stiefel--Whitney class $w_2$ vanishes. In particular: if $\dim M\le3$ and $M$ is compact and orientable, a spin structure always exists.
-\ts{27}{1}{1:26:04} \ts{27}{1}{1:26:31} \ts{27}{1}{1:26:51} \ts{27}{1}{1:27:13} \ts{27}{1}{1:27:34} \ts{27}{1}{1:27:55} \ts{27}{1}{1:28:18}
+\ts{27}{1}{1:26:04}\ts{27}{1}{1:26:31}\ts{27}{1}{1:26:51}\ts{27}{1}{1:27:13}\ts{27}{1}{1:27:34}\ts{27}{1}{1:27:55}\ts{27}{1}{1:28:18}
 \end{theorem}
-The Stiefel--Whitney class is a topological invariant that is not treated here (``you can look up how to calculate it'') \ts{27}{1}{1:26:31} \ts{27}{1}{1:26:51}. \emph{Orientable}: compactness is a topological notion, orientability can be defined in terms of the chart transition maps: if the atlas can be restricted so that all transition maps have positive Jacobian determinant everywhere and still cover everything, the manifold is orientable; ``this goes back right to the beginning where we impose structure'' \ts{27}{1}{1:28:18} \ts{27}{1}{1:28:39}.
+The Stiefel--Whitney class is a topological invariant that is not treated here (``you can look up how to calculate it'') \ts{27}{1}{1:26:31}\ts{27}{1}{1:26:51}. \emph{Orientable}: compactness is a topological notion, orientability can be defined in terms of the chart transition maps: if the atlas can be restricted so that all transition maps have positive Jacobian determinant everywhere and still cover everything, the manifold is orientable; ``this goes back right to the beginning where we impose structure'' \ts{27}{1}{1:28:18}\ts{27}{1}{1:28:39}.
 \begin{example}[Where a spin structure exists]\label{ex:sp-examples}
-(1) Quantum mechanics on a sphere $S^2$: one can establish a spin structure because it is compact, orientable and of dimension $\le3$ \ts{27}{1}{1:29:02}. (2) Physical space $\R^3$: compactness is a problem (one would need to restrict physical space), but this is only a sufficient condition, not an ``if and only if'' for these three properties; with the flat Euclidean metric a spin structure on $\R^3$ should also exist \ts{27}{1}{1:29:02} \ts{27}{1}{1:29:23} \ts{27}{1}{1:29:44}. So there is an existence theorem, and there may be obstructions: not for every Riemannian manifold a spin structure exists \ts{27}{1}{1:29:44}.
+(1) Quantum mechanics on a sphere $S^2$: one can establish a spin structure because it is compact, orientable and of dimension $\le3$ \ts{27}{1}{1:29:02}. (2) Physical space $\R^3$: compactness is a problem (one would need to restrict physical space), but this is only a sufficient condition, not an ``if and only if'' for these three properties; with the flat Euclidean metric a spin structure on $\R^3$ should also exist \ts{27}{1}{1:29:02}\ts{27}{1}{1:29:23}\ts{27}{1}{1:29:44}. So there is an existence theorem, and there may be obstructions: not for every Riemannian manifold a spin structure exists \ts{27}{1}{1:29:44}.
 \end{example}
 \begin{coursenote}[Compactness is not needed]
 Not said in class [check later]: the sufficient condition is stronger than stated: every orientable manifold of dimension $\le3$ has $w_2=0$, compact or not (for $\R^3$ also directly: it is contractible, so every principal bundle over it is trivial). The lecture's wording through ``compact'' is a safe, not a sharp, condition. For the sphere $S^2$ (compact, orientable) the existence is also related to the fact that $LS^2$ is not trivial (\cref{ex:pb-S2}), but it has a spin structure all the same: nontriviality and existence of a spin structure are different things.
 \end{coursenote}
-\textbf{Generalisation} \ts{27}{1}{1:29:44} \ts{27}{1}{1:30:06}: the same construction works with $\mathrm{Spin}(1,n-1)$ on \emph{Lorentzian} manifolds, where the positivity of the metric is weakened to non-degeneracy with signature $(1,n-1)$, as in general relativity \ts{27}{1}{1:30:06} \ts{27}{1}{1:30:27}. Here one takes the orthonormal frame bundle for the Lorentzian metric, a principal $SO^+(1,3)$-bundle (for $n=4$), and $P$ a principal $SL(2,\C)$-bundle. As said in \cref{ex:ab-metric}, not every manifold carries a Lorentzian metric, and not every Lorentzian manifold carries spinors.
+\textbf{Generalisation} \ts{27}{1}{1:29:44}\ts{27}{1}{1:30:06}: the same construction works with $\mathrm{Spin}(1,n-1)$ on \emph{Lorentzian} manifolds, where the positivity of the metric is weakened to non-degeneracy with signature $(1,n-1)$, as in general relativity \ts{27}{1}{1:30:06}\ts{27}{1}{1:30:27}. Here one takes the orthonormal frame bundle for the Lorentzian metric, a principal $SO^+(1,3)$-bundle (for $n=4$), and $P$ a principal $SL(2,\C)$-bundle. As said in \cref{ex:ab-metric}, not every manifold carries a Lorentzian metric, and not every Lorentzian manifold carries spinors.
 
 % ==================================================================
 \section{Spinor fields}\label{sec:sp-spinors}
 
-Why a spin structure at all \ts{27}{1}{1:30:27} \ts{27}{1}{1:30:51}? To define spinors.
+Why a spin structure at all \ts{27}{1}{1:30:27}\ts{27}{1}{1:30:51}? To define spinors.
 \begin{definition}[New concepts: spin bundle, spinor field]\label{def:sp-spinor}
 Let $(P,\phi)$ be a spin structure. A \emph{spin bundle} is a vector bundle with typical fibre a vector space $F$ which is \emph{associated to the spin frame bundle $P$} by a linear left action of $\mathrm{Spin}(n)$ on $F$, i.e.\ by a \emph{representation} of $\mathrm{Spin}(n)$ on $F$ (associated bundle $P_F$, \cref{def:ab-assoc}). A \emph{spinor field} is a section of a spin bundle.
-\ts{27}{1}{1:30:51} \ts{27}{1}{1:31:14} \ts{27}{1}{1:31:37} \ts{27}{1}{1:32:00} \ts{27}{1}{1:32:23} \ts{27}{1}{1:32:44} \ts{27}{1}{1:33:04} \ts{27}{1}{1:33:26}
+\ts{27}{1}{1:30:51}\ts{27}{1}{1:31:14}\ts{27}{1}{1:31:37}\ts{27}{1}{1:32:00}\ts{27}{1}{1:32:23}\ts{27}{1}{1:32:44}\ts{27}{1}{1:33:04}\ts{27}{1}{1:33:26}
 \end{definition}
-So: a spinor field is \emph{not} a section of the spin \emph{frame} bundle (a principal bundle, which is only needed to say what the spin bundle is), but of the associated spin bundle; the fibres are the representation spaces in which the spinor field takes its values \ts{27}{1}{1:33:26} \ts{27}{1}{1:33:47}. The data one chooses is a representation of $\mathrm{Spin}(n)$, e.g.\ the defining one on $\C^2$ for $SU(2)$.
+So: a spinor field is \emph{not} a section of the spin \emph{frame} bundle (a principal bundle, which is only needed to say what the spin bundle is), but of the associated spin bundle; the fibres are the representation spaces in which the spinor field takes its values \ts{27}{1}{1:33:26}\ts{27}{1}{1:33:47}. The data one chooses is a representation of $\mathrm{Spin}(n)$, e.g.\ the defining one on $\C^2$ for $SU(2)$.
 \begin{aside}[The $2\pi$ rotation]
-Because of the construction, what one does in the spin frame has a bearing on the orthogonal frame, and this is what is done in physics all the time: one rotates the macroscopic, classical (``non-spin'') apparatus by $2\pi$; this only brings one in the spin frame from the identity to \emph{minus} the identity (``half the full angle''), and one has to rotate the apparatus once more for the spin to come back to where it was: this is $\rho$ being two-to-one with the kernel $\{\pm\mathbb 1\}$ \ts{27}{1}{1:33:47} \ts{27}{1}{1:34:07} \ts{27}{1}{1:34:27}.
+Because of the construction, what one does in the spin frame has a bearing on the orthogonal frame, and this is what is done in physics all the time: one rotates the macroscopic, classical (``non-spin'') apparatus by $2\pi$; this only brings one in the spin frame from the identity to \emph{minus} the identity (``half the full angle''), and one has to rotate the apparatus once more for the spin to come back to where it was: this is $\rho$ being two-to-one with the kernel $\{\pm\mathbb 1\}$ \ts{27}{1}{1:33:47}\ts{27}{1}{1:34:07}\ts{27}{1}{1:34:27}.
 \end{aside}
-\textbf{Why the orthogonal frame bundle, i.e.\ why a metric} \ts{27}{1}{1:34:27} \ts{27}{1}{1:34:48}. We showed that $OM$ is the bundle kept invariant by the action of $SO(n)$. What if we did not take it, so no metric: then we have the frame bundle, a principal $GL(n,\R)$-bundle, and the question is whether there are double covering maps, spin groups, corresponding to $GL$ like there are to $SO$. The answer is \emph{no}, hence the understanding of spin requires an underlying metric (or Lorentzian) geometry \ts{27}{1}{1:34:48} \ts{27}{1}{1:35:08} \ts{27}{1}{1:35:30}. Tensors require only a smooth manifold (that is how they were constructed); going from tensors to spin one already needs a metric geometry, and in the Lorentzian case $SL(2,\C)$ for $\mathrm{Spin}(1,3)$ \ts{27}{1}{1:35:30} \ts{27}{1}{1:35:50}.
+\textbf{Why the orthogonal frame bundle, i.e.\ why a metric} \ts{27}{1}{1:34:27}\ts{27}{1}{1:34:48}. We showed that $OM$ is the bundle kept invariant by the action of $SO(n)$. What if we did not take it, so no metric: then we have the frame bundle, a principal $GL(n,\R)$-bundle, and the question is whether there are double covering maps, spin groups, corresponding to $GL$ like there are to $SO$. The answer is \emph{no}, hence the understanding of spin requires an underlying metric (or Lorentzian) geometry \ts{27}{1}{1:34:48}\ts{27}{1}{1:35:08}\ts{27}{1}{1:35:30}. Tensors require only a smooth manifold (that is how they were constructed); going from tensors to spin one already needs a metric geometry, and in the Lorentzian case $SL(2,\C)$ for $\mathrm{Spin}(1,3)$ \ts{27}{1}{1:35:30}\ts{27}{1}{1:35:50}.
 \begin{coursenote}[Spinors are more elementary, but not for free]
-In particle physics and field theory books it is said that tensors are fine but spinors more elementary. True on a Riemannian manifold, since spinors can be used to construct tensors (``this is the double cover, so if you understand this you understand this''); but one only understands $OM$, not the full frame bundle; tensors are there even if no metric is given. Spin as we have it depends on having a metric geometry; theories without one need a review \ts{27}{1}{1:35:50} \ts{27}{1}{1:36:10} \ts{27}{1}{1:36:32}. Not said in class: the reason there is no spin group for $GL(n,\R)$ is that the double cover of $GL^+(n,\R)$ is not a matrix group (it has no faithful finite dimensional representation for $n\ge2$) [check later].
+In particle physics and field theory books it is said that tensors are fine but spinors more elementary. True on a Riemannian manifold, since spinors can be used to construct tensors (``this is the double cover, so if you understand this you understand this''); but one only understands $OM$, not the full frame bundle; tensors are there even if no metric is given. Spin as we have it depends on having a metric geometry; theories without one need a review \ts{27}{1}{1:35:50}\ts{27}{1}{1:36:10}\ts{27}{1}{1:36:32}. Not said in class: the reason there is no spin group for $GL(n,\R)$ is that the double cover of $GL^+(n,\R)$ is not a matrix group (it has no faithful finite dimensional representation for $n\ge2$) [check later].
 \end{coursenote}
 
 % ==================================================================
 \section{The spin covariant derivative}\label{sec:sp-covariant}
 
-The construction is very abstract but in the literature one finds, for general relativity, the \emph{spin covariant derivative}, written out in formulae and sometimes mysteriously defined \ts{27}{1}{1:36:32} \ts{27}{1}{1:36:52} \ts{27}{1}{1:37:13}. The understanding is clear. A section of the associated bundle can be made into a $\mathrm{Spin}(n)$-equivariant, $F$-valued function on the spin frame bundle $P$ (\cref{thm:ab-sections}); this was done last time. Then one chooses a connection on the principal $\mathrm{Spin}(n)$-bundle and pushes everything down by a local section of $P$, getting the local version in terms of Yang--Mills fields \ts{27}{1}{1:37:13} \ts{27}{1}{1:37:33} \ts{27}{1}{1:37:53}.
+The construction is very abstract but in the literature one finds, for general relativity, the \emph{spin covariant derivative}, written out in formulae and sometimes mysteriously defined \ts{27}{1}{1:36:32}\ts{27}{1}{1:36:52}\ts{27}{1}{1:37:13}. The understanding is clear. A section of the associated bundle can be made into a $\mathrm{Spin}(n)$-equivariant, $F$-valued function on the spin frame bundle $P$ (\cref{thm:ab-sections}); this was done last time. Then one chooses a connection on the principal $\mathrm{Spin}(n)$-bundle and pushes everything down by a local section of $P$, getting the local version in terms of Yang--Mills fields \ts{27}{1}{1:37:13}\ts{27}{1}{1:37:33}\ts{27}{1}{1:37:53}.
 \begin{recall}[The covariant derivative of a section of an associated bundle]
 For $P\to M$ principal and $P_F$ associated: sections correspond to equivariant functions $\Psi$ on $P$, the covariant exterior derivative is $D\Psi=\mathrm d\Psi+\omega\lact\Psi$ and the covariant derivative in a local section $\sigma$ is $\nabla_T s=\mathrm ds(T)+(\sigma^*\omega)(T)\lact s$ (\cref{thm:cd-key,thm:cd-DPhi,def:cd-cov}); for $LM$ and $\C$-line bundles this was used in \cref{ch:l26}.
 \end{recall}
-So there is no mystery: the \emph{spin covariant derivative} is the covariant derivative given by a connection on the principal $\mathrm{Spin}(n)$-bundle, exactly as before; by \emph{spin connection} people usually mean the Yang--Mills field of the connection chosen on the spin bundle, the connection pulled back along the section; in the $\mathrm{GR}$ books the formula is exactly this construction \ts{27}{1}{1:37:53} \ts{27}{1}{1:38:14} \ts{27}{1}{1:38:35}. The part about the spin frame only serves to define how $P$ is constructed; then one does the construction of last time \ts{27}{1}{1:37:53}. ``Unfortunately time is up'', so it is not written down in more detail; whoever meets this later can refer to here and really understand what is going on in the standard fashion \ts{27}{1}{1:38:35} \ts{27}{1}{1:38:55}.
+So there is no mystery: the \emph{spin covariant derivative} is the covariant derivative given by a connection on the principal $\mathrm{Spin}(n)$-bundle, exactly as before; by \emph{spin connection} people usually mean the Yang--Mills field of the connection chosen on the spin bundle, the connection pulled back along the section; in the $\mathrm{GR}$ books the formula is exactly this construction \ts{27}{1}{1:37:53}\ts{27}{1}{1:38:14}\ts{27}{1}{1:38:35}. The part about the spin frame only serves to define how $P$ is constructed; then one does the construction of last time \ts{27}{1}{1:37:53}. ``Unfortunately time is up'', so it is not written down in more detail; whoever meets this later can refer to here and really understand what is going on in the standard fashion \ts{27}{1}{1:38:35}\ts{27}{1}{1:38:55}.
 \begin{coursenote}[Not said in class]
 Given a connection on $OM$ (e.g.\ the Levi-Civita connection of $g$), a connection on $P$ is induced: $\phi$ is a double cover, so $\mathrm d\rho\colon\mathfrak{spin}(n)\to\mathfrak{so}(n)$ is an isomorphism of Lie algebras, and one pulls back the $\mathfrak{so}(n)$-valued connection 1-form. [check later]
 \end{coursenote}
