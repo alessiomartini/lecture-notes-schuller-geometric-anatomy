@@ -43,7 +43,7 @@ doughnut, the torus $T^2$, the surface of the sphere $S^2$, both looking locally
 A paracompact Hausdorff topological space $(M,\mathcal O)$ (so paracompactness and the Hausdorff property are raised to conditions here: \cref{def:iv-paracompact,def:iv-T2}) is called a \textbf{$D$-dimensional
 topological manifold} if for every point $p\in M$ there exist an open neighbourhood $U\in\mathcal O$ with $p\in U$ and a homeomorphism
 \[
-  x\colon U\to x(U)\subseteq\R^D,
+  x\colon U\to x(U)\subseteq\R^D,\qquad x(U)\ \text{open in }\R^D,
 \]
 with the \emph{same} $D$ for every point \ts{6}{1}{3:21}\ts{6}{1}{3:44}\ts{6}{1}{4:13}\ts{6}{1}{4:37}\ts{6}{1}{4:58}\ts{6}{1}{5:21}\ts{6}{1}{5:43}.
 Here $\R^D$ carries the standard topology and $x(U)$ the induced topology; since $U$ is already open in $M$, the induced topology on $U$ is what is needed \ts{6}{1}{5:43}\ts{6}{1}{6:04}.
@@ -143,7 +143,7 @@ Let $M$ and $F$ be topological manifolds, $E:=M\times F$ (a topological manifold
 \begin{example}[The Möbius strip as a bundle over the circle]\label{ex:mf-moebius}
 Let $E$ be the Möbius strip and $M=S^1$ \ts{6}{1}{27:35}\ts{6}{1}{27:56}. Draw the strip as the rectangle before gluing, twisted. In the middle there is a circle: once the two ends are identified with the twist, the dotted middle line closes up to a circle, and one agrees to map every point of the strip
 to the point of the middle line it lies over; that defines the projection $\pi$, which is continuous \ts{6}{1}{27:56}\ts{6}{1}{28:16}\ts{6}{1}{28:37}\ts{6}{1}{28:57}. The Möbius strip is not the product of $S^1$ with an interval; nevertheless the
-pre-image of every point $p\in S^1$ is the interval $[-1,1]$, say: the same interval at every point \ts{6}{1}{28:57}\ts{6}{1}{29:17}\ts{6}{1}{29:39}. It is not a product: it would be, if one did not twist; as one twists the fibres are glued as they meet.
+pre-image of every point $p\in S^1$ is the interval $[-1,1]$, say [$(-1,1)$, if the total space is to be a manifold without boundary]: the same interval at every point \ts{6}{1}{28:57}\ts{6}{1}{29:17}\ts{6}{1}{29:39}. It is not a product: it would be, if one did not twist; as one twists the fibres are glued as they meet.
 So the Möbius strip is a bundle, but not a product manifold \ts{6}{1}{29:39}\ts{6}{1}{30:00}.
 \end{example}
 \begin{intuition}[A weaker notion than ``something attached to the base'']\label{int:mf-weaker}
@@ -226,7 +226,7 @@ Let $(E,\pi,M)$ be a bundle and $N\subseteq M$ a submanifold. The \textbf{restri
 
 It is also very important to see in which cases two bundles are to be considered the same \ts{6}{1}{49:21}\ts{6}{1}{49:41}.
 \begin{definition}[New concepts: bundle morphism]\label{def:mf-morphism}
-Let $(E,\pi,M)$ and $(E',\pi',M')$ be bundles (no prior relation between them), $u\colon E\to E'$ and $f\colon M\to M'$ maps. The pair $(u,f)$ is called a \textbf{bundle morphism} if the diagram
+Let $(E,\pi,M)$ and $(E',\pi',M')$ be bundles (no prior relation between them), $u\colon E\to E'$ and $f\colon M\to M'$ continuous maps. The pair $(u,f)$ is called a \textbf{bundle morphism} if the diagram
 \[
 \begin{tikzpicture}[>=Stealth,node distance=2.4cm]
   \node (E) {$E$}; \node[right=of E] (E2) {$E'$};
@@ -283,11 +283,11 @@ Trivial implies locally trivial, but not the other way around \ts{6}{1}{1:03:11}
 \begin{example}[Cylinder and Möbius strip]\label{ex:mf-cyl-moeb}
 The cylinder is trivial as a bundle, hence also locally trivial. The Möbius strip is \emph{not} trivial as a bundle, but it is locally trivial \ts{6}{1}{1:03:11}\ts{6}{1}{1:03:32}\ts{6}{1}{1:03:52}.
 \end{example}
-A locally trivial bundle is not yet a fibre bundle, since the fibre could change along the base (a typical fibre of the locally trivial pieces could differ from one connected piece of the base to another); \ts{6}{1}{1:03:52}\ts{6}{1}{1:04:14} [?: as said, ``it could change the fibre along'']. It everywhere needs only to be locally trivial.
+A locally trivial bundle is not yet a fibre bundle, since the fibre could change along the base (a typical fibre of the locally trivial pieces could differ from one connected piece of the base to another); \ts{6}{1}{1:03:52}\ts{6}{1}{1:04:14} [?: as said, ``it could change the fibre along'']. It everywhere needs only to be locally trivial. [This supposes that the product bundle may depend on the point $p$; with one and the same product bundle for all $p$, as \cref{def:mf-local-iso} reads, the fibre is the same everywhere.]
 
 A student asks for an example of a bundle that is \emph{not} locally trivial: it always feels like one could deform it. Such examples are hard to come by; in the course one will always restrict to local triviality. Schuller offers a bundle: over a base manifold attach a complex line at every point up to a certain
 point, and from there on a real line. At a point away from the change, the restricted bundle is locally $M\times\mathbb C$ or $M\times\R$; but around the point of the change no open neighbourhood works, since in one half it is $\times\,\mathbb C$ and in the other $\times\,\R$. The projection can be made
-continuous [?: ``I think one can''] \ts{6}{1}{1:04:14}\ts{6}{1}{1:04:35}\ts{6}{1}{1:04:57}\ts{6}{1}{1:05:17}\ts{6}{1}{1:05:40}\ts{6}{1}{1:06:01}\ts{6}{1}{1:06:22}\ts{6}{1}{1:06:43}.
+continuous [?: ``I think one can''; but the total space changes dimension, so it is not a manifold, and this is a bundle of topological spaces only] \ts{6}{1}{1:04:14}\ts{6}{1}{1:04:35}\ts{6}{1}{1:04:57}\ts{6}{1}{1:05:17}\ts{6}{1}{1:05:40}\ts{6}{1}{1:06:01}\ts{6}{1}{1:06:22}\ts{6}{1}{1:06:43}.
 
 From now on only locally trivial bundles are considered \ts{6}{1}{1:06:43}\ts{6}{1}{1:07:03}. Immediate implication: if one restricts to a part where the bundle is a product, every section can be represented there as a function, a map from base space to fibre; but only locally, because globally it is not a
 product \ts{6}{1}{1:07:03}\ts{6}{1}{1:07:24}\ts{6}{1}{1:07:47}. So in quantum mechanics with a $\mathbb C$ line bundle over physical space that is locally trivial, on some patches it is perfectly fine to speak of the wave function; on other parts one needs another function representing the same global section (if a global section exists at all: to come)
@@ -301,7 +301,7 @@ Several problems on the problem sheet make this clear: for the Möbius strip fin
 
 Before the break, one more very important definition \ts{6}{1}{1:08:33}\ts{6}{1}{1:08:54}.
 \begin{definition}[New concepts: pull-back bundle]\label{def:mf-pullback}
-Let $(E,\pi,M)$ be a bundle and $f\colon M'\to M$ a map from some manifold $M'$ \ts{6}{1}{1:08:54}\ts{6}{1}{1:09:29}\ts{6}{1}{1:09:50}. The \textbf{pull-back bundle} $(E',\pi',M')$ has base space $M'$, total space
+Let $(E,\pi,M)$ be a bundle and $f\colon M'\to M$ a continuous map from some manifold $M'$ \ts{6}{1}{1:08:54}\ts{6}{1}{1:09:29}\ts{6}{1}{1:09:50}. The \textbf{pull-back bundle} $(E',\pi',M')$ has base space $M'$, total space
 \[
   E':=\bigl\{(m',e)\in M'\times E\ \bigm|\ f(m')=\pi(e)\bigr\}\subseteq M'\times E
 \]
@@ -346,7 +346,7 @@ The next part (3.4, ``I believe'') is in a completely different spirit from the 
 \ts{6}{1}{1:17:44}\ts{6}{1}{1:18:07}\ts{6}{1}{1:18:27}.
 
 \begin{definition}[New concepts: chart, component functions, coordinates]\label{def:mf-chart}
-Let $(M,\mathcal O)$ be a topological manifold of dimension $D$. A pair $(U,x)$ with $U\in\mathcal O$ and $x\colon U\to x(U)\subseteq\R^D$ a homeomorphism (as in \cref{def:mf-manifold}) is called a \textbf{chart} of the manifold
+Let $(M,\mathcal O)$ be a topological manifold of dimension $D$. A pair $(U,x)$ with $U\in\mathcal O$ and $x\colon U\to x(U)\subseteq\R^D$ a homeomorphism onto an open set (as in \cref{def:mf-manifold}) is called a \textbf{chart} of the manifold
 \ts{6}{1}{1:18:27}\ts{6}{1}{1:18:50}\ts{6}{1}{1:19:10}\ts{6}{1}{1:19:31}\ts{6}{1}{1:19:52}\ts{6}{1}{1:20:14}. The \textbf{component functions} of $x$ are the maps $x^i\colon U\to\R$,
 $x^i(p):=\mathrm{pr}_i\bigl(x(p)\bigr)$, the $i$-th component of the image (the projection of $\R^D$, a Cartesian product of $D$ copies of $\R$, to the $i$-th factor). They are called the \textbf{coordinates of the point $p\in U$ with respect to the chart $(U,x)$}
 \ts{6}{1}{1:20:14}\ts{6}{1}{1:20:34}\ts{6}{1}{1:20:55}\ts{6}{1}{1:21:16}\ts{6}{1}{1:21:36}\ts{6}{1}{1:21:57}.
@@ -427,7 +427,7 @@ Can one conclude from this that $\gamma$ itself is continuous? On a topological 
 \]
 \ts{6}{1}{1:43:36}\ts{6}{1}{1:43:56}\ts{6}{1}{1:44:18}. So if the curve is continuous in its components, then the real curve in the real world, not its chart representation, is continuous \ts{6}{1}{1:44:18}.
 \begin{coursenote}[The two directions]
-``$\Rightarrow$'' (continuity of $x\circ\gamma$ from that of $\gamma$) is the composition of continuous maps; ``$\Leftarrow$'' uses that $x^{-1}$ is continuous, $\gamma=x^{-1}\circ(x\circ\gamma)$ where the curve lies in $U$. To conclude for the whole curve one needs
+``$\Leftarrow$'' (continuity of $x\circ\gamma$ from that of $\gamma$) is the composition of continuous maps; ``$\Rightarrow$'' uses that $x^{-1}$ is continuous, $\gamma=x^{-1}\circ(x\circ\gamma)$ where the curve lies in $U$. To conclude for the whole curve one needs
 every parameter to have an open neighbourhood on which $\gamma$ stays inside the domain of some chart and the coordinate curve is continuous; a single chart need not contain the whole image. Not said in class beyond ``if and only if''
 (see the exercise in \cref{exam:ch06}).
 \end{coursenote}

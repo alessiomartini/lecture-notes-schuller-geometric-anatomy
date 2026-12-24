@@ -170,7 +170,7 @@ Let $\phi\colon M\to N$ be again a smooth map. The \textbf{pull-back} of $\phi$ 
 this time with the star up (\cref{def:tb-push}) \ts{10}{1}{50:47}\ts{10}{1}{51:11}\ts{10}{1}{51:32}\ts{10}{1}{51:53}\ts{10}{1}{52:13}\ts{10}{1}{52:35}.
 \end{definition}
 It looks like the push-forward, only the cotangent spaces instead of the tangent spaces; the big issue is that the arrow goes in the \emph{opposite direction}, hence the name \emph{pull-back}: if $\phi$ is a diffeomorphism, one can go back and forth and write the pull-back of the inverse, which goes in the same direction; but this is not always the case: $\phi$
-need not be surjective, for instance if $M$ has higher dimension than $N$ it cannot be injective and has no inverse. (In class the arrow was written ``for dramatic effect'' in the unusual direction; the point is as stated.) The map was a homework problem but ``it's too important not to do it right now'', and it was constructed together with the students
+need not be surjective or injective: if $N$ has higher dimension than $M$ it cannot be surjective, if $M$ has higher dimension than $N$ it cannot be injective, and it has no inverse. (In class the arrow was written ``for dramatic effect'' in the unusual direction; the point is as stated.) The map was a homework problem but ``it's too important not to do it right now'', and it was constructed together with the students
 \ts{10}{1}{52:55}\ts{10}{1}{53:16}\ts{10}{1}{53:37}\ts{10}{1}{53:57}.
 \emph{Construction, with the students.} Take $\omega\in T^*_{\phi(p)}N$, a co-vector on the target; $\phi^*_p(\omega)$ should be an element of $T^*_pM$, i.e.\ it is defined by its action on an arbitrary $X\in T_pM$ giving a real number, \emph{linearly} in $X$. The data are only $\phi$, $X$ and $\omega$. A student suggests: use the push-forward, which takes
 $X\in T_pM$ to $\phi_{*,p}(X)\in T_{\phi(p)}N$. Then it remains to let $\omega$ act on it (``you said we let this act on $\omega$; no, the other way round: $\omega$ is an element of $T^*_{\phi(p)}N$ so it can act on this vector, it produces a real number''). It is linear because the push-forward is linear and $\omega$ is linear: sums and factors
@@ -198,7 +198,7 @@ The technical checks are left as homework; intuitively:
   \item \emph{(a)} $\phi\colon S^1\to\R^2$ takes the circle to a distorted circle in the plane. It is smooth (no corners are produced) and its push-forward is injective: the tangent space of the circle is one dimensional and its vectors, pointing in this or that direction, are mapped to vectors that do not coincide.
         (One could also immerse the circle into $\R^3$, as a loop in space, as long as there are no corners.)
   \item \emph{(b)} $\tilde\phi\colon S^1\to\R^2$ takes the circle to a figure-eight, a Lissajous-like curve (a sine in one direction and a sine with double frequency in the other). It is smooth, and \emph{not injective} as a map of sets: two points of the circle are mapped to the crossing point of the figure, one on each branch. But injectivity of
-        the map was not required: the derivative $\tilde\phi_{*,p}$ is injective at every point, since the vectors at the two preimages of the crossing are mapped to different vectors, and no vector is mapped to the same as another. So $\tilde\phi$ is an immersion; ``an immersion is not such a strong condition''
+        the map was not required: the derivative $\tilde\phi_{*,p}$ is injective at every point, since at each point, also at the two preimages of the crossing, no two different vectors are mapped to the same one. So $\tilde\phi$ is an immersion; ``an immersion is not such a strong condition''
 \end{itemize}
 \ts{10}{1}{1:04:22}\ts{10}{1}{1:05:25}\ts{10}{1}{1:06:08}\ts{10}{1}{1:07:09}\ts{10}{1}{1:07:51}\ts{10}{1}{1:08:54}.
 \end{example}
@@ -218,7 +218,7 @@ manifold. Sometimes one insists on this being a manifold \ts{10}{1}{1:10:22}\ts{
 
 So what is the answer to the original question: under which circumstances can a given manifold sit in $\R^N$ for a suitable $N$? \ts{10}{1}{1:11:47}\ts{10}{1}{1:12:08}
 \begin{theorem}[Whitney embedding and immersion theorem]\label{thm:tb-whitney}
-Any smooth manifold $M$ can be embedded in $\R^{2\dim M}$ and immersed in $\R^{2\dim M-1}$ \ts{10}{1}{1:12:08}\ts{10}{1}{1:12:39}\ts{10}{1}{1:12:59}\ts{10}{1}{1:13:22}\ts{10}{1}{1:13:43}\ts{10}{1}{1:15:25}.
+Any smooth manifold $M$ can be embedded in $\R^{2\dim M}$ and [for $\dim M\ge2$] immersed in $\R^{2\dim M-1}$ [$M$ with a countable basis of the topology] \ts{10}{1}{1:12:08}\ts{10}{1}{1:12:39}\ts{10}{1}{1:12:59}\ts{10}{1}{1:13:22}\ts{10}{1}{1:13:43}\ts{10}{1}{1:15:25}.
 \end{theorem}
 (In class the order was confused: first ``it can be embedded in $\R^{2\dim M}$'', then the immersion ``in $2\dim M-1$'' after the Klein bottle example, once the stronger notion was recalled; the statement above is the one the lecture arrives at, and is the correct one.) The good news: there is no smooth manifold that cannot sit in some $\R^N$. The embedding space must
 have in the worst case up to twice the dimension of the manifold; some manifolds can be embedded in $\R^{2\dim M-3}$ or the like, it depends on the manifold, but the worst case, ``I think provided by projective spaces'' [?], needs the double dimension \ts{10}{1}{1:13:43}\ts{10}{1}{1:14:03}.
@@ -229,17 +229,17 @@ So Whitney guarantees an embedding in $\R^4$, and the Klein bottle is an example
 \ts{10}{1}{1:14:03}\ts{10}{1}{1:15:05}\ts{10}{1}{1:16:07}\ts{10}{1}{1:17:11}\ts{10}{1}{1:18:14}\ts{10}{1}{1:19:17}.
 \end{example}
 \begin{coursenote}[Slips in the statement]
-At \ts{10}{1}{1:15:25} the lecture first gives ``embedded in $2\dim M-1$'' for the Klein bottle and then corrects to the immersion; and at \ts{10}{1}{1:22:48}--\ts{10}{1}{1:23:08} ``the strong Whitney theorem says a three-dimensional manifold can be embedded in $\R^5$'' where $2\cdot3-1=5$ is the immersion bound and the embedding bound is $\R^6$. The two-sphere is also in the lecture
+At \ts{10}{1}{1:15:25} the lecture first gives ``embedded in $2\dim M-1$'' for the Klein bottle and then corrects to the immersion; and at \ts{10}{1}{1:22:48}--\ts{10}{1}{1:23:08} ``the strong Whitney theorem says a three-dimensional manifold can be embedded in $\R^5$'' where $2\cdot3-1=5$ is the immersion bound and the embedding bound of Whitney is $\R^6$ (for closed three-manifolds $\R^5$ is nevertheless true, a later theorem of C.~T.~C.~Wall, 1965). The two-sphere is also in the lecture
 described as immersed where embedded is meant. Not said in class.
 \end{coursenote}
 \begin{secondary}[Weaker, stronger and sharper versions]
 The statement above is the \emph{strong} Whitney theorem, which takes some effort to prove; one can prove weaker versions more quickly, for example that any manifold can be embedded in \emph{some} $\R^N$ (``also that is not obvious from the beginning'') \ts{10}{1}{1:19:17}\ts{10}{1}{1:19:37}\ts{10}{1}{1:19:58}.
-There are even stronger versions that improve the dimension bound: any smooth manifold $M$ can be \emph{immersed} into $\R^{2\dim M-\alpha(\dim M)}$, where $\alpha(n)$ is the number of ones in the binary expansion of the integer $n\ne0$. Example: $\dim M=3$ is $11$ in binary ($1\cdot2^1+1\cdot2^0$), so $\alpha(3)=2$ and any three-dimensional manifold can be immersed in $\R^{6-2}=\R^4$,
+There are even stronger versions that improve the dimension bound: any [compact] smooth manifold $M$ [of dimension at least two] can be \emph{immersed} into $\R^{2\dim M-\alpha(\dim M)}$, where $\alpha(n)$ is the number of ones in the binary expansion of the integer $n\ne0$. Example: $\dim M=3$ is $11$ in binary ($1\cdot2^1+1\cdot2^0$), so $\alpha(3)=2$ and any three-dimensional manifold can be immersed in $\R^{6-2}=\R^4$,
 whereas the strong Whitney theorem gives $\R^5$. ``I find it quite amusing.'' In a particular case with even better estimates needed one should go to the literature: there are other bounds under particular additional circumstances which may or may not apply
 \ts{10}{1}{1:19:58}\ts{10}{1}{1:20:40}\ts{10}{1}{1:21:22}\ts{10}{1}{1:22:26}\ts{10}{1}{1:23:08}\ts{10}{1}{1:23:53}.
 \end{secondary}
 \begin{history}[Whitney and the immersion bound]
-\emph{Not said in class.} \emph{Checked.} H.~Whitney proved the embedding theorem in $\R^{2n}$ and the immersion theorem in $\R^{2n-1}$ in 1936 (\emph{Differentiable manifolds}, \emph{Ann.\ Math.}\ 37) and the easy embedding in $\R^{2n+1}$ earlier; the refinement to $\R^{2n-\alpha(n)}$ for immersions is the theorem of R.~Cohen (1985), the Whitney--Massey
+\emph{Not said in class.} \emph{Checked.} H.~Whitney proved the easier embedding in $\R^{2n+1}$ and immersion in $\R^{2n}$ in 1936 (\emph{Differentiable manifolds}, \emph{Ann.\ Math.}\ 37) and the sharp versions, $\R^{2n}$ and $\R^{2n-1}$, in 1944 (\emph{Ann.\ Math.}\ 45); the refinement to $\R^{2n-\alpha(n)}$ for immersions is the theorem of R.~Cohen (1985), the Whitney--Massey
 immersion conjecture.\par
 \emph{References.} H.~Whitney, \emph{Ann.\ Math.}\ 37 (1936) 645--680; R.~L.~Cohen, \emph{Ann.\ Math.}\ 122 (1985) 237--328.
 \end{history}
@@ -281,6 +281,8 @@ Indeed $\R$ and $\mathbb C$ are in bijection as sets (both have the cardinality 
 
 \paragraph{From a bundle of sets to a smooth manifold.} How to make this into a bundle of topological manifolds, or of smooth manifolds? The base $M$ is smooth. The simplest would be to take the smooth atlas on $M$ and construct from it a smooth atlas on $TM$: then $TM$ is a manifold. A topology on $TM$: one wants that $\pi$ be continuous; the topology to establish is the
 \textbf{initial topology} with respect to $\pi$ (it was on the last problem sheet; recall \cref{ch:l04}); in the picture, that already gives open sets of the form $\pi^{-1}(U)$ \ts{10}{1}{1:34:59}\ts{10}{1}{1:35:20}\ts{10}{1}{1:35:41}\ts{10}{1}{1:36:22}\ts{10}{1}{1:36:43}\ts{10}{1}{1:39:51}.
+[The initial topology of $\pi$ alone is too coarse: it cannot separate two vectors in the same fibre, so it is not Hausdorff. The right one is generated by the sets $\xi^{-1}(W)$, $W\subseteq\R^{2\dim M}$ open, for all the chart maps $\xi$ constructed below; $\pi$ is continuous for it and the sets $\pi^{-1}(U)$ are open.]
+
 Idea: construct a smooth atlas on $TM$ from a given smooth atlas $\mathcal A_M$ on $M$. The picture: the manifold with the tangent space attached at every point, which looks funny since the tangent space should be tangent, but one does not need to subscribe to the embedded notion, so one can make a nice picture by putting the tangent spaces up; the whole is $TM$
 \ts{10}{1}{1:37:06}\ts{10}{1}{1:37:26}\ts{10}{1}{1:37:47}.
 Take a chart $(U,x)\in\mathcal A_M$. The new chart domain is the \emph{pre-image} $\pi^{-1}(U)$ (written $\pi^{-1}$ as usual, ``but that has always this taste of $\pi$ being invertible, which it is not at all''), an open subset of $TM$ in the initial topology \ts{10}{1}{1:37:47}\ts{10}{1}{1:38:07}\ts{10}{1}{1:38:28}\ts{10}{1}{1:39:10}\ts{10}{1}{1:39:30}\ts{10}{1}{1:40:12}.

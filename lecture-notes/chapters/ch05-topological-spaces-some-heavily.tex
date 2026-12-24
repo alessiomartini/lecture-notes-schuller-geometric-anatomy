@@ -114,7 +114,7 @@ chaotic topology cannot be Hausdorff, which is a counterexample to $T_2$ \ts{5}{
 Prove \cref{thm:iv-limit} (problem sheet) \ts{5}{1}{7:12}. The long version is in \cref{exam:ch05}.
 \end{exercise}
 
-As already said, no complete list of properties exists such that two spaces differing in at least one of them are known to be non-homeomorphic;
+As already said, no complete list of properties exists such that two spaces agreeing in all of them are known to be homeomorphic (differing in one is enough to be non-homeomorphic);
 yet it is convenient to add to the axioms of a general topological space additional special properties, sometimes to prove theorems that cannot
 be proved without them, sometimes to understand the situation better \ts{5}{1}{8:36}\ts{5}{1}{8:57}\ts{5}{1}{9:18}.
 
@@ -171,7 +171,7 @@ difference of two points makes no sense and one needs this more resolved object 
 
 \begin{example}[The French railroad metric]\label{ex:iv-sncf}
 Take Paris and, say, Marseille, Calais and the North Sea coast. By train one goes from one place to another only via Paris, because every train goes via
-Paris; the distance between two places not Paris is the sum of the distances to Paris \ts{5}{1}{21:10}\ts{5}{1}{21:31}\ts{5}{1}{21:52}\ts{5}{1}{22:12}. This satisfies the conditions of
+Paris; the distance between two different places is the sum of the distances to Paris \ts{5}{1}{21:10}\ts{5}{1}{21:31}\ts{5}{1}{21:52}\ts{5}{1}{22:12}. This satisfies the conditions of
 a metric, but it is not induced by a norm: one would not find a norm reproducing it if the world, as far as France is concerned, were a plane
 \ts{5}{1}{22:12}\ts{5}{1}{22:33}\ts{5}{1}{22:53}. So a metric is more general than what can be constructed from a norm, but it still gives open balls and an
 induced topology.
@@ -190,7 +190,7 @@ The statement as made in class (every closed and bounded subset of an arbitrary 
 the metric $d(p,q)=1$ for $p\ne q$ is closed and bounded in itself, but the cover by the one-point sets (open) has no finite subcover. The theorem holds for
 $\R^d$ with its Euclidean metric, which is what is used later. (Not said in class; the lecture calls it ``the theorem of H.\ Borel'', here Heine--Borel.)
 \end{coursenote}
-In many circumstances one has a metric space, so for a closed and bounded subset it is easy to decide that it is compact \ts{5}{1}{24:15}\ts{5}{1}{24:36}.
+In many circumstances one has a metric space, so for a closed and bounded subset it is easy to decide that it is compact [in $\R^d$; in a general metric space closed and bounded is not enough] \ts{5}{1}{24:15}\ts{5}{1}{24:36}.
 
 \begin{example}[Examples of compact and non-compact sets]\label{ex:iv-compact-ex}
 Compact and non-compact subsets of $\R$:
@@ -218,7 +218,7 @@ Compactness is a very strong property and sometimes simply does not hold; but th
 \begin{definition}[New concepts: refinement, locally finite, paracompact]\label{def:iv-paracompact}
 Let $(M,\mathcal O)$ be a topological space. (Covers are always open covers here; ``cover'' without ``open'' also means open cover.)
 \begin{enumerate}
-  \item An \textbf{open refinement} of an open cover $C$ is an open cover $\tilde C$ such that for every $U\in C$ [?: as heard, for every $\tilde U\in\tilde C$ there is a $U\in C$]
+  \item An \textbf{open refinement} of an open cover $C$ is an open cover $\tilde C$ such that for every $\tilde U\in\tilde C$ there is a $U\in C$
         with $\tilde U\subseteq U$ \ts{5}{1}{30:29}\ts{5}{1}{30:50}\ts{5}{1}{31:11}\ts{5}{1}{31:31}.
   \item An open refinement $\tilde C$ is \textbf{locally finite} if for every point $p\in M$ there is an open neighbourhood $U\in\mathcal O$ of $p$ such that
         $U\cap\tilde U\ne\emptyset$ for only finitely many $\tilde U\in\tilde C$ \ts{5}{1}{32:17}\ts{5}{1}{32:37}\ts{5}{1}{32:59}\ts{5}{1}{33:23}.
@@ -228,8 +228,8 @@ Let $(M,\mathcal O)$ be a topological space. (Covers are always open covers here
 \end{definition}
 \begin{coursenote}[Order of the quantifiers in a refinement]
 As written on the board the sentence reads ``for every $U$ in the original cover there is a $\tilde U$ in the refinement with $\tilde U\subseteq U$''; that is the
-wrong way round (it would make any cover with $M$ in it refined by one small set). The usual definition, and the intended one, is: every element of the refinement lies in
-some element of the original cover. Reconstructed, hence the [?].
+wrong way round. The usual definition, and the intended one, is: every element of the refinement lies in
+some element of the original cover. The definition above is written in this form.
 \end{coursenote}
 So: if a locally finite refinement exists, one finds for each point a neighbourhood meeting only finitely many open sets of it \ts{5}{1}{33:23}\ts{5}{1}{33:43}. That
 definition is quite a mouthful, but it needs to be made in this way in order to be useful \ts{5}{1}{33:43}. A subcover is a refinement, but not the other way around
@@ -262,7 +262,7 @@ One positive and one negative case:
         is only sketched: the real line is obtained by taking the interval $[0,1)$ (left closed, right open) and attaching another to it, and another, and another: a
         \emph{countable} product $\mathbb Z\times[0,1)$, a ruler put next to a ruler, which gives back the real line, and it is paracompact. The long line $L$ takes the same
         interval but \emph{uncountably} often, which uses the theory of ordinal numbers (the smallest uncountable ordinal number [?: as heard, ``the smallest such ordinal number that
-        is not finite''; the first uncountable ordinal $\omega_1$ is meant]); with the induced topology one gets a non-paracompact space
+        is not finite''; the first uncountable ordinal $\omega_1$ is meant]); with the topology of the lexicographic order [in class: the induced one] one gets a non-paracompact space
         \ts{5}{1}{38:02}\ts{5}{1}{38:22}\ts{5}{1}{38:43}\ts{5}{1}{39:03}\ts{5}{1}{39:26}\ts{5}{1}{39:48}\ts{5}{1}{40:08}.
 \end{itemize}
 \end{example}
@@ -445,6 +445,7 @@ factors with the topology induced from $\R$, the product with the product topolo
 \[
   h(0,\lambda)=\gamma(\lambda),\qquad h(1,\lambda)=\delta(\lambda)\qquad\text{for all }\lambda\in[0,1]
 \]
+[and, for curves with common end points, $h(\sigma,0)=\gamma(0)$ and $h(\sigma,1)=\gamma(1)$ for all $\sigma\in[0,1]$: not said in class, but the group of loops below needs it]
 \ts{5}{1}{1:27:59}\ts{5}{1}{1:28:20}\ts{5}{1}{1:28:46}\ts{5}{1}{1:29:06}\ts{5}{1}{1:29:29}\ts{5}{1}{1:29:50}\ts{5}{1}{1:30:10}.
 \end{definition}
 The second variable is still the parameter of the individual curves, the first one interpolates between the curves \ts{5}{1}{1:29:29}\ts{5}{1}{1:29:50}. Picture: two curves with the same start and end point,
@@ -452,7 +453,7 @@ $\gamma(0)=\delta(0)$ and $\gamma(1)=\delta(1)$, and lots of curves lying in bet
 Whenever somebody talks of a continuous deformation, it is formally encoded in one continuous map on this product space, an interpolation map \ts{5}{1}{1:31:13}\ts{5}{1}{1:31:33}\ts{5}{1}{1:31:55}.
 \begin{coursenote}[Fixed end points]
 The lecture says ``two curves with the same starting and end point'' but the definition above does not demand that the intermediate curves keep those end points. The standard definition does ($h(\sigma,0)=\gamma(0)$
-and $h(\sigma,1)=\gamma(1)$ for all $\sigma$); it is the one needed for loops. Not said in class: I follow the lecture's wording and note it.
+and $h(\sigma,1)=\gamma(1)$ for all $\sigma$); it is the one needed for loops. Not said in class; added in brackets. Without it the classes of loops would only be conjugacy classes, and their product would not be well defined.
 \end{coursenote}
 
 \begin{proposition}\label{prop:iv-homotopy-equiv}

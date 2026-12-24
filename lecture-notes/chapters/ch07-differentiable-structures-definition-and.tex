@@ -8,7 +8,7 @@
 \textbf{Video} & \textbf{Length} & \textbf{Content}\\
 \midrule
 \seg{7}{1}{Lecture 7: Differentiable structures: definition and classification} & 1:14:34 & Refining the maximal $C^0$ atlas: $C^k$, smooth, analytic and complex atlases;
-the theorem that a maximal $C^k$ atlas ($k\ge1$) contains a unique smooth one; differentiable manifolds; two incompatible smooth atlases of the real line; differentiability of maps between manifolds and its
+the theorem that a maximal $C^k$ atlas ($k\ge1$) contains a smooth one, unique up to diffeomorphism; differentiable manifolds; two incompatible smooth atlases of the real line; differentiability of maps between manifolds and its
 well-definedness; diffeomorphisms; levels of structure on a set (and student questions); how many smooth structures a topological manifold carries (dimensions 1--3, above 4, exactly 4);
 tangent spaces without embedding; outlook to tensor spaces and modules.\\
 \bottomrule
@@ -152,7 +152,7 @@ Let $\phi\colon M\to N$ be a map, where $(M,\mathcal O_M,\mathcal A_M)$ and $(N,
 \[
   y\circ\phi\circ x^{-1}\colon\ \R^{\dim M}\supseteq x(U)\longrightarrow y(V)\subseteq\R^{\dim N}
 \]
-is $C^k$ as a map from $\R^{\dim M}$ to $\R^{\dim N}$ \ts{7}{1}{25:59}\ts{7}{1}{26:24}\ts{7}{1}{26:45}\ts{7}{1}{27:10}\ts{7}{1}{27:32}\ts{7}{1}{27:52}\ts{7}{1}{28:13}\ts{7}{1}{28:39}\ts{7}{1}{29:00}.
+is $C^k$, near $x(p)$, as a map from $\R^{\dim M}$ to $\R^{\dim N}$ [$\phi$ is taken to be continuous, so that $U$ can be shrunk until $\phi(U)\subseteq V$] \ts{7}{1}{25:59}\ts{7}{1}{26:24}\ts{7}{1}{26:45}\ts{7}{1}{27:10}\ts{7}{1}{27:32}\ts{7}{1}{27:52}\ts{7}{1}{28:13}\ts{7}{1}{28:39}\ts{7}{1}{29:00}.
 \end{definition}
 (One can only define differentiability of a map if a differentiable atlas has been chosen: for topological manifolds or spaces there is no such notion. The definition uses the chosen atlas in an essential way; which one does not matter, one chooses one \ts{7}{1}{26:24}\ts{7}{1}{26:45}.)
 Why is $y\circ\phi\circ x^{-1}$ a map $\R^{\dim M}\to\R^{\dim N}$? Look at $M$, but only at the region $U$ that contains the point of interest, and at $N$, but only at the region $V$ containing the image of that point under $\phi$; the chart maps bring one down to $x(U)\subseteq\R^{\dim M}$
@@ -217,7 +217,7 @@ a different question, answered in the next section (they are diffeomorphic, \cre
 ``As soon as I start painting people's hair red and green they are no longer the same''; it always depends on context what ``these manifolds are the same'' means \ts{7}{1}{45:47}\ts{7}{1}{46:09}.
 
 \paragraph{A student asks about group structures.} A student: one had said that some sets are equal or isomorphic as a group structure; is it a linear stacking? Schuller goes back to page one (the picture of the first lecture): a set can be equipped with a topology (modify the picture), or instead of a topology
-with a map $\diamond\colon M\times M\to M$ (``some blob or diamond''); if $\diamond$ is associative, has a neutral element in $M$ and inverse elements, it is a \textbf{group}. A set can be equipped with a topology \emph{and} such a structure: one obtains a \textbf{topological group}, also called a Lie group
+with a map $\diamond\colon M\times M\to M$ (``some blob or diamond''); if $\diamond$ is associative, has a neutral element in $M$ and inverse elements, it is a \textbf{group}. A set can be equipped with a topology \emph{and} such a structure: one obtains a \textbf{topological group} [if $\diamond$ and the inverse are continuous], also called a Lie group
 (see the coursenote). On top of the topology one can say it is a manifold and then put a differentiable structure: a differentiable manifold, which is the path followed so far \ts{7}{1}{46:09}\ts{7}{1}{46:29}\ts{7}{1}{46:49}\ts{7}{1}{47:12}\ts{7}{1}{47:32}\ts{7}{1}{47:54}.
 \begin{coursenote}[Topological versus Lie groups]
 The lecture says that a set with a topology and a group structure is ``a topological group, also called a Lie group'', which is a slip: a Lie group is a group that is also a \emph{smooth manifold}, with smooth group operations (\cref{ch:l13}). What is true, and is the content of the following paragraph, is that a
@@ -258,7 +258,7 @@ Although one could choose different smooth charts already for the real line, and
 differential calculus of one variable over the real line, at university in an engineering course over $\R^n$ or $\R^3$, and now one can do it on arbitrary manifolds, with holes and whatnot; up to dimension three everything is unique \ts{7}{1}{56:34}\ts{7}{1}{56:58}\ts{7}{1}{57:19}\ts{7}{1}{57:39}.
 
 \begin{theorem}[Dimension greater than four: finitely many]\label{thm:df-high}
-For $\dim M>4$ there are only finitely many different smooth manifolds (up to diffeomorphism) that can be made of a given topological manifold \ts{7}{1}{58:01}\ts{7}{1}{1:00:04}\ts{7}{1}{1:00:24}\ts{7}{1}{1:00:46}.
+For $\dim M>4$ there are only finitely many different smooth manifolds (up to diffeomorphism) that can be made of a given [compact] topological manifold \ts{7}{1}{58:01}\ts{7}{1}{1:00:04}\ts{7}{1}{1:00:24}\ts{7}{1}{1:00:46}.
 \end{theorem}
 Dimension four is left out for now: ``dimension of $M$ greater than four, but \emph{not} four: decidedly not four'' \ts{7}{1}{57:39}\ts{7}{1}{58:01}. There is a toolbox called \emph{surgery theory}: take, say, a sphere and operate on it like a surgeon: cut out two pieces with a scalpel; a colleague gives
 a cylinder, which is pushed in and sewn at both ends; what one gets is the torus. The idea (a big field): the sphere and the cylinder are well understood, and if one performs surgery in such a way that one controls the topological invariants one cares about (the fundamental group, later homology), one understands the torus;
@@ -280,7 +280,7 @@ A $4$-dimensional smooth manifold, like $\R^4$: up to diffeomorphism there are \
 This holds at least in the non-compact case (c.1)
 \ts{7}{1}{1:02:30}\ts{7}{1}{1:02:51}\ts{7}{1}{1:03:14}\ts{7}{1}{1:03:37}\ts{7}{1}{1:03:58}.
 \end{theorem}
-The \emph{compact case} (c.2) has only partial results: if the second \textbf{Betti number} $b_2$, a topological invariant, is greater than $18$ [?: transcript ``greater than 18''], then there are only (countably) infinitely many different smooth manifolds; not much better, so the compact case is a little
+The \emph{compact case} (c.2) has only partial results: if the second \textbf{Betti number} $b_2$, a topological invariant, is greater than $18$ [?: transcript ``greater than 18''], then there are only (countably) infinitely many different smooth manifolds [at most countably many holds for every compact four-manifold; the partial results are about when there are infinitely many]; not much better, so the compact case is a little
 better than the non-compact one but still infinite \ts{7}{1}{1:03:58}\ts{7}{1}{1:04:21}\ts{7}{1}{1:04:45}\ts{7}{1}{1:05:05}\ts{7}{1}{1:05:25}\ts{7}{1}{1:05:46}.
 \begin{coursenote}[Which compact case]
 The transcript has ``countably infinitely many'' for $b_2>18$; the lecture's statement is only a partial result and I could not check the exact hypothesis; marked [?]. Not said in class.
