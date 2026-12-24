@@ -131,7 +131,7 @@ cases, there are many; there is not a unique such bijection. The whole criterion
 \begin{intuition}[Two classrooms]\label{int:cl-classrooms}
 Pair up the elements of $A$ and $B$ \ts{3}{1}{11:12}. If you have two classrooms, one with boys and one with girls, you
 can ask whether they are isomorphic: pair up boys with girls, and if nobody is left over there is a bijection. To
-every boy you find a girl, and exactly one, so the pairing is injective; and every girl gets a boy, so it is surjective
+every boy you find a girl, and exactly one, and no girl gets two boys, so the pairing is injective; and every girl gets a boy, so it is surjective
 \ts{3}{1}{11:32}\ts{3}{1}{11:53}. This is the intuition of ``equal size'', but better than an intuitive notion: it is
 designed to work also for \emph{infinite} sets. For finite sets equal size is easy, you just count and compare the
 numbers; for infinite sets that is not so easy \ts{3}{1}{11:53}\ts{3}{1}{12:14}.
@@ -392,7 +392,7 @@ object being constructed can actually be constructed \ts{3}{1}{42:06}\ts{3}{1}{4
 
 \begin{remark}[System of representatives]\label{rem:cl-representatives}
 Due to the axiom of choice (\cref{ax:se-choice}) there exists a \textbf{complete system of representatives} for the
-equivalence classes of an equivalence relation: a set $R$ together with a bijection between $R$ and the quotient set
+equivalence classes of an equivalence relation: a subset $R\subseteq M$ such that $r\mapsto[r]$ is a bijection between $R$ and the quotient set
 \ts{3}{1}{42:27}\ts{3}{1}{42:48}\ts{3}{1}{43:12}\ts{3}{1}{43:36}. One picks from each class one element and puts it into
 $R$, so that every single class is represented \ts{3}{1}{43:36}. Which element one picks is not known (``dark''), but the
 axiom of choice guarantees that such a system exists, which is of course very useful \ts{3}{1}{43:58}.

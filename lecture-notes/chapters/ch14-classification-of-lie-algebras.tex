@@ -64,7 +64,7 @@ So a finite-dimensional complex Lie algebra decomposes into a solvable algebra s
 For vector spaces the direct sum is the Cartesian product with componentwise operations (\cref{sec:rm-projective}). For \emph{Lie algebras} the sums carry a compatibility condition with the bracket.
 \begin{enumerate}
   \item[(a)] The \textbf{direct sum} $L_1\oplus L_2$: as a vector space the standard direct sum, with the extra condition that the splitting into the two parts is respected by the bracket: $[l_1,l_2]=0$ for all $l_1\in L_1$ and $l_2\in L_2$ (the bracket in the big algebra). The two parts do not see each other with respect to the Lie bracket.
-  \item[(b)] The \textbf{semidirect sum} $R\oplus_s L_1$ (``$\oplus_s$'' in the lecture), which exists only between \emph{Lie algebras} (a vector space alone has not enough structure): again the direct sum as vector spaces, but with the weaker condition that the bracket $[r,l_1]$ of an element of $R$ and an element of $L_1$ \emph{is not zero} (that would be the direct sum) but lies in $R$ again; that is, $R$ is an \textbf{ideal} of the sum.
+  \item[(b)] The \textbf{semidirect sum} $R\oplus_s L_1$ (``$\oplus_s$'' in the lecture), which exists only between \emph{Lie algebras} (a vector space alone has not enough structure): again the direct sum as vector spaces, but with the weaker condition that the bracket $[r,l_1]$ of an element of $R$ and an element of $L_1$ \emph{need not be zero} (zero would be the direct sum) but lies in $R$ again; that is, $R$ is an \textbf{ideal} of the sum.
 \end{enumerate}
 \ts{14}{1}{12:05}\ts{14}{1}{12:26}\ts{14}{1}{12:47}\ts{14}{1}{13:10}\ts{14}{1}{13:30}\ts{14}{1}{13:51}\ts{14}{1}{14:11}\ts{14}{1}{14:31}.
 \end{definition}
@@ -161,7 +161,7 @@ The Killing form is non-degenerate if $L$ is semisimple, and a simple algebra is
 
 Now the key definition of the classification; everything follows from this definition and the following theorem  \ts{14}{1}{39:16}.
 \begin{definition}[New concepts: Cartan subalgebra]\label{def:cl-cartan}
-Let $(L,[\cdot,\cdot])$ be a complex Lie algebra, $d=\dim L$. A \textbf{Cartan subalgebra} $H$ (the letter ``$H$'' is traditional, probably because $C$ was already taken by the structure constants) is a \emph{maximal} subalgebra of $L$ (in particular a vector subspace) such that there exists a basis $H_1,\dots,H_m$ of $H$ which can be extended to a basis
+Let $(L,[\cdot,\cdot])$ be a complex Lie algebra, $d=\dim L$. A \textbf{Cartan subalgebra} $H$ (the letter ``$H$'' is traditional, probably because $C$ was already taken by the structure constants) is a \emph{maximal} [abelian] subalgebra of $L$ (in particular a vector subspace) such that there exists a basis $H_1,\dots,H_m$ of $H$ which can be extended to a basis
 \[
   H_1,\dots,H_m,E_1,\dots,E_{d-m}\quad\text{of }L
 \]
